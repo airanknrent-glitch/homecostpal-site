@@ -1,5 +1,5 @@
 {
- "rules": "Publish in 'order'. Each post must use every keyword in 'kws' verbatim (build.js checks). Never target a pillar head term or a calculator keyword. 'near me' keywords are never blog targets.",
+ "rules": "Publish in 'order'. Each post must use every keyword in 'kws' verbatim (build.js checks). Never target a pillar head term or a calculator keyword. 'near me' keywords are never blog targets. Posts with tool 'water' show the 24/7 water damage call banner and must link to /water-damage-restoration/.",
  "queue": [
   {
    "id": "F-2",
@@ -28,6 +28,96 @@
    "url": "https://homecostpal.com/chain-link-fence-cost/"
   },
   {
+   "id": "W-2",
+   "slug": "ceiling-water-damage-repair-cost",
+   "working_title": "Ceiling Water Damage Repair Cost",
+   "main": "ceiling water damage repair cost",
+   "kws": [
+    "ceiling water damage repair cost",
+    "ceiling damage from water",
+    "water damage ceiling",
+    "water leak ceiling",
+    "ceiling water damage repair",
+    "leaking ceiling repair",
+    "cost to fix water damage ceiling"
+   ],
+   "kw_volumes": {
+    "ceiling water damage repair cost": 880,
+    "ceiling damage from water": 2900,
+    "water damage ceiling": 2900,
+    "water leak ceiling": 2900,
+    "ceiling water damage repair": 2400,
+    "leaking ceiling repair": 1300,
+    "cost to fix water damage ceiling": 880
+   },
+   "vol": 14160,
+   "tool": "water",
+   "pillar": "water-damage-restoration-cost",
+   "note": "",
+   "status": "todo",
+   "published": null,
+   "order": 2,
+   "url": null
+  },
+  {
+   "id": "W-4",
+   "slug": "flooded-basement-cleanup",
+   "working_title": "Basement Flooding: Cleanup Steps, Cost and Prevention",
+   "main": "basement flooding",
+   "kws": [
+    "basement flooding",
+    "flood damage",
+    "water in basement",
+    "basement flood clean up",
+    "water removal basement",
+    "preventing basement flooding",
+    "basement flood cleanup cost"
+   ],
+   "kw_volumes": {
+    "basement flooding": 5400,
+    "flood damage": 1900,
+    "water in basement": 1600,
+    "basement flood clean up": 1600,
+    "water removal basement": 720,
+    "preventing basement flooding": 720,
+    "basement flood cleanup cost": 210
+   },
+   "vol": 12150,
+   "tool": "water",
+   "pillar": "water-damage-restoration-cost",
+   "note": "Safety first (electricity, sewage). Cost from water calculator by category; prevention from FEMA/EPA or extension sources.",
+   "status": "todo",
+   "published": null,
+   "url": null,
+   "added": "2026-11-30 (water damage expansion, KWS Everywhere US volumes)",
+   "order": 3
+  },
+  {
+   "id": "W-3",
+   "slug": "does-homeowners-insurance-cover-water-damage",
+   "working_title": "Does Homeowners Insurance Cover Water Damage? What Is and Is Not Covered",
+   "main": "does homeowners insurance cover water damage",
+   "kws": [
+    "does homeowners insurance cover water damage",
+    "does insurance cover water damage",
+    "water damage insurance claim"
+   ],
+   "kw_volumes": {
+    "does homeowners insurance cover water damage": 1600,
+    "does insurance cover water damage": 320,
+    "water damage insurance claim": 480
+   },
+   "vol": 2400,
+   "tool": "water",
+   "pillar": "water-damage-restoration-cost",
+   "note": "Use insurer or state insurance department pages and NAIC/III as sources; no legal advice; explain sudden vs gradual, flood policy (NFIP), claim steps.",
+   "status": "todo",
+   "published": null,
+   "url": null,
+   "added": "2026-11-30 (water damage expansion, KWS Everywhere US volumes)",
+   "order": 4
+  },
+  {
    "id": "R-2",
    "slug": "metal-roof-cost",
    "working_title": "Metal Roof Cost: Installed Price for Steel, Aluminum and Standing Seam",
@@ -48,8 +138,33 @@
    "note": "",
    "status": "todo",
    "published": null,
-   "order": 2,
+   "order": 5,
    "url": null
+  },
+  {
+   "id": "W-6",
+   "slug": "sewage-backup-cleanup-cost",
+   "working_title": "Sewage Backup Cleanup Cost and What to Do First",
+   "main": "sewage backup cleanup",
+   "kws": [
+    "sewage backup cleanup",
+    "sewage backup cleanup cost",
+    "sewage cleanup cost"
+   ],
+   "kw_volumes": {
+    "sewage backup cleanup": 720,
+    "sewage backup cleanup cost": 260,
+    "sewage cleanup cost": 50
+   },
+   "vol": 1030,
+   "tool": "water",
+   "pillar": "water-damage-restoration-cost",
+   "note": "Category 3 water pricing from water tool; health safety from CDC/EPA; 'sewage cleanup' itself belongs to /water-damage-restoration/.",
+   "status": "todo",
+   "published": null,
+   "url": null,
+   "added": "2026-11-30 (water damage expansion, KWS Everywhere US volumes)",
+   "order": 6
   },
   {
    "id": "B-2",
@@ -68,8 +183,33 @@
    "note": "",
    "status": "todo",
    "published": null,
-   "order": 3,
+   "order": 7,
    "url": null
+  },
+  {
+   "id": "W-7",
+   "slug": "hardwood-floor-water-damage",
+   "working_title": "Water Damage to Hardwood Floors: Repair, Replace and Cost",
+   "main": "water damage to hardwood floors",
+   "kws": [
+    "water damage to hardwood floors",
+    "fix hardwood floor water damage",
+    "hardwood floor water damage repair cost"
+   ],
+   "kw_volumes": {
+    "water damage to hardwood floors": 1600,
+    "fix hardwood floor water damage": 880,
+    "hardwood floor water damage repair cost": 70
+   },
+   "vol": 2550,
+   "tool": "water",
+   "pillar": "water-damage-restoration-cost",
+   "note": "Hardwood replacement $7-$25/sq ft is in the water tool; find a dated source for refinishing/repair.",
+   "status": "todo",
+   "published": null,
+   "url": null,
+   "added": "2026-11-30 (water damage expansion, KWS Everywhere US volumes)",
+   "order": 8
   },
   {
    "id": "TL-1",
@@ -88,8 +228,35 @@
    "note": "",
    "status": "todo",
    "published": null,
-   "order": 4,
+   "order": 9,
    "url": null
+  },
+  {
+   "id": "W-8",
+   "slug": "drywall-water-damage-repair",
+   "working_title": "Drywall Repair After Water Damage: When to Replace and Cost",
+   "main": "drywall repair after water damage",
+   "kws": [
+    "drywall repair after water damage",
+    "wall water damage",
+    "water damage in walls",
+    "drywall water damage repair cost"
+   ],
+   "kw_volumes": {
+    "drywall repair after water damage": 1000,
+    "wall water damage": 720,
+    "water damage in walls": 210,
+    "drywall water damage repair cost": 140
+   },
+   "vol": 2070,
+   "tool": "water",
+   "pillar": "water-damage-restoration-cost",
+   "note": "Drywall $1.50-$3.50/sq ft is in the water tool; add dated drywall repair source.",
+   "status": "todo",
+   "published": null,
+   "url": null,
+   "added": "2026-11-30 (water damage expansion, KWS Everywhere US volumes)",
+   "order": 10
   },
   {
    "id": "F-3",
@@ -110,7 +277,78 @@
    "note": "",
    "status": "todo",
    "published": null,
-   "order": 5,
+   "order": 11,
+   "url": null
+  },
+  {
+   "id": "W-5",
+   "slug": "mold-after-water-damage",
+   "working_title": "Water Damage Mold: How Fast It Grows and What Removal Costs",
+   "main": "water damage mold",
+   "kws": [
+    "water damage mold",
+    "water mold damage",
+    "mold after water damage"
+   ],
+   "kw_volumes": {
+    "water damage mold": 1000,
+    "water mold damage": 1000,
+    "mold after water damage": 70
+   },
+   "vol": 2070,
+   "tool": "water",
+   "pillar": "mold-remediation-cost",
+   "note": "EPA 24-48 hour drying guidance; link mold calculator and mold pillar; costs from mold tool sources.",
+   "status": "todo",
+   "published": null,
+   "url": null,
+   "added": "2026-11-30 (water damage expansion, KWS Everywhere US volumes)",
+   "order": 12
+  },
+  {
+   "id": "P-3",
+   "slug": "burst-pipe-repair-cost",
+   "working_title": "Burst Pipe Repair Cost: What to Expect",
+   "main": "cost of fixing burst pipe",
+   "kws": [
+    "cost of fixing burst pipe",
+    "burst pipe water damage"
+   ],
+   "kw_volumes": {
+    "cost of fixing burst pipe": 480,
+    "burst pipe water damage": 210
+   },
+   "vol": 690,
+   "tool": "water",
+   "pillar": "water-damage-restoration-cost",
+   "note": "Link to water damage tool",
+   "status": "todo",
+   "published": null,
+   "order": 13,
+   "url": null
+  },
+  {
+   "id": "R-3",
+   "slug": "roof-repair-cost",
+   "working_title": "Roof Repair Cost by Problem (with Calculator)",
+   "main": "roof repair cost",
+   "kws": [
+    "roof repair cost",
+    "roof repair cost calculator",
+    "roof leak"
+   ],
+   "kw_volumes": {
+    "roof repair cost": 5400,
+    "roof repair cost calculator": 880,
+    "roof leak": 8100
+   },
+   "vol": 14380,
+   "tool": "roof",
+   "pillar": "roof-replacement-cost",
+   "note": "Embed mini repair calculator; needs repair price source",
+   "status": "todo",
+   "published": null,
+   "order": 14,
    "url": null
   },
   {
@@ -134,7 +372,7 @@
    "note": "One post for both: same intent",
    "status": "todo",
    "published": null,
-   "order": 6,
+   "order": 15,
    "url": null
   },
   {
@@ -156,7 +394,7 @@
    "note": "Needs dated refacing price source",
    "status": "todo",
    "published": null,
-   "order": 7,
+   "order": 16,
    "url": null
   },
   {
@@ -176,7 +414,7 @@
    "note": "Info; link to lifespan guide",
    "status": "todo",
    "published": null,
-   "order": 8,
+   "order": 17,
    "url": null
   },
   {
@@ -196,7 +434,7 @@
    "note": "Product price intent: unit-only prices, sourced",
    "status": "todo",
    "published": null,
-   "order": 9,
+   "order": 18,
    "url": null
   },
   {
@@ -218,7 +456,7 @@
    "note": "Embed mini shower calculator",
    "status": "todo",
    "published": null,
-   "order": 10,
+   "order": 19,
    "url": null
   },
   {
@@ -240,7 +478,7 @@
    "note": "",
    "status": "todo",
    "published": null,
-   "order": 11,
+   "order": 20,
    "url": null
   },
   {
@@ -260,7 +498,7 @@
    "note": "Needs dated addition price source",
    "status": "todo",
    "published": null,
-   "order": 12,
+   "order": 21,
    "url": null
   },
   {
@@ -280,29 +518,7 @@
    "note": "How-to; electrical safety",
    "status": "todo",
    "published": null,
-   "order": 13,
-   "url": null
-  },
-  {
-   "id": "R-3",
-   "slug": "roof-repair-cost",
-   "working_title": "Roof Repair Cost by Problem (with Calculator)",
-   "main": "roof repair cost",
-   "kws": [
-    "roof repair cost",
-    "roof repair cost calculator"
-   ],
-   "kw_volumes": {
-    "roof repair cost": 5400,
-    "roof repair cost calculator": 880
-   },
-   "vol": 6280,
-   "tool": "roof",
-   "pillar": "roof-replacement-cost",
-   "note": "Embed mini repair calculator; needs repair price source",
-   "status": "todo",
-   "published": null,
-   "order": 14,
+   "order": 22,
    "url": null
   },
   {
@@ -324,7 +540,7 @@
    "note": "",
    "status": "todo",
    "published": null,
-   "order": 15,
+   "order": 23,
    "url": null
   },
   {
@@ -344,7 +560,7 @@
    "note": "Use tool's low-end lines; no invented tiers",
    "status": "todo",
    "published": null,
-   "order": 16,
+   "order": 24,
    "url": null
   },
   {
@@ -364,7 +580,7 @@
    "note": "",
    "status": "todo",
    "published": null,
-   "order": 17,
+   "order": 25,
    "url": null
   },
   {
@@ -384,7 +600,7 @@
    "note": "How-to intent; safety first",
    "status": "todo",
    "published": null,
-   "order": 18,
+   "order": 26,
    "url": null
   },
   {
@@ -404,7 +620,7 @@
    "note": "",
    "status": "todo",
    "published": null,
-   "order": 19,
+   "order": 27,
    "url": null
   },
   {
@@ -424,7 +640,7 @@
    "note": "",
    "status": "todo",
    "published": null,
-   "order": 20,
+   "order": 28,
    "url": null
   },
   {
@@ -444,7 +660,7 @@
    "note": "",
    "status": "todo",
    "published": null,
-   "order": 21,
+   "order": 29,
    "url": null
   },
   {
@@ -464,7 +680,7 @@
    "note": "",
    "status": "todo",
    "published": null,
-   "order": 22,
+   "order": 30,
    "url": null
   },
   {
@@ -484,7 +700,7 @@
    "note": "",
    "status": "todo",
    "published": null,
-   "order": 23,
+   "order": 31,
    "url": null
   },
   {
@@ -504,7 +720,7 @@
    "note": "",
    "status": "todo",
    "published": null,
-   "order": 24,
+   "order": 32,
    "url": null
   },
   {
@@ -524,7 +740,7 @@
    "note": "Only sourced programs; no invented free offers",
    "status": "todo",
    "published": null,
-   "order": 25,
+   "order": 33,
    "url": null
   },
   {
@@ -544,7 +760,7 @@
    "note": "Different data (pet fence); needs own source",
    "status": "todo",
    "published": null,
-   "order": 26,
+   "order": 34,
    "url": null
   },
   {
@@ -564,7 +780,7 @@
    "note": "BLS plumber wage + published rates",
    "status": "todo",
    "published": null,
-   "order": 27,
+   "order": 35,
    "url": null
   },
   {
@@ -586,7 +802,7 @@
    "note": "Embed mini cabinet calculator",
    "status": "todo",
    "published": null,
-   "order": 28,
+   "order": 36,
    "url": null
   },
   {
@@ -608,7 +824,7 @@
    "note": "Embed mini countertop calculator; needs per-sq-ft source by material",
    "status": "todo",
    "published": null,
-   "order": 29,
+   "order": 37,
    "url": null
   },
   {
@@ -628,7 +844,7 @@
    "note": "",
    "status": "todo",
    "published": null,
-   "order": 30,
+   "order": 38,
    "url": null
   },
   {
@@ -650,7 +866,7 @@
    "note": "One post, two sections",
    "status": "todo",
    "published": null,
-   "order": 31,
+   "order": 39,
    "url": null
   },
   {
@@ -670,7 +886,7 @@
    "note": "",
    "status": "todo",
    "published": null,
-   "order": 32,
+   "order": 40,
    "url": null
   },
   {
@@ -694,48 +910,29 @@
    "note": "Embed mini repipe calculator; needs source",
    "status": "todo",
    "published": null,
-   "order": 33,
+   "order": 41,
    "url": null
   },
   {
-   "id": "W-2",
-   "slug": "ceiling-water-damage-repair-cost",
-   "working_title": "Ceiling Water Damage Repair Cost",
-   "main": "ceiling water damage repair cost",
+   "id": "P-4",
+   "slug": "slab-leak-repair-cost",
+   "working_title": "Slab Leak Repair Cost: Detection, Repair Methods and Prices",
+   "main": "slab leak repair cost",
    "kws": [
-    "ceiling water damage repair cost"
+    "slab leak repair cost"
    ],
    "kw_volumes": {
-    "ceiling water damage repair cost": 880
+    "slab leak repair cost": 1000
    },
-   "vol": 880,
-   "tool": "water",
-   "pillar": "water-damage-restoration-cost",
-   "note": "",
-   "status": "todo",
-   "published": null,
-   "order": 34,
-   "url": null
-  },
-  {
-   "id": "P-3",
-   "slug": "burst-pipe-repair-cost",
-   "working_title": "Burst Pipe Repair Cost: What to Expect",
-   "main": "cost of fixing burst pipe",
-   "kws": [
-    "cost of fixing burst pipe"
-   ],
-   "kw_volumes": {
-    "cost of fixing burst pipe": 480
-   },
-   "vol": 480,
+   "vol": 1000,
    "tool": "plumbing",
    "pillar": "water-heater-replacement-cost",
-   "note": "Link to water damage tool",
+   "note": "Needs dated slab leak source (HomeGuide/HomeAdvisor/Angi); link water damage pillar too.",
    "status": "todo",
    "published": null,
-   "order": 35,
-   "url": null
+   "url": null,
+   "added": "2026-11-30 (water damage expansion, KWS Everywhere US volumes)",
+   "order": 42
   }
  ]
 }

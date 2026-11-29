@@ -48,6 +48,7 @@ add({ key: "calculators", type: "page", slug: "calculators", title: "Home Cost C
 /* ---------- Scheduled guide posts (posts/*.js) ---------- */
 const QUEUE = JSON.parse(fs.readFileSync(path.join(__dirname, "plan", "queue.json"), "utf8")).queue;
 const POSTS = fs.readdirSync(path.join(__dirname, "posts")).filter(f => /^[a-z0-9-]+\.js$/.test(f)).sort().map(f => require("./posts/" + f));
+UI.addGuide("water", "water-damage-restoration", "24/7 water damage restoration help");
 POSTS.forEach(p => (p.linkFrom || [p.tool]).filter(Boolean).forEach(id => UI.addGuide(id, p.slug, p.guideLabel || p.title)));
 
 /* ---------- Tool pages ---------- */
@@ -108,6 +109,7 @@ function article(slug, title, cat, excerpt, content, faq, seo, tool, date) {
 }
 
 require("./pillars.js")({ E, UI, article });
+require("./service.js")({ E, UI, add, webpage, faqLd, crumbs, SITE });
 const B = require("./lib/blocks.js")(E, UI);
 const POST_OUT = POSTS.map(p => { const o = p.build(B, { E, UI }); article(p.slug, p.title, p.cat, o.excerpt, o.content, o.faq, o.seo, p.tool, p.date); return { p, o }; });
 

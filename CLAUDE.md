@@ -39,7 +39,9 @@ leave the queue unchanged, and report what failed.
    - 4-6 FAQs, each answer 35-90 words, questions end with "?" and use real search phrasing. They become FAQPage schema.
    - 4+ internal links: its calculator, its pillar, and 2+ sibling guides or calculators. Links must point to pages that exist.
    - Sources section via `B.srcs(engineKeys, extraSources)` with 2+ dated external sources.
-   - End the content with `[hcp_callbox tool="<tool>"]` (water damage posts use tool "water": 24/7 pay-per-call number).
+   - End the content with `[hcp_callbox tool="<tool>"]`. Posts whose queue `tool` is "water" are money pages for the owner's
+     24/7 water damage pay-per-call number: the theme shows a big call banner on them, and they must end with
+     `[hcp_callbox tool="water"]` and link to /water-damage-restoration/ (the 24/7 help page) as well as the water pillar.
    - Never target a pillar head term or a calculator keyword; never put "near me" keywords on the blog.
 4. **Build and check:** `bash scripts/build.sh`. Fix every error until it prints BUILD OK. Then read the post's text once more
    against its sources (numbers, units, years). Optionally `node test.js` for calculator sanity.
@@ -72,4 +74,8 @@ leave the queue unchanged, and report what failed.
 - Site: https://homecostpal.com, WordPress install id 31809325, Hostinger account u985817853.
 - IndexNow key: c1835395d0052de53947bfa6a859a89f (public by design).
 - Contact email shown on site: contact@homecostpal.com.
-- Phone numbers for call buttons are set in wp-admin Settings > HomeCostPal (not in this repo).
+- Phone numbers: water damage number (469) 840-6587 is the default in php/mu-plugins/hcp-core/inc/helpers.php
+  (HCP_PHONE_WATER_DEFAULT); a value in wp-admin Settings > HomeCostPal overrides it. The main number for other
+  calculators is not set yet (owner will provide).
+- /water-damage-restoration/ is the 24/7 help page (service.js) that owns the service and "near me" water keywords.
+  Blog posts never target those.

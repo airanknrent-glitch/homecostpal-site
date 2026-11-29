@@ -7,6 +7,8 @@ $ico = function ($k) { return function_exists('hcp_icon') ? hcp_icon($k) : ''; }
 $isTool = is_page() && get_post_meta(get_queried_object_id(), '_hcp_tool', true);
 $isCalcHub = is_page('calculators');
 $isGuide = is_home() || is_singular('post') || is_category();
+$wphone = function_exists('hcp_phone') ? hcp_phone('water') : '';
+$isWater = function_exists('hcp_is_water_page') && hcp_is_water_page();
 $cur = is_front_page() ? 'home' : (is_page() ? get_post_field('post_name', get_queried_object_id()) : '');
 ?><!DOCTYPE html>
 <html <?php language_attributes(); ?>>
@@ -19,7 +21,7 @@ $cur = is_front_page() ? 'home' : (is_page() ? get_post_field('post_name', get_q
 <?php wp_body_open(); ?>
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="top">
-<div class="strip"><div class="in"><span><?php echo $ico('check'); ?>Free home cost estimates, priced for your ZIP code</span><span class="r"><a href="/methodology/">Sources on every price</a><a href="/about/">About</a><a href="/contact/">Contact</a></span></div></div>
+<div class="strip<?php echo $isWater ? ' urgent' : ''; ?>"><div class="in"><span class="stag"><?php echo $ico('check'); ?>Free home cost estimates, priced for your ZIP code</span><?php if ($wphone) { ?><a class="stripcall" href="<?php echo esc_attr(hcp_tel($wphone)); ?>" data-call><?php echo $ico('phone'); ?><span>Water damage? 24/7 help:</span> <b><?php echo esc_html($wphone); ?></b></a><?php } ?><span class="r"><a href="/methodology/">Sources on every price</a><a href="/about/">About</a><a href="/contact/">Contact</a></span></div></div>
 <div class="bar"><div class="in">
 <a class="brand" href="<?php echo esc_url(home_url('/')); ?>" aria-label="HomeCostPal home"><svg class="logo-mark" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="15" fill="#1f6f5c"/><path d="M12 30 32 13l20 17" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><rect x="18" y="30" width="28" height="22" rx="3" fill="#fff"/><g fill="#1f6f5c"><rect x="22" y="34" width="20" height="5" rx="1.5"/><circle cx="24.5" cy="44" r="2"/><circle cx="32" cy="44" r="2"/><circle cx="39.5" cy="44" r="2"/><circle cx="24.5" cy="49" r="1.6" opacity=".55"/><circle cx="32" cy="49" r="1.6" opacity=".55"/><circle cx="39.5" cy="49" r="1.6" opacity=".55"/></g></svg>
 <span><b>Home<span class="wm">Cost</span>Pal</b><small>Home cost calculators</small></span></a>
@@ -57,3 +59,4 @@ $cur = is_front_page() ? 'home' : (is_page() ? get_post_field('post_name', get_q
 <div id="minibar" class="minibar" hidden aria-live="polite"></div>
 <div id="toast" class="toast" hidden role="status"></div>
 <div class="wrap"><main id="main" class="hcp-page">
+<?php if ($isWater && $wphone) { ?><aside class="callhero" aria-label="24/7 water damage help"><div class="chx"><p class="chh">Water damage emergency? Get help now, 24/7</p><p class="chs">Call to reach a local water damage restoration company for water extraction, drying and repairs. Open 24 hours a day, 7 days a week.</p></div><a class="btn callnow" href="<?php echo esc_attr(hcp_tel($wphone)); ?>" data-call><?php echo $ico('phone'); ?><?php echo esc_html($wphone); ?></a><p class="chn">Calls connect you with independent local service providers. <a href="/disclosure/">Disclosure</a></p></aside><?php } ?>

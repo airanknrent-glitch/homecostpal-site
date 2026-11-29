@@ -305,3 +305,21 @@ footer{border-top:1px solid var(--line);background:var(--soft)}
 .flogo{display:flex;align-items:center;gap:8px;font-size:17px}
 .flogo .logo-mark{width:28px;height:28px}
 @media (max-width:620px){.logo-mark{width:36px;height:36px}}
+
+/* ---- 24/7 water damage call (Lead Smart) ---- */
+.stripcall{display:inline-flex;align-items:center;gap:6px;color:#fff!important;font-weight:600;white-space:nowrap}
+.stripcall b{font-variant-numeric:tabular-nums;text-decoration:underline;text-underline-offset:2px}
+.strip.urgent{background:#9a3412}.strip.urgent .ic{color:#fed7aa}
+@media (max-width:760px){.strip .stag{display:none}.strip .in{justify-content:center}}
+.callhero{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;background:#14523f;color:#fff;border-radius:14px;padding:18px 22px;margin:14px 0 6px}
+.callhero .chx{flex:1 1 360px}
+.callhero .chh{font-size:21px;font-weight:800;line-height:1.25;margin:0 0 4px;color:#fff}
+.callhero .chs{font-size:15px;margin:0;color:#dcefe8}
+.callhero .chn{flex-basis:100%;font-size:12.5px;margin:0;color:#b9dccf}
+.callhero .chn a{color:#fff}
+.btn.callnow{background:#ea580c;border-color:#ea580c;color:#fff;min-height:56px;font-size:20px;font-weight:800;padding:12px 24px;font-variant-numeric:tabular-nums;gap:8px}
+.btn.callnow:hover{background:#c2410c;border-color:#c2410c}
+.btn.callnow .ic{width:22px;height:22px}
+@media (max-width:560px){.callhero{padding:16px}.callhero .chh{font-size:19px}.btn.callnow{width:100%;justify-content:center}}
+.callbox.urgent .btn.call{background:#ea580c;border-color:#ea580c}
+.water-page .btn.call{background:#ea580c;border-color:#ea580c}.water-page .btn.call:hover{background:#c2410c;border-color:#c2410c}

@@ -8,7 +8,7 @@ $half = (int) ceil(count($tools) / 2);
 <span>Home<span class="wm">Cost</span>Pal</span></p><p>Free cost estimates for U.S. homeowners. Estimates, not quotes. Prices from published sources, adjusted with BLS and BEA data.</p><p class="hint">&copy; <?php echo esc_html(date('Y')); ?> HomeCostPal. All rights reserved.</p></div>
 <div><p class="fb">Calculators</p><?php foreach (array_slice($tools, 0, $half) as $t) { echo '<a href="/' . esc_attr($t['slug']) . '/">' . esc_html($t['name']) . '</a>'; } ?></div>
 <div><p class="fb">More calculators</p><?php foreach (array_slice($tools, $half) as $t) { echo '<a href="/' . esc_attr($t['slug']) . '/">' . esc_html($t['name']) . '</a>'; } ?></div>
-<div><p class="fb">Company</p><a href="/guides/">Guides</a><a href="/methodology/">How we estimate</a><a href="/editorial-policy/">Editorial policy</a><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/disclosure/">Disclosure</a><a href="/privacy-policy/">Privacy policy</a><a href="/terms/">Terms of use</a></div>
+<div><p class="fb">Company</p><a href="/water-damage-restoration/">24/7 water damage help</a><a href="/guides/">Guides</a><a href="/methodology/">How we estimate</a><a href="/editorial-policy/">Editorial policy</a><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/disclosure/">Disclosure</a><a href="/privacy-policy/">Privacy policy</a><a href="/terms/">Terms of use</a></div>
 </div></footer>
 <?php wp_footer(); ?>
 </body>

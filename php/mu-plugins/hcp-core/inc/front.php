@@ -30,7 +30,7 @@ add_shortcode('hcp_callbox', function ($atts) {
     return '<aside class="callbox' . ($water ? ' urgent' : '') . '" aria-label="Call a local pro"><div><p class="cbh">' . esc_html($head) . '</p><p class="cbs">' . esc_html($sub) . '</p><p class="hint">Calls connect you with independent local service providers. <a href="/disclosure/">Disclosure</a></p></div><a class="btn call big" href="' . esc_attr(hcp_tel($p)) . '" data-call>' . hcp_icon('phone') . esc_html($p) . '</a></aside>';
 });
 
-add_filter('body_class', function ($c) { if (hcp_phone() !== '') { $c[] = 'has-phone'; } return $c; });
+add_filter('body_class', function ($c) { if (hcp_phone() !== '') { $c[] = 'has-phone'; } if (hcp_is_water_page()) { $c[] = 'water-page'; } return $c; });
 
 // Keep shortcodes inside our Custom HTML blocks working.
 add_filter('render_block_core/html', function ($html) { return do_shortcode($html); });

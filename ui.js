@@ -8,7 +8,7 @@
   var CATN = { Remodel: "Remodel", Exterior: "Roof", Outdoor: "Yard", Plumbing: "Plumbing", Restoration: "Restoration" };
   function cfg() { return (root.HCP_CFG || {}); }
   function phoneFor(t) { var c = cfg(); return (t && t.id === "water" && c.phoneWater) ? c.phoneWater : (c.phone || ""); }
-  function tel(p) { return "tel:" + String(p).replace(/[^\d+]/g, ""); }
+  function tel(p) { var d = String(p).replace(/[^\d+]/g, ""); if (d.length === 10 && d.charAt(0) !== "+") d = "+1" + d; return "tel:" + d; }
 
   var P = {
     kitchen: '<rect x="4" y="3" width="16" height="18" rx="2"/><path d="M4 9h16"/><circle cx="8.5" cy="6" r="1"/><circle cx="12.5" cy="6" r="1"/><rect x="7.5" y="12" width="9" height="6" rx="1"/>',
@@ -87,7 +87,7 @@
 
   function callBtn(t, cls) {
     var p = phoneFor(t); if (!p) return "";
-    return '<a class="btn call ' + (cls || "") + '" href="' + tel(p) + '" data-call>' + icon("phone", "ic sm") + (t && t.id === "water" ? "Get help now, 24/7" : "Call a local pro, 24/7") + "</a>";
+    return '<a class="btn call ' + (cls || "") + '" href="' + tel(p) + '" data-call>' + icon("phone", "ic sm") + (t && t.id === "water" ? (cls === "small" ? esc(p) : "Call " + esc(p) + ", 24/7") : "Call a local pro, 24/7") + "</a>";
   }
 
   function result(t, v, est, z) {
