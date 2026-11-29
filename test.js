@@ -1,0 +1,23 @@
+const E=require('./engine.js'); const f=n=>'$'+Math.round(n).toLocaleString('en-US');
+const T=id=>E.TOOLS.find(t=>t.id===id);
+function run(id,raw,mult,label,bench){const t=T(id);const r=E.readValues(t,raw);const e=E.estimate(t,r.v,mult);
+ console.log(`${label}\n  ${f(e.lo)} - ${f(e.hi)} likely ${f(e.likely)}  | ${bench}${Object.keys(r.errors).length?'  ERR:'+JSON.stringify(r.errors):''}`);return e;}
+run('kitchen',{},1,'Kitchen default','HA typical 14,591-41,543 avg 26,978');
+run('kitchen',{floor:'hardwood'},1,'Kitchen hardwood','');run('kitchen',{floor:'laminate'},1,'Kitchen laminate','laminate < hardwood expected');
+run('kitchen',{sqft:-100},1,'Kitchen negative sqft','should clamp + error');
+run('bathroom',{},1,'Bath 40 sq ft full','HomeGuide 5x8 4,900-10,900; avg 8,900');
+run('bathroom',{size:80},1,'Bath 80 sq ft','HomeGuide 8x10 9,800-21,900');
+run('roof',{},1,'Roof 2000 arch tear','Inch 6,700-25,000 avg 14,000');
+run('roof',{deck:5000},1.2,'Roof deck 5000 @1.2','deck stays 5000');
+run('roof',{mode:'foot',area:1500,pitch:'8'},1,'Roof footprint 1500 @8/12','area 1803');
+run('tree',{},1,'Tree default','Fixr 435, Angi 750, HG 1,150');
+run('tree',{n:3,pl:true},1,'Tree 3 near power lines','count respected');
+run('fence',{},1,'Fence 150 wood 1 gate','HA avg 2,800 typical 1,648-4,029; Angi 1,857-4,776');
+run('fence',{mat:'chain'},1,'Fence 150 chain','Angi chain 150ft 1,350-4,500 avg 2,925');
+run('plumbing',{},1,'Plumbing toilet install','HCP 255-770 + 50-250');
+run('waterheater',{},1,'Water heater 50 gal','HG 700-3,100');
+run('tankless',{},1,'Tankless gas + vent','HG 1,600-5,600 (+vent)');
+run('mold',{},1,'Mold 100 sq ft + insp','HA avg 2,365 (1,223-3,751)');
+run('water',{},1,'Water 500 c1 + drywall','Angi 1,344-6,059');
+run('water',{cat:'c3',floor:'carpet'},1,'Water 500 c3 carpet','HG class 3 5,000-15,000');
+const rl=T('rooflife'); console.log('Roof life arch age 15:',JSON.stringify(rl.lifeCalc(E.readValues(rl,{}).v)), ' age 28 + leak:',JSON.stringify(rl.lifeCalc(E.readValues(rl,{age:28,s3:true}).v)));

@@ -1,0 +1,1903 @@
+{
+ "KW": {
+  "kitchen remodel cost calculator": {
+   "tool": "Kitchen remodel",
+   "intent": "Calc",
+   "vol": 4400,
+   "cpc_lo": 2.21,
+   "cpc_hi": 8.84
+  },
+  "kitchen remodel estimate": {
+   "tool": "Kitchen remodel",
+   "intent": "Calc",
+   "vol": 590,
+   "cpc_lo": 4.0,
+   "cpc_hi": 23.07
+  },
+  "kitchen cabinet cost calculator": {
+   "tool": "Kitchen remodel",
+   "intent": "Calc",
+   "vol": 480,
+   "cpc_lo": 1.51,
+   "cpc_hi": 5.77
+  },
+  "countertop cost calculator": {
+   "tool": "Kitchen remodel",
+   "intent": "Calc",
+   "vol": 390,
+   "cpc_lo": 0.79,
+   "cpc_hi": 5.22
+  },
+  "kitchen remodel cost": {
+   "tool": "Kitchen remodel",
+   "intent": "Cost",
+   "vol": 22200,
+   "cpc_lo": 2.23,
+   "cpc_hi": 10.82
+  },
+  "average kitchen remodel cost": {
+   "tool": "Kitchen remodel",
+   "intent": "Cost",
+   "vol": 5400,
+   "cpc_lo": 1.79,
+   "cpc_hi": 8.48
+  },
+  "budget kitchen remodel": {
+   "tool": "Kitchen remodel",
+   "intent": "Cost",
+   "vol": 4400,
+   "cpc_lo": 2.51,
+   "cpc_hi": 17.04
+  },
+  "renovate small kitchen": {
+   "tool": "Kitchen remodel",
+   "intent": "Cost",
+   "vol": 3600,
+   "cpc_lo": 1.29,
+   "cpc_hi": 9.56
+  },
+  "small kitchen remodel cost": {
+   "tool": "Kitchen remodel",
+   "intent": "Cost",
+   "vol": 1300,
+   "cpc_lo": 2.02,
+   "cpc_hi": 8.84
+  },
+  "cabinet refacing cost": {
+   "tool": "Kitchen remodel",
+   "intent": "Cost",
+   "vol": 5400,
+   "cpc_lo": 1.66,
+   "cpc_hi": 11.91
+  },
+  "refacing kitchen cabinets price": {
+   "tool": "Kitchen remodel",
+   "intent": "Cost",
+   "vol": 2900,
+   "cpc_lo": 2.31,
+   "cpc_hi": 14.74
+  },
+  "countertop replacement cost": {
+   "tool": "Kitchen remodel",
+   "intent": "Cost",
+   "vol": 1900,
+   "cpc_lo": 1.25,
+   "cpc_hi": 7.99
+  },
+  "kitchen cabinet replacement cost": {
+   "tool": "Kitchen remodel",
+   "intent": "Cost",
+   "vol": 1900,
+   "cpc_lo": 1.42,
+   "cpc_hi": 8.65
+  },
+  "bathroom remodel cost calculator": {
+   "tool": "Bathroom remodel",
+   "intent": "Calc",
+   "vol": 6600,
+   "cpc_lo": 4.25,
+   "cpc_hi": 27.86
+  },
+  "bathroom remodel cost estimator": {
+   "tool": "Bathroom remodel",
+   "intent": "Calc",
+   "vol": 1900,
+   "cpc_lo": 3.79,
+   "cpc_hi": 21.76
+  },
+  "shower remodel cost calculator": {
+   "tool": "Bathroom remodel",
+   "intent": "Calc",
+   "vol": 720,
+   "cpc_lo": 2.83,
+   "cpc_hi": 13.96
+  },
+  "bathroom remodel cost": {
+   "tool": "Bathroom remodel",
+   "intent": "Cost",
+   "vol": 33100,
+   "cpc_lo": 3.96,
+   "cpc_hi": 23.52
+  },
+  "renovate small bathroom": {
+   "tool": "Bathroom remodel",
+   "intent": "Cost",
+   "vol": 14800,
+   "cpc_lo": 2.71,
+   "cpc_hi": 20.39
+  },
+  "average bathroom remodel cost": {
+   "tool": "Bathroom remodel",
+   "intent": "Cost",
+   "vol": 8100,
+   "cpc_lo": 3.0,
+   "cpc_hi": 15.74
+  },
+  "bathroom addition cost": {
+   "tool": "Bathroom remodel",
+   "intent": "Cost",
+   "vol": 6600,
+   "cpc_lo": 2.35,
+   "cpc_hi": 12.19
+  },
+  "walk in shower cost": {
+   "tool": "Bathroom remodel",
+   "intent": "Cost",
+   "vol": 6600,
+   "cpc_lo": 3.88,
+   "cpc_hi": 21.19
+  },
+  "bath remodel budget": {
+   "tool": "Bathroom remodel",
+   "intent": "Cost",
+   "vol": 3600,
+   "cpc_lo": 3.3,
+   "cpc_hi": 19.72
+  },
+  "bathtub replacement cost": {
+   "tool": "Bathroom remodel",
+   "intent": "Cost",
+   "vol": 3600,
+   "cpc_lo": 5.44,
+   "cpc_hi": 36.17
+  },
+  "roof replacement cost calculator": {
+   "tool": "Roof replacement & repair",
+   "intent": "Calc",
+   "vol": 4400,
+   "cpc_lo": 4.14,
+   "cpc_hi": 19.37
+  },
+  "reroof cost calculator": {
+   "tool": "Roof replacement & repair",
+   "intent": "Calc",
+   "vol": 3600,
+   "cpc_lo": 4.22,
+   "cpc_hi": 15.77
+  },
+  "roof repair cost calculator": {
+   "tool": "Roof replacement & repair",
+   "intent": "Calc",
+   "vol": 880,
+   "cpc_lo": 7.62,
+   "cpc_hi": 32.54
+  },
+  "roof replacement estimate": {
+   "tool": "Roof replacement & repair",
+   "intent": "Calc",
+   "vol": 720,
+   "cpc_lo": 10.82,
+   "cpc_hi": 50.43
+  },
+  "new roof cost calculator": {
+   "tool": "Roof replacement & repair",
+   "intent": "Calc",
+   "vol": 260,
+   "cpc_lo": 4.75,
+   "cpc_hi": 19.76
+  },
+  "roofing calculator (roof size)": {
+   "tool": "Roof replacement & repair",
+   "intent": "Material",
+   "vol": 22200,
+   "cpc_lo": 3.6,
+   "cpc_hi": 15.23
+  },
+  "roof pitch calculator": {
+   "tool": "Roof replacement & repair",
+   "intent": "Material",
+   "vol": 18100,
+   "cpc_lo": 0.18,
+   "cpc_hi": 7.11
+  },
+  "rafter calculator": {
+   "tool": "Roof replacement & repair",
+   "intent": "Material",
+   "vol": 6600,
+   "cpc_lo": 0.43,
+   "cpc_hi": 2.98
+  },
+  "rafter length calculator": {
+   "tool": "Roof replacement & repair",
+   "intent": "Material",
+   "vol": 5400,
+   "cpc_lo": 1.96,
+   "cpc_hi": 5.96
+  },
+  "shingle calculator": {
+   "tool": "Roof replacement & repair",
+   "intent": "Material",
+   "vol": 5400,
+   "cpc_lo": 1.45,
+   "cpc_hi": 6.4
+  },
+  "roofing square calculator": {
+   "tool": "Roof replacement & repair",
+   "intent": "Material",
+   "vol": 4400,
+   "cpc_lo": 1.91,
+   "cpc_hi": 6.77
+  },
+  "estimate roof square footage": {
+   "tool": "Roof replacement & repair",
+   "intent": "Material",
+   "vol": 3600,
+   "cpc_lo": 1.9,
+   "cpc_hi": 7.1
+  },
+  "cost for roof replacement": {
+   "tool": "Roof replacement & repair",
+   "intent": "Cost",
+   "vol": 18100,
+   "cpc_lo": 4.6,
+   "cpc_hi": 21.99
+  },
+  "average cost for a roof replacement": {
+   "tool": "Roof replacement & repair",
+   "intent": "Cost",
+   "vol": 6600,
+   "cpc_lo": 3.64,
+   "cpc_hi": 14.87
+  },
+  "roof repair cost": {
+   "tool": "Roof replacement & repair",
+   "intent": "Cost",
+   "vol": 5400,
+   "cpc_lo": 4.59,
+   "cpc_hi": 21.33
+  },
+  "roofer cost": {
+   "tool": "Roof replacement & repair",
+   "intent": "Cost",
+   "vol": 4400,
+   "cpc_lo": 4.25,
+   "cpc_hi": 19.15
+  },
+  "asphalt shingle roof replacement": {
+   "tool": "Roof replacement & repair",
+   "intent": "Cost",
+   "vol": 4400,
+   "cpc_lo": 4.33,
+   "cpc_hi": 29.28
+  },
+  "metal roof cost": {
+   "tool": "Roof replacement & repair",
+   "intent": "Cost",
+   "vol": 12100,
+   "cpc_lo": 3.01,
+   "cpc_hi": 13.23
+  },
+  "metal roof installation cost": {
+   "tool": "Roof replacement & repair",
+   "intent": "Cost",
+   "vol": 8100,
+   "cpc_lo": 3.27,
+   "cpc_hi": 15.53
+  },
+  "standing seam metal roof cost": {
+   "tool": "Roof replacement & repair",
+   "intent": "Cost",
+   "vol": 3600,
+   "cpc_lo": 2.6,
+   "cpc_hi": 14.99
+  },
+  "tree removal cost calculator": {
+   "tool": "Tree removal",
+   "intent": "Calc",
+   "vol": 5400,
+   "cpc_lo": 1.66,
+   "cpc_hi": 7.14
+  },
+  "tree cutting estimates": {
+   "tool": "Tree removal",
+   "intent": "Calc",
+   "vol": 2900,
+   "cpc_lo": 2.24,
+   "cpc_hi": 10.29
+  },
+  "estimate for tree removal": {
+   "tool": "Tree removal",
+   "intent": "Calc",
+   "vol": 1600,
+   "cpc_lo": 2.23,
+   "cpc_hi": 10.63
+  },
+  "tree removal cost estimator": {
+   "tool": "Tree removal",
+   "intent": "Calc",
+   "vol": 1000,
+   "cpc_lo": 2.03,
+   "cpc_hi": 10.32
+  },
+  "stump removal cost calculator": {
+   "tool": "Tree removal",
+   "intent": "Calc",
+   "vol": 210,
+   "cpc_lo": 2.48,
+   "cpc_hi": 10.33
+  },
+  "tree removal cost": {
+   "tool": "Tree removal",
+   "intent": "Cost",
+   "vol": 9900,
+   "cpc_lo": 2.45,
+   "cpc_hi": 11.53
+  },
+  "tree trimming cost": {
+   "tool": "Tree removal",
+   "intent": "Cost",
+   "vol": 4400,
+   "cpc_lo": 2.23,
+   "cpc_hi": 9.65
+  },
+  "stump grinding cost": {
+   "tool": "Tree removal",
+   "intent": "Cost",
+   "vol": 4400,
+   "cpc_lo": 1.41,
+   "cpc_hi": 8.11
+  },
+  "stump removal cost": {
+   "tool": "Tree removal",
+   "intent": "Cost",
+   "vol": 4400,
+   "cpc_lo": 2.22,
+   "cpc_hi": 9.99
+  },
+  "average tree removal cost": {
+   "tool": "Tree removal",
+   "intent": "Cost",
+   "vol": 2900,
+   "cpc_lo": 1.77,
+   "cpc_hi": 8.52
+  },
+  "low cost tree removal": {
+   "tool": "Tree removal",
+   "intent": "Cost",
+   "vol": 2900,
+   "cpc_lo": 3.12,
+   "cpc_hi": 14.7
+  },
+  "fence cost calculator": {
+   "tool": "Fence",
+   "intent": "Calc",
+   "vol": 2400,
+   "cpc_lo": 1.3,
+   "cpc_hi": 5.2
+  },
+  "fence installation cost calculator": {
+   "tool": "Fence",
+   "intent": "Calc",
+   "vol": 1900,
+   "cpc_lo": 1.56,
+   "cpc_hi": 6.59
+  },
+  "chain link fence cost calculator": {
+   "tool": "Fence",
+   "intent": "Calc",
+   "vol": 1300,
+   "cpc_lo": 1.08,
+   "cpc_hi": 5.35
+  },
+  "fence cost estimator": {
+   "tool": "Fence",
+   "intent": "Calc",
+   "vol": 1300,
+   "cpc_lo": 1.7,
+   "cpc_hi": 7.32
+  },
+  "fence calculator": {
+   "tool": "Fence",
+   "intent": "Material",
+   "vol": 9900,
+   "cpc_lo": 1.32,
+   "cpc_hi": 4.68
+  },
+  "fence post depth calculator": {
+   "tool": "Fence",
+   "intent": "Material",
+   "vol": 5400,
+   "cpc_lo": null,
+   "cpc_hi": null
+  },
+  "fence picket calculator": {
+   "tool": "Fence",
+   "intent": "Material",
+   "vol": 2900,
+   "cpc_lo": 1.21,
+   "cpc_hi": 4.31
+  },
+  "cost of a chain link fence installed": {
+   "tool": "Fence",
+   "intent": "Cost",
+   "vol": 18100,
+   "cpc_lo": 1.53,
+   "cpc_hi": 7.61
+  },
+  "chain link fence cost": {
+   "tool": "Fence",
+   "intent": "Cost",
+   "vol": 12100,
+   "cpc_lo": 0.85,
+   "cpc_hi": 6.16
+  },
+  "fence installation cost": {
+   "tool": "Fence",
+   "intent": "Cost",
+   "vol": 9900,
+   "cpc_lo": 2.16,
+   "cpc_hi": 9.03
+  },
+  "vinyl fence installation cost": {
+   "tool": "Fence",
+   "intent": "Cost",
+   "vol": 6600,
+   "cpc_lo": 2.25,
+   "cpc_hi": 11.39
+  },
+  "wood fence installation cost": {
+   "tool": "Fence",
+   "intent": "Cost",
+   "vol": 4400,
+   "cpc_lo": 2.34,
+   "cpc_hi": 10.55
+  },
+  "vinyl fence cost": {
+   "tool": "Fence",
+   "intent": "Cost",
+   "vol": 3600,
+   "cpc_lo": 1.12,
+   "cpc_hi": 7.38
+  },
+  "privacy fence cost": {
+   "tool": "Fence",
+   "intent": "Cost",
+   "vol": 3600,
+   "cpc_lo": 1.68,
+   "cpc_hi": 7.64
+  },
+  "wood fence cost": {
+   "tool": "Fence",
+   "intent": "Cost",
+   "vol": 2400,
+   "cpc_lo": 1.55,
+   "cpc_hi": 7.41
+  },
+  "invisible fence cost": {
+   "tool": "Fence",
+   "intent": "Cost",
+   "vol": 2400,
+   "cpc_lo": 1.54,
+   "cpc_hi": 16.99
+  },
+  "aluminum fence installation cost": {
+   "tool": "Fence",
+   "intent": "Cost",
+   "vol": 1900,
+   "cpc_lo": 2.21,
+   "cpc_hi": 17.84
+  },
+  "chain link fence cost per foot": {
+   "tool": "Fence",
+   "intent": "Cost",
+   "vol": 1900,
+   "cpc_lo": 0.82,
+   "cpc_hi": 5.91
+  },
+  "plumbing cost estimator": {
+   "tool": "Plumbing (general)",
+   "intent": "Calc",
+   "vol": 880,
+   "cpc_lo": 2.43,
+   "cpc_hi": 13.05
+  },
+  "house repiping cost calculator": {
+   "tool": "Plumbing (general)",
+   "intent": "Calc",
+   "vol": 390,
+   "cpc_lo": 3.19,
+   "cpc_hi": 31.22
+  },
+  "plumber hourly rate": {
+   "tool": "Plumbing (general)",
+   "intent": "Cost",
+   "vol": 2400,
+   "cpc_lo": 2.33,
+   "cpc_hi": 14.84
+  },
+  "cost of fixing burst pipe": {
+   "tool": "Plumbing (general)",
+   "intent": "Cost",
+   "vol": 480,
+   "cpc_lo": 9.62,
+   "cpc_hi": 49.96
+  },
+  "house repiping cost": {
+   "tool": "Plumbing (general)",
+   "intent": "Cost",
+   "vol": 590,
+   "cpc_lo": 8.66,
+   "cpc_hi": 69.97
+  },
+  "whole house repipe cost": {
+   "tool": "Plumbing (general)",
+   "intent": "Cost",
+   "vol": 170,
+   "cpc_lo": 9.3,
+   "cpc_hi": 79.29
+  },
+  "mold remediation cost calculator": {
+   "tool": "Mold remediation",
+   "intent": "Calc",
+   "vol": 1900,
+   "cpc_lo": 2.3,
+   "cpc_hi": 9.91
+  },
+  "mold remediation cost": {
+   "tool": "Mold remediation",
+   "intent": "Cost",
+   "vol": 9900,
+   "cpc_lo": 3.24,
+   "cpc_hi": 19.77
+  },
+  "cost of mold inspection": {
+   "tool": "Mold remediation",
+   "intent": "Cost",
+   "vol": 4400,
+   "cpc_lo": 2.92,
+   "cpc_hi": 15.72
+  },
+  "black mold removal cost": {
+   "tool": "Mold remediation",
+   "intent": "Cost",
+   "vol": 1300,
+   "cpc_lo": 2.85,
+   "cpc_hi": 16.68
+  },
+  "attic mold remediation cost": {
+   "tool": "Mold remediation",
+   "intent": "Cost",
+   "vol": 1000,
+   "cpc_lo": 3.27,
+   "cpc_hi": 21.2
+  },
+  "average cost of mold remediation": {
+   "tool": "Mold remediation",
+   "intent": "Cost",
+   "vol": 880,
+   "cpc_lo": 2.36,
+   "cpc_hi": 12.4
+  },
+  "basement mold remediation cost": {
+   "tool": "Mold remediation",
+   "intent": "Cost",
+   "vol": 880,
+   "cpc_lo": 3.66,
+   "cpc_hi": 19.99
+  },
+  "servpro mold remediation cost": {
+   "tool": "Mold remediation",
+   "intent": "Cost",
+   "vol": 720,
+   "cpc_lo": 2.75,
+   "cpc_hi": 16.51
+  },
+  "cost per square foot mold remediation": {
+   "tool": "Mold remediation",
+   "intent": "Cost",
+   "vol": 590,
+   "cpc_lo": 2.87,
+   "cpc_hi": 13.26
+  },
+  "water damage repair cost calculator": {
+   "tool": "Water damage restoration",
+   "intent": "Calc",
+   "vol": 320,
+   "cpc_lo": 5.68,
+   "cpc_hi": 28.9
+  },
+  "water damage restoration cost calculator": {
+   "tool": "Water damage restoration",
+   "intent": "Calc",
+   "vol": 140,
+   "cpc_lo": null,
+   "cpc_hi": null
+  },
+  "ceiling water damage repair cost": {
+   "tool": "Water damage restoration",
+   "intent": "Cost",
+   "vol": 880,
+   "cpc_lo": 6.91,
+   "cpc_hi": 52.57
+  },
+  "water damage restoration cost": {
+   "tool": "Water damage restoration",
+   "intent": "Cost",
+   "vol": 720,
+   "cpc_lo": 9.55,
+   "cpc_hi": 50.14
+  },
+  "water damage repair cost": {
+   "tool": "Water damage restoration",
+   "intent": "Cost",
+   "vol": 320,
+   "cpc_lo": 15.15,
+   "cpc_hi": 67.33
+  },
+  "water heater replacement cost calculator": {
+   "tool": "Water heater replacement",
+   "intent": "Calc",
+   "vol": 480,
+   "cpc_lo": null,
+   "cpc_hi": null
+  },
+  "water heater replacement cost": {
+   "tool": "Water heater replacement",
+   "intent": "Cost",
+   "vol": 40500,
+   "cpc_lo": 2.9,
+   "cpc_hi": 23.6
+  },
+  "water heater installation cost": {
+   "tool": "Water heater replacement",
+   "intent": "Cost",
+   "vol": 9900,
+   "cpc_lo": 3.14,
+   "cpc_hi": 22.18
+  },
+  "hot water heater replacement cost": {
+   "tool": "Water heater replacement",
+   "intent": "Cost",
+   "vol": 8100,
+   "cpc_lo": 2.81,
+   "cpc_hi": 20.81
+  },
+  "price of a water heater": {
+   "tool": "Water heater replacement",
+   "intent": "Cost",
+   "vol": 8100,
+   "cpc_lo": 0.68,
+   "cpc_hi": 9.86
+  },
+  "cost of new water heater": {
+   "tool": "Water heater replacement",
+   "intent": "Cost",
+   "vol": 5400,
+   "cpc_lo": 1.94,
+   "cpc_hi": 15.5
+  },
+  "water heater replacement cost 50 gallon": {
+   "tool": "Water heater replacement",
+   "intent": "Cost",
+   "vol": 3600,
+   "cpc_lo": 2.85,
+   "cpc_hi": 18.58
+  },
+  "gas water heater replacement cost": {
+   "tool": "Water heater replacement",
+   "intent": "Cost",
+   "vol": 3600,
+   "cpc_lo": 2.58,
+   "cpc_hi": 19.63
+  },
+  "average cost to replace water heater": {
+   "tool": "Water heater replacement",
+   "intent": "Cost",
+   "vol": 2900,
+   "cpc_lo": 2.6,
+   "cpc_hi": 15.19
+  },
+  "tankless water heater cost": {
+   "tool": "Tankless water heater",
+   "intent": "Cost",
+   "vol": 27100,
+   "cpc_lo": 0.48,
+   "cpc_hi": 8.58
+  },
+  "tankless water heater installation cost": {
+   "tool": "Tankless water heater",
+   "intent": "Cost",
+   "vol": 22200,
+   "cpc_lo": 2.43,
+   "cpc_hi": 16.0
+  },
+  "tankless water heater maintenance": {
+   "tool": "Tankless water heater",
+   "intent": "Info",
+   "vol": 14800,
+   "cpc_lo": 5.98,
+   "cpc_hi": 47.97
+  },
+  "how long does a roof last": {
+   "tool": "Roof lifespan (info tool)",
+   "intent": "Info",
+   "vol": 12100,
+   "cpc_lo": 2.22,
+   "cpc_hi": 9.23
+  },
+  "roof maintenance": {
+   "tool": "Roof lifespan (info tool)",
+   "intent": "Info",
+   "vol": 8100,
+   "cpc_lo": 7.89,
+   "cpc_hi": 46.85
+  },
+  "how long do metal roofs last": {
+   "tool": "Roof lifespan (info tool)",
+   "intent": "Info",
+   "vol": 4400,
+   "cpc_lo": 0.18,
+   "cpc_hi": 7.07
+  },
+  "water damage restoration near me": {
+   "tool": "Water damage restoration",
+   "intent": "Local",
+   "vol": 246000,
+   "cpc_lo": null,
+   "cpc_hi": null
+  },
+  "water damage restoration": {
+   "tool": "Water damage restoration",
+   "intent": "Service",
+   "vol": 90500,
+   "cpc_lo": null,
+   "cpc_hi": null
+  },
+  "water cleanup near me": {
+   "tool": "Water damage restoration",
+   "intent": "Local",
+   "vol": 60500,
+   "cpc_lo": null,
+   "cpc_hi": null
+  },
+  "restoration services water damage": {
+   "tool": "Water damage restoration",
+   "intent": "Service",
+   "vol": 60500,
+   "cpc_lo": null,
+   "cpc_hi": null
+  },
+  "flood restoration near me": {
+   "tool": "Water damage restoration",
+   "intent": "Local",
+   "vol": 49500,
+   "cpc_lo": null,
+   "cpc_hi": null
+  },
+  "water damage repair near me": {
+   "tool": "Water damage restoration",
+   "intent": "Local",
+   "vol": 49500,
+   "cpc_lo": null,
+   "cpc_hi": null
+  },
+  "emergency water removal near me": {
+   "tool": "Water damage restoration",
+   "intent": "Local",
+   "vol": 40500,
+   "cpc_lo": null,
+   "cpc_hi": null
+  },
+  "tankless water heater installation near me": {
+   "tool": "Tankless water heater",
+   "intent": "Local",
+   "vol": 5400,
+   "cpc_lo": null,
+   "cpc_hi": null
+  },
+  "plumbers near me free estimates": {
+   "tool": "Plumbing (general)",
+   "intent": "Local",
+   "vol": 2900,
+   "cpc_lo": null,
+   "cpc_hi": null
+  },
+  "replacing a heating element in a water heater": {
+   "tool": "Water heater replacement",
+   "intent": "How-to",
+   "vol": 6600,
+   "cpc_lo": null,
+   "cpc_hi": null
+  },
+  "repairing roof shingles": {
+   "tool": "Roof replacement & repair",
+   "intent": "How-to",
+   "vol": 4400,
+   "cpc_lo": null,
+   "cpc_hi": null
+  }
+ },
+ "P": [
+  {
+   "id": "K-T",
+   "type": "TOOL",
+   "tool": "Kitchen",
+   "title": "Kitchen Remodel Cost Calculator",
+   "url": "/kitchen-remodel-cost-calculator/",
+   "main": "kitchen remodel cost calculator",
+   "others": [
+    "kitchen remodel estimate"
+   ],
+   "note": "",
+   "kws": [
+    "kitchen remodel cost calculator",
+    "kitchen remodel estimate"
+   ],
+   "vol": 4990
+  },
+  {
+   "id": "K-1",
+   "type": "PILLAR",
+   "tool": "Kitchen",
+   "title": "Kitchen Remodel Cost in 2026: Average Prices by Size and Finish",
+   "url": "/kitchen-remodel-cost/",
+   "main": "kitchen remodel cost",
+   "others": [
+    "average kitchen remodel cost"
+   ],
+   "note": "Embed kitchen calculator; line items from tool sources",
+   "kws": [
+    "kitchen remodel cost",
+    "average kitchen remodel cost"
+   ],
+   "vol": 27600
+  },
+  {
+   "id": "K-2",
+   "type": "POST",
+   "tool": "Kitchen",
+   "title": "Cabinet Refacing Cost: Price per Kitchen and per Linear Foot",
+   "url": "/cabinet-refacing-cost/",
+   "main": "cabinet refacing cost",
+   "others": [
+    "refacing kitchen cabinets price"
+   ],
+   "note": "Needs dated refacing price source",
+   "kws": [
+    "cabinet refacing cost",
+    "refacing kitchen cabinets price"
+   ],
+   "vol": 8300
+  },
+  {
+   "id": "K-3",
+   "type": "POST",
+   "tool": "Kitchen",
+   "title": "Budget Kitchen Remodel: What You Can Get at Each Price Level",
+   "url": "/budget-kitchen-remodel/",
+   "main": "budget kitchen remodel",
+   "others": [],
+   "note": "Use tool's low-end lines; no invented tiers",
+   "kws": [
+    "budget kitchen remodel"
+   ],
+   "vol": 4400
+  },
+  {
+   "id": "K-4",
+   "type": "POST",
+   "tool": "Kitchen",
+   "title": "Small Kitchen Remodel Cost (and How to Renovate a Small Kitchen)",
+   "url": "/small-kitchen-remodel-cost/",
+   "main": "renovate small kitchen",
+   "others": [
+    "small kitchen remodel cost"
+   ],
+   "note": "",
+   "kws": [
+    "renovate small kitchen",
+    "small kitchen remodel cost"
+   ],
+   "vol": 4900
+  },
+  {
+   "id": "K-5",
+   "type": "POST",
+   "tool": "Kitchen",
+   "title": "Kitchen Cabinet Replacement Cost (with Cabinet Calculator)",
+   "url": "/kitchen-cabinet-replacement-cost/",
+   "main": "kitchen cabinet replacement cost",
+   "others": [
+    "kitchen cabinet cost calculator"
+   ],
+   "note": "Embed mini cabinet calculator",
+   "kws": [
+    "kitchen cabinet replacement cost",
+    "kitchen cabinet cost calculator"
+   ],
+   "vol": 2380
+  },
+  {
+   "id": "K-6",
+   "type": "POST",
+   "tool": "Kitchen",
+   "title": "Countertop Replacement Cost by Material (with Calculator)",
+   "url": "/countertop-replacement-cost/",
+   "main": "countertop replacement cost",
+   "others": [
+    "countertop cost calculator"
+   ],
+   "note": "Embed mini countertop calculator; needs per-sq-ft source by material",
+   "kws": [
+    "countertop replacement cost",
+    "countertop cost calculator"
+   ],
+   "vol": 2290
+  },
+  {
+   "id": "B-T",
+   "type": "TOOL",
+   "tool": "Bathroom",
+   "title": "Bathroom Remodel Cost Calculator",
+   "url": "/bathroom-remodel-cost-calculator/",
+   "main": "bathroom remodel cost calculator",
+   "others": [
+    "bathroom remodel cost estimator"
+   ],
+   "note": "",
+   "kws": [
+    "bathroom remodel cost calculator",
+    "bathroom remodel cost estimator"
+   ],
+   "vol": 8500
+  },
+  {
+   "id": "B-1",
+   "type": "PILLAR",
+   "tool": "Bathroom",
+   "title": "Bathroom Remodel Cost in 2026: Average Prices and Budget Guide",
+   "url": "/bathroom-remodel-cost/",
+   "main": "bathroom remodel cost",
+   "others": [
+    "average bathroom remodel cost",
+    "bath remodel budget"
+   ],
+   "note": "",
+   "kws": [
+    "bathroom remodel cost",
+    "average bathroom remodel cost",
+    "bath remodel budget"
+   ],
+   "vol": 44800
+  },
+  {
+   "id": "B-2",
+   "type": "POST",
+   "tool": "Bathroom",
+   "title": "Small Bathroom Renovation Cost: Prices for 5x8 and Half Baths",
+   "url": "/small-bathroom-renovation-cost/",
+   "main": "renovate small bathroom",
+   "others": [],
+   "note": "",
+   "kws": [
+    "renovate small bathroom"
+   ],
+   "vol": 14800
+  },
+  {
+   "id": "B-3",
+   "type": "POST",
+   "tool": "Bathroom",
+   "title": "Walk-In Shower Cost (with Shower Remodel Calculator)",
+   "url": "/walk-in-shower-cost/",
+   "main": "walk in shower cost",
+   "others": [
+    "shower remodel cost calculator"
+   ],
+   "note": "Embed mini shower calculator",
+   "kws": [
+    "walk in shower cost",
+    "shower remodel cost calculator"
+   ],
+   "vol": 7320
+  },
+  {
+   "id": "B-4",
+   "type": "POST",
+   "tool": "Bathroom",
+   "title": "Bathroom Addition Cost: Adding a Full or Half Bath",
+   "url": "/bathroom-addition-cost/",
+   "main": "bathroom addition cost",
+   "others": [],
+   "note": "Needs dated addition price source",
+   "kws": [
+    "bathroom addition cost"
+   ],
+   "vol": 6600
+  },
+  {
+   "id": "B-5",
+   "type": "POST",
+   "tool": "Bathroom",
+   "title": "Bathtub Replacement Cost by Tub Type",
+   "url": "/bathtub-replacement-cost/",
+   "main": "bathtub replacement cost",
+   "others": [],
+   "note": "",
+   "kws": [
+    "bathtub replacement cost"
+   ],
+   "vol": 3600
+  },
+  {
+   "id": "R-T",
+   "type": "TOOL",
+   "tool": "Roof",
+   "title": "Roof Replacement Cost Calculator",
+   "url": "/roof-replacement-cost-calculator/",
+   "main": "roof replacement cost calculator",
+   "others": [
+    "reroof cost calculator",
+    "roof replacement estimate",
+    "new roof cost calculator"
+   ],
+   "note": "",
+   "kws": [
+    "roof replacement cost calculator",
+    "reroof cost calculator",
+    "roof replacement estimate",
+    "new roof cost calculator"
+   ],
+   "vol": 8980
+  },
+  {
+   "id": "R-N1",
+   "type": "NEWTOOL",
+   "tool": "Roof",
+   "title": "Roofing Calculator: Roof Size and Squares",
+   "url": "/roofing-calculator/",
+   "main": "roofing calculator (roof size)",
+   "others": [
+    "roofing square calculator",
+    "estimate roof square footage"
+   ],
+   "note": "Measurement tool; reuse roofArea() from engine",
+   "kws": [
+    "roofing calculator (roof size)",
+    "roofing square calculator",
+    "estimate roof square footage"
+   ],
+   "vol": 30200
+  },
+  {
+   "id": "R-N2",
+   "type": "NEWTOOL",
+   "tool": "Roof",
+   "title": "Roof Pitch Calculator",
+   "url": "/roof-pitch-calculator/",
+   "main": "roof pitch calculator",
+   "others": [],
+   "note": "Rise/run, angle, multiplier",
+   "kws": [
+    "roof pitch calculator"
+   ],
+   "vol": 18100
+  },
+  {
+   "id": "R-N3",
+   "type": "NEWTOOL",
+   "tool": "Roof",
+   "title": "Rafter Length Calculator",
+   "url": "/rafter-calculator/",
+   "main": "rafter calculator",
+   "others": [
+    "rafter length calculator"
+   ],
+   "note": "Geometry only",
+   "kws": [
+    "rafter calculator",
+    "rafter length calculator"
+   ],
+   "vol": 12000
+  },
+  {
+   "id": "R-N4",
+   "type": "NEWTOOL",
+   "tool": "Roof",
+   "title": "Shingle Calculator: Bundles and Squares",
+   "url": "/shingle-calculator/",
+   "main": "shingle calculator",
+   "others": [],
+   "note": "3 bundles per square plus waste",
+   "kws": [
+    "shingle calculator"
+   ],
+   "vol": 5400
+  },
+  {
+   "id": "R-1",
+   "type": "PILLAR",
+   "tool": "Roof",
+   "title": "Roof Replacement Cost in 2026: Average Price by Material and Size",
+   "url": "/roof-replacement-cost/",
+   "main": "cost for roof replacement",
+   "others": [
+    "average cost for a roof replacement",
+    "asphalt shingle roof replacement"
+   ],
+   "note": "",
+   "kws": [
+    "cost for roof replacement",
+    "average cost for a roof replacement",
+    "asphalt shingle roof replacement"
+   ],
+   "vol": 29100
+  },
+  {
+   "id": "R-2",
+   "type": "POST",
+   "tool": "Roof",
+   "title": "Metal Roof Cost: Installed Price for Steel, Aluminum and Standing Seam",
+   "url": "/metal-roof-cost/",
+   "main": "metal roof cost",
+   "others": [
+    "metal roof installation cost",
+    "standing seam metal roof cost"
+   ],
+   "note": "",
+   "kws": [
+    "metal roof cost",
+    "metal roof installation cost",
+    "standing seam metal roof cost"
+   ],
+   "vol": 23800
+  },
+  {
+   "id": "R-3",
+   "type": "POST",
+   "tool": "Roof",
+   "title": "Roof Repair Cost by Problem (with Calculator)",
+   "url": "/roof-repair-cost/",
+   "main": "roof repair cost",
+   "others": [
+    "roof repair cost calculator"
+   ],
+   "note": "Embed mini repair calculator; needs repair price source",
+   "kws": [
+    "roof repair cost",
+    "roof repair cost calculator"
+   ],
+   "vol": 6280
+  },
+  {
+   "id": "R-4",
+   "type": "POST",
+   "tool": "Roof",
+   "title": "How Much Do Roofers Charge? Labor and Price per Square",
+   "url": "/roofer-cost/",
+   "main": "roofer cost",
+   "others": [],
+   "note": "",
+   "kws": [
+    "roofer cost"
+   ],
+   "vol": 4400
+  },
+  {
+   "id": "R-5",
+   "type": "POST",
+   "tool": "Roof",
+   "title": "Repairing Roof Shingles: When to DIY and What a Pro Charges",
+   "url": "/repairing-roof-shingles/",
+   "main": "repairing roof shingles",
+   "others": [],
+   "note": "How-to intent; safety first",
+   "kws": [
+    "repairing roof shingles"
+   ],
+   "vol": 4400
+  },
+  {
+   "id": "R-6",
+   "type": "LIVE",
+   "tool": "Roof",
+   "title": "How Long Does a Roof Last? Roof Lifespan Calculator",
+   "url": "/how-long-does-a-roof-last/",
+   "main": "how long does a roof last",
+   "others": [
+    "how long do metal roofs last"
+   ],
+   "note": "Already built (interactive guide)",
+   "kws": [
+    "how long does a roof last",
+    "how long do metal roofs last"
+   ],
+   "vol": 16500
+  },
+  {
+   "id": "R-7",
+   "type": "POST",
+   "tool": "Roof",
+   "title": "Roof Maintenance Checklist by Season",
+   "url": "/roof-maintenance/",
+   "main": "roof maintenance",
+   "others": [],
+   "note": "Info; link to lifespan guide",
+   "kws": [
+    "roof maintenance"
+   ],
+   "vol": 8100
+  },
+  {
+   "id": "T-T",
+   "type": "TOOL",
+   "tool": "Tree",
+   "title": "Tree Removal Cost Calculator",
+   "url": "/tree-removal-cost-calculator/",
+   "main": "tree removal cost calculator",
+   "others": [
+    "tree cutting estimates",
+    "estimate for tree removal",
+    "tree removal cost estimator"
+   ],
+   "note": "",
+   "kws": [
+    "tree removal cost calculator",
+    "tree cutting estimates",
+    "estimate for tree removal",
+    "tree removal cost estimator"
+   ],
+   "vol": 10900
+  },
+  {
+   "id": "T-1",
+   "type": "PILLAR",
+   "tool": "Tree",
+   "title": "Tree Removal Cost in 2026: Price by Height and Type",
+   "url": "/tree-removal-cost/",
+   "main": "tree removal cost",
+   "others": [
+    "average tree removal cost"
+   ],
+   "note": "",
+   "kws": [
+    "tree removal cost",
+    "average tree removal cost"
+   ],
+   "vol": 12800
+  },
+  {
+   "id": "T-2",
+   "type": "POST",
+   "tool": "Tree",
+   "title": "Stump Grinding vs Stump Removal Cost (with Calculator)",
+   "url": "/stump-grinding-cost/",
+   "main": "stump grinding cost",
+   "others": [
+    "stump removal cost",
+    "stump removal cost calculator"
+   ],
+   "note": "One post for both: same intent",
+   "kws": [
+    "stump grinding cost",
+    "stump removal cost",
+    "stump removal cost calculator"
+   ],
+   "vol": 9010
+  },
+  {
+   "id": "T-3",
+   "type": "POST",
+   "tool": "Tree",
+   "title": "Tree Trimming Cost by Tree Size",
+   "url": "/tree-trimming-cost/",
+   "main": "tree trimming cost",
+   "others": [],
+   "note": "",
+   "kws": [
+    "tree trimming cost"
+   ],
+   "vol": 4400
+  },
+  {
+   "id": "T-4",
+   "type": "POST",
+   "tool": "Tree",
+   "title": "Low-Cost Tree Removal: Ways to Pay Less (and When It Is Free)",
+   "url": "/low-cost-tree-removal/",
+   "main": "low cost tree removal",
+   "others": [],
+   "note": "Only sourced programs; no invented free offers",
+   "kws": [
+    "low cost tree removal"
+   ],
+   "vol": 2900
+  },
+  {
+   "id": "F-T",
+   "type": "TOOL",
+   "tool": "Fence",
+   "title": "Fence Cost Calculator",
+   "url": "/fence-cost-calculator/",
+   "main": "fence cost calculator",
+   "others": [
+    "fence installation cost calculator",
+    "fence cost estimator"
+   ],
+   "note": "",
+   "kws": [
+    "fence cost calculator",
+    "fence installation cost calculator",
+    "fence cost estimator"
+   ],
+   "vol": 5600
+  },
+  {
+   "id": "F-N1",
+   "type": "NEWTOOL",
+   "tool": "Fence",
+   "title": "Fence Calculator: Posts, Panels and Pickets",
+   "url": "/fence-calculator/",
+   "main": "fence calculator",
+   "others": [
+    "fence picket calculator"
+   ],
+   "note": "Materials quantities",
+   "kws": [
+    "fence calculator",
+    "fence picket calculator"
+   ],
+   "vol": 12800
+  },
+  {
+   "id": "F-N2",
+   "type": "NEWTOOL",
+   "tool": "Fence",
+   "title": "Fence Post Depth Calculator",
+   "url": "/fence-post-depth-calculator/",
+   "main": "fence post depth calculator",
+   "others": [],
+   "note": "Rule-of-thumb depth + frost line note",
+   "kws": [
+    "fence post depth calculator"
+   ],
+   "vol": 5400
+  },
+  {
+   "id": "F-1",
+   "type": "PILLAR",
+   "tool": "Fence",
+   "title": "Fence Installation Cost in 2026: Price per Foot by Material",
+   "url": "/fence-installation-cost/",
+   "main": "fence installation cost",
+   "others": [],
+   "note": "",
+   "kws": [
+    "fence installation cost"
+   ],
+   "vol": 9900
+  },
+  {
+   "id": "F-2",
+   "type": "POST",
+   "tool": "Fence",
+   "title": "Chain Link Fence Cost: Installed Price per Foot (with Calculator)",
+   "url": "/chain-link-fence-cost/",
+   "main": "cost of a chain link fence installed",
+   "others": [
+    "chain link fence cost",
+    "chain link fence cost per foot",
+    "chain link fence cost calculator"
+   ],
+   "note": "Embed fence tool preset to chain link",
+   "kws": [
+    "cost of a chain link fence installed",
+    "chain link fence cost",
+    "chain link fence cost per foot",
+    "chain link fence cost calculator"
+   ],
+   "vol": 33400
+  },
+  {
+   "id": "F-3",
+   "type": "POST",
+   "tool": "Fence",
+   "title": "Vinyl Fence Cost: Installation Price per Foot",
+   "url": "/vinyl-fence-cost/",
+   "main": "vinyl fence installation cost",
+   "others": [
+    "vinyl fence cost"
+   ],
+   "note": "",
+   "kws": [
+    "vinyl fence installation cost",
+    "vinyl fence cost"
+   ],
+   "vol": 10200
+  },
+  {
+   "id": "F-4",
+   "type": "POST",
+   "tool": "Fence",
+   "title": "Wood Fence Cost: Installation Price by Wood Type",
+   "url": "/wood-fence-cost/",
+   "main": "wood fence installation cost",
+   "others": [
+    "wood fence cost"
+   ],
+   "note": "",
+   "kws": [
+    "wood fence installation cost",
+    "wood fence cost"
+   ],
+   "vol": 6800
+  },
+  {
+   "id": "F-5",
+   "type": "POST",
+   "tool": "Fence",
+   "title": "Privacy Fence Cost by Material and Height",
+   "url": "/privacy-fence-cost/",
+   "main": "privacy fence cost",
+   "others": [],
+   "note": "",
+   "kws": [
+    "privacy fence cost"
+   ],
+   "vol": 3600
+  },
+  {
+   "id": "F-6",
+   "type": "POST",
+   "tool": "Fence",
+   "title": "Aluminum Fence Installation Cost",
+   "url": "/aluminum-fence-cost/",
+   "main": "aluminum fence installation cost",
+   "others": [],
+   "note": "",
+   "kws": [
+    "aluminum fence installation cost"
+   ],
+   "vol": 1900
+  },
+  {
+   "id": "F-7",
+   "type": "POST",
+   "tool": "Fence",
+   "title": "Invisible Dog Fence Cost: Wired vs Wireless",
+   "url": "/invisible-fence-cost/",
+   "main": "invisible fence cost",
+   "others": [],
+   "note": "Different data (pet fence); needs own source",
+   "kws": [
+    "invisible fence cost"
+   ],
+   "vol": 2400
+  },
+  {
+   "id": "P-T",
+   "type": "TOOL",
+   "tool": "Plumbing",
+   "title": "Plumbing Cost Estimator",
+   "url": "/plumbing-cost-estimator/",
+   "main": "plumbing cost estimator",
+   "others": [],
+   "note": "",
+   "kws": [
+    "plumbing cost estimator"
+   ],
+   "vol": 880
+  },
+  {
+   "id": "P-1",
+   "type": "POST",
+   "tool": "Plumbing",
+   "title": "Plumber Hourly Rate in 2026 (and Service Call Fees)",
+   "url": "/plumber-hourly-rate/",
+   "main": "plumber hourly rate",
+   "others": [],
+   "note": "BLS plumber wage + published rates",
+   "kws": [
+    "plumber hourly rate"
+   ],
+   "vol": 2400
+  },
+  {
+   "id": "P-2",
+   "type": "POST",
+   "tool": "Plumbing",
+   "title": "Whole-House Repiping Cost (with Calculator)",
+   "url": "/house-repiping-cost/",
+   "main": "house repiping cost",
+   "others": [
+    "whole house repipe cost",
+    "house repiping cost calculator"
+   ],
+   "note": "Embed mini repipe calculator; needs source",
+   "kws": [
+    "house repiping cost",
+    "whole house repipe cost",
+    "house repiping cost calculator"
+   ],
+   "vol": 1150
+  },
+  {
+   "id": "P-3",
+   "type": "POST",
+   "tool": "Plumbing",
+   "title": "Burst Pipe Repair Cost: What to Expect",
+   "url": "/burst-pipe-repair-cost/",
+   "main": "cost of fixing burst pipe",
+   "others": [],
+   "note": "Link to water damage tool",
+   "kws": [
+    "cost of fixing burst pipe"
+   ],
+   "vol": 480
+  },
+  {
+   "id": "M-T",
+   "type": "TOOL",
+   "tool": "Mold",
+   "title": "Mold Remediation Cost Calculator",
+   "url": "/mold-remediation-cost-calculator/",
+   "main": "mold remediation cost calculator",
+   "others": [],
+   "note": "",
+   "kws": [
+    "mold remediation cost calculator"
+   ],
+   "vol": 1900
+  },
+  {
+   "id": "M-1",
+   "type": "PILLAR",
+   "tool": "Mold",
+   "title": "Mold Remediation Cost in 2026: Price per Square Foot",
+   "url": "/mold-remediation-cost/",
+   "main": "mold remediation cost",
+   "others": [
+    "average cost of mold remediation",
+    "cost per square foot mold remediation",
+    "servpro mold remediation cost"
+   ],
+   "note": "Servpro: mention only with a sourced price; else franchise vs local section",
+   "kws": [
+    "mold remediation cost",
+    "average cost of mold remediation",
+    "cost per square foot mold remediation",
+    "servpro mold remediation cost"
+   ],
+   "vol": 12090
+  },
+  {
+   "id": "M-2",
+   "type": "POST",
+   "tool": "Mold",
+   "title": "Mold Inspection Cost and Testing Prices",
+   "url": "/mold-inspection-cost/",
+   "main": "cost of mold inspection",
+   "others": [],
+   "note": "",
+   "kws": [
+    "cost of mold inspection"
+   ],
+   "vol": 4400
+  },
+  {
+   "id": "M-3",
+   "type": "POST",
+   "tool": "Mold",
+   "title": "Black Mold Removal Cost",
+   "url": "/black-mold-removal-cost/",
+   "main": "black mold removal cost",
+   "others": [],
+   "note": "",
+   "kws": [
+    "black mold removal cost"
+   ],
+   "vol": 1300
+  },
+  {
+   "id": "M-4",
+   "type": "POST",
+   "tool": "Mold",
+   "title": "Attic and Basement Mold Remediation Cost",
+   "url": "/attic-basement-mold-remediation-cost/",
+   "main": "attic mold remediation cost",
+   "others": [
+    "basement mold remediation cost"
+   ],
+   "note": "One post, two sections",
+   "kws": [
+    "attic mold remediation cost",
+    "basement mold remediation cost"
+   ],
+   "vol": 1880
+  },
+  {
+   "id": "W-T",
+   "type": "TOOL",
+   "tool": "Water damage",
+   "title": "Water Damage Restoration Cost Calculator",
+   "url": "/water-damage-restoration-cost-calculator/",
+   "main": "water damage repair cost calculator",
+   "others": [
+    "water damage restoration cost calculator"
+   ],
+   "note": "",
+   "kws": [
+    "water damage repair cost calculator",
+    "water damage restoration cost calculator"
+   ],
+   "vol": 460
+  },
+  {
+   "id": "W-1",
+   "type": "PILLAR",
+   "tool": "Water damage",
+   "title": "Water Damage Restoration Cost in 2026: Price by Category and Area",
+   "url": "/water-damage-restoration-cost/",
+   "main": "water damage restoration cost",
+   "others": [
+    "water damage repair cost",
+    "water damage restoration",
+    "restoration services water damage"
+   ],
+   "note": "Service-intent secondaries are hard to rank; cover with a 'what restorers do' section",
+   "kws": [
+    "water damage restoration cost",
+    "water damage repair cost",
+    "water damage restoration",
+    "restoration services water damage"
+   ],
+   "vol": 152040
+  },
+  {
+   "id": "W-2",
+   "type": "POST",
+   "tool": "Water damage",
+   "title": "Ceiling Water Damage Repair Cost",
+   "url": "/ceiling-water-damage-repair-cost/",
+   "main": "ceiling water damage repair cost",
+   "others": [],
+   "note": "",
+   "kws": [
+    "ceiling water damage repair cost"
+   ],
+   "vol": 880
+  },
+  {
+   "id": "H-T",
+   "type": "TOOL",
+   "tool": "Water heater",
+   "title": "Water Heater Replacement Cost Calculator",
+   "url": "/water-heater-replacement-cost-calculator/",
+   "main": "water heater replacement cost calculator",
+   "others": [],
+   "note": "",
+   "kws": [
+    "water heater replacement cost calculator"
+   ],
+   "vol": 480
+  },
+  {
+   "id": "H-1",
+   "type": "LIVE",
+   "tool": "Water heater",
+   "title": "Water Heater Replacement Cost in 2026: By Type, Size and ZIP",
+   "url": "/water-heater-replacement-cost/",
+   "main": "water heater replacement cost",
+   "others": [
+    "hot water heater replacement cost",
+    "water heater installation cost",
+    "cost of new water heater",
+    "average cost to replace water heater"
+   ],
+   "note": "Sample written in preview; finish to full length",
+   "kws": [
+    "water heater replacement cost",
+    "hot water heater replacement cost",
+    "water heater installation cost",
+    "cost of new water heater",
+    "average cost to replace water heater"
+   ],
+   "vol": 66800
+  },
+  {
+   "id": "H-2",
+   "type": "POST",
+   "tool": "Water heater",
+   "title": "50-Gallon Water Heater Replacement Cost",
+   "url": "/50-gallon-water-heater-replacement-cost/",
+   "main": "water heater replacement cost 50 gallon",
+   "others": [],
+   "note": "",
+   "kws": [
+    "water heater replacement cost 50 gallon"
+   ],
+   "vol": 3600
+  },
+  {
+   "id": "H-3",
+   "type": "POST",
+   "tool": "Water heater",
+   "title": "Gas Water Heater Replacement Cost",
+   "url": "/gas-water-heater-replacement-cost/",
+   "main": "gas water heater replacement cost",
+   "others": [],
+   "note": "",
+   "kws": [
+    "gas water heater replacement cost"
+   ],
+   "vol": 3600
+  },
+  {
+   "id": "H-4",
+   "type": "POST",
+   "tool": "Water heater",
+   "title": "Water Heater Prices: Unit Cost by Type and Size",
+   "url": "/water-heater-prices/",
+   "main": "price of a water heater",
+   "others": [],
+   "note": "Product price intent: unit-only prices, sourced",
+   "kws": [
+    "price of a water heater"
+   ],
+   "vol": 8100
+  },
+  {
+   "id": "H-5",
+   "type": "POST",
+   "tool": "Water heater",
+   "title": "Replacing a Water Heater Heating Element: Steps and Cost",
+   "url": "/replace-water-heater-element/",
+   "main": "replacing a heating element in a water heater",
+   "others": [],
+   "note": "How-to; electrical safety",
+   "kws": [
+    "replacing a heating element in a water heater"
+   ],
+   "vol": 6600
+  },
+  {
+   "id": "TL-T",
+   "type": "TOOL",
+   "tool": "Tankless",
+   "title": "Tankless Water Heater Cost Calculator",
+   "url": "/tankless-water-heater-cost-calculator/",
+   "main": "tankless water heater cost",
+   "others": [
+    "tankless water heater installation cost"
+   ],
+   "note": "No calculator keywords exist, so the tool page owns the cost terms (no separate pillar, avoids cannibalization)",
+   "kws": [
+    "tankless water heater cost",
+    "tankless water heater installation cost"
+   ],
+   "vol": 49300
+  },
+  {
+   "id": "TL-1",
+   "type": "POST",
+   "tool": "Tankless",
+   "title": "Tankless Water Heater Maintenance: Flushing and Yearly Cost",
+   "url": "/tankless-water-heater-maintenance/",
+   "main": "tankless water heater maintenance",
+   "others": [],
+   "note": "",
+   "kws": [
+    "tankless water heater maintenance"
+   ],
+   "vol": 14800
+  },
+  {
+   "id": "L-water damage",
+   "type": "LOCAL",
+   "tool": "Water damage",
+   "title": "Rank & Rent / lead pages (not blog)",
+   "url": "-",
+   "main": "water damage restoration near me",
+   "others": [],
+   "note": "'near me' = find a company now; a blog cannot rank. Use Rank & Rent city sites",
+   "kws": [
+    "water damage restoration near me"
+   ],
+   "vol": 246000
+  },
+  {
+   "id": "L-water cleanu",
+   "type": "LOCAL",
+   "tool": "Water damage",
+   "title": "Rank & Rent / lead pages (not blog)",
+   "url": "-",
+   "main": "water cleanup near me",
+   "others": [],
+   "note": "'near me' = find a company now; a blog cannot rank. Use Rank & Rent city sites",
+   "kws": [
+    "water cleanup near me"
+   ],
+   "vol": 60500
+  },
+  {
+   "id": "L-flood restor",
+   "type": "LOCAL",
+   "tool": "Water damage",
+   "title": "Rank & Rent / lead pages (not blog)",
+   "url": "-",
+   "main": "flood restoration near me",
+   "others": [],
+   "note": "'near me' = find a company now; a blog cannot rank. Use Rank & Rent city sites",
+   "kws": [
+    "flood restoration near me"
+   ],
+   "vol": 49500
+  },
+  {
+   "id": "L-water damage",
+   "type": "LOCAL",
+   "tool": "Water damage",
+   "title": "Rank & Rent / lead pages (not blog)",
+   "url": "-",
+   "main": "water damage repair near me",
+   "others": [],
+   "note": "'near me' = find a company now; a blog cannot rank. Use Rank & Rent city sites",
+   "kws": [
+    "water damage repair near me"
+   ],
+   "vol": 49500
+  },
+  {
+   "id": "L-emergency wa",
+   "type": "LOCAL",
+   "tool": "Water damage",
+   "title": "Rank & Rent / lead pages (not blog)",
+   "url": "-",
+   "main": "emergency water removal near me",
+   "others": [],
+   "note": "'near me' = find a company now; a blog cannot rank. Use Rank & Rent city sites",
+   "kws": [
+    "emergency water removal near me"
+   ],
+   "vol": 40500
+  },
+  {
+   "id": "L-tankless",
+   "type": "LOCAL",
+   "tool": "Tankless",
+   "title": "Lead pages later (not blog)",
+   "url": "-",
+   "main": "tankless water heater installation near me",
+   "others": [],
+   "note": "Local intent",
+   "kws": [
+    "tankless water heater installation near me"
+   ],
+   "vol": 5400
+  },
+  {
+   "id": "L-plumbers",
+   "type": "LOCAL",
+   "tool": "Plumbing",
+   "title": "Lead pages later (not blog)",
+   "url": "-",
+   "main": "plumbers near me free estimates",
+   "others": [],
+   "note": "Local intent",
+   "kws": [
+    "plumbers near me free estimates"
+   ],
+   "vol": 2900
+  }
+ ]
+}
