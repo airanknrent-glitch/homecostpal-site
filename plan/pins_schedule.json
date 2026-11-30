@@ -1,0 +1,389 @@
+{
+ "pins": [
+  {
+   "id": "mold-remediation-cost-calculator-cost",
+   "slug": "mold-remediation-cost-calculator",
+   "variant": "cost",
+   "date": "2026-11-30",
+   "slot": "19:00"
+  },
+  {
+   "id": "kitchen-remodel-cost-calculator-cost",
+   "slug": "kitchen-remodel-cost-calculator",
+   "variant": "cost",
+   "date": "2026-11-30",
+   "slot": "19:00"
+  },
+  {
+   "id": "bathroom-remodel-cost-calculator-cost",
+   "slug": "bathroom-remodel-cost-calculator",
+   "variant": "cost",
+   "date": "2026-11-30",
+   "slot": "19:00"
+  },
+  {
+   "id": "roof-replacement-cost-calculator-cost",
+   "slug": "roof-replacement-cost-calculator",
+   "variant": "cost",
+   "date": "2026-11-30",
+   "slot": "19:00"
+  },
+  {
+   "id": "tree-removal-cost-calculator-cost",
+   "slug": "tree-removal-cost-calculator",
+   "variant": "cost",
+   "date": "2026-11-30",
+   "slot": "19:00"
+  },
+  {
+   "id": "fence-cost-calculator-cost",
+   "slug": "fence-cost-calculator",
+   "variant": "cost",
+   "date": "2026-11-30",
+   "slot": "19:00"
+  },
+  {
+   "id": "plumbing-cost-estimator-cost",
+   "slug": "plumbing-cost-estimator",
+   "variant": "cost",
+   "date": "2026-11-30",
+   "slot": "19:00"
+  },
+  {
+   "id": "water-damage-restoration-cost-calculator-cost",
+   "slug": "water-damage-restoration-cost-calculator",
+   "variant": "cost",
+   "date": "2026-12-01",
+   "slot": "19:00"
+  },
+  {
+   "id": "mold-remediation-cost-cost",
+   "slug": "mold-remediation-cost",
+   "variant": "cost",
+   "date": "2026-12-01",
+   "slot": "23:00"
+  },
+  {
+   "id": "water-damage-restoration-cost-cost",
+   "slug": "water-damage-restoration-cost",
+   "variant": "cost",
+   "date": "2026-12-02",
+   "slot": "15:00"
+  },
+  {
+   "id": "water-damage-restoration-cost",
+   "slug": "water-damage-restoration",
+   "variant": "cost",
+   "date": "2026-12-02",
+   "slot": "19:00"
+  },
+  {
+   "id": "ceiling-water-damage-repair-cost-cost",
+   "slug": "ceiling-water-damage-repair-cost",
+   "variant": "cost",
+   "date": "2026-12-02",
+   "slot": "23:00"
+  },
+  {
+   "id": "water-heater-replacement-cost-calculator-cost",
+   "slug": "water-heater-replacement-cost-calculator",
+   "variant": "cost",
+   "date": "2026-12-05",
+   "slot": "15:00"
+  },
+  {
+   "id": "tankless-water-heater-cost-calculator-cost",
+   "slug": "tankless-water-heater-cost-calculator",
+   "variant": "cost",
+   "date": "2026-12-05",
+   "slot": "19:00"
+  },
+  {
+   "id": "water-heater-replacement-cost-cost",
+   "slug": "water-heater-replacement-cost",
+   "variant": "cost",
+   "date": "2026-12-05",
+   "slot": "23:00"
+  },
+  {
+   "id": "kitchen-remodel-cost-cost",
+   "slug": "kitchen-remodel-cost",
+   "variant": "cost",
+   "date": "2026-12-06",
+   "slot": "15:00"
+  },
+  {
+   "id": "bathroom-remodel-cost-cost",
+   "slug": "bathroom-remodel-cost",
+   "variant": "cost",
+   "date": "2026-12-06",
+   "slot": "19:00"
+  },
+  {
+   "id": "roof-replacement-cost-cost",
+   "slug": "roof-replacement-cost",
+   "variant": "cost",
+   "date": "2026-12-06",
+   "slot": "23:00"
+  },
+  {
+   "id": "tree-removal-cost-cost",
+   "slug": "tree-removal-cost",
+   "variant": "cost",
+   "date": "2026-12-07",
+   "slot": "15:00"
+  },
+  {
+   "id": "fence-installation-cost-cost",
+   "slug": "fence-installation-cost",
+   "variant": "cost",
+   "date": "2026-12-07",
+   "slot": "19:00"
+  },
+  {
+   "id": "chain-link-fence-cost-cost",
+   "slug": "chain-link-fence-cost",
+   "variant": "cost",
+   "date": "2026-12-07",
+   "slot": "23:00"
+  },
+  {
+   "id": "mold-remediation-cost-calculator-calc",
+   "slug": "mold-remediation-cost-calculator",
+   "variant": "calc",
+   "date": "2026-12-08",
+   "slot": "15:00"
+  },
+  {
+   "id": "water-damage-restoration-cost-calculator-calc",
+   "slug": "water-damage-restoration-cost-calculator",
+   "variant": "calc",
+   "date": "2026-12-08",
+   "slot": "19:00"
+  },
+  {
+   "id": "mold-remediation-cost-calc",
+   "slug": "mold-remediation-cost",
+   "variant": "calc",
+   "date": "2026-12-08",
+   "slot": "23:00"
+  },
+  {
+   "id": "water-damage-restoration-cost-calc",
+   "slug": "water-damage-restoration-cost",
+   "variant": "calc",
+   "date": "2026-12-09",
+   "slot": "15:00"
+  },
+  {
+   "id": "water-damage-restoration-calc",
+   "slug": "water-damage-restoration",
+   "variant": "calc",
+   "date": "2026-12-09",
+   "slot": "19:00"
+  },
+  {
+   "id": "ceiling-water-damage-repair-cost-calc",
+   "slug": "ceiling-water-damage-repair-cost",
+   "variant": "calc",
+   "date": "2026-12-09",
+   "slot": "23:00"
+  },
+  {
+   "id": "kitchen-remodel-cost-calculator-calc",
+   "slug": "kitchen-remodel-cost-calculator",
+   "variant": "calc",
+   "date": "2026-12-10",
+   "slot": "15:00"
+  },
+  {
+   "id": "bathroom-remodel-cost-calculator-calc",
+   "slug": "bathroom-remodel-cost-calculator",
+   "variant": "calc",
+   "date": "2026-12-10",
+   "slot": "19:00"
+  },
+  {
+   "id": "roof-replacement-cost-calculator-calc",
+   "slug": "roof-replacement-cost-calculator",
+   "variant": "calc",
+   "date": "2026-12-10",
+   "slot": "23:00"
+  },
+  {
+   "id": "tree-removal-cost-calculator-calc",
+   "slug": "tree-removal-cost-calculator",
+   "variant": "calc",
+   "date": "2026-12-11",
+   "slot": "15:00"
+  },
+  {
+   "id": "fence-cost-calculator-calc",
+   "slug": "fence-cost-calculator",
+   "variant": "calc",
+   "date": "2026-12-11",
+   "slot": "19:00"
+  },
+  {
+   "id": "plumbing-cost-estimator-calc",
+   "slug": "plumbing-cost-estimator",
+   "variant": "calc",
+   "date": "2026-12-11",
+   "slot": "23:00"
+  },
+  {
+   "id": "water-heater-replacement-cost-calculator-calc",
+   "slug": "water-heater-replacement-cost-calculator",
+   "variant": "calc",
+   "date": "2026-12-12",
+   "slot": "15:00"
+  },
+  {
+   "id": "tankless-water-heater-cost-calculator-calc",
+   "slug": "tankless-water-heater-cost-calculator",
+   "variant": "calc",
+   "date": "2026-12-12",
+   "slot": "19:00"
+  },
+  {
+   "id": "water-heater-replacement-cost-calc",
+   "slug": "water-heater-replacement-cost",
+   "variant": "calc",
+   "date": "2026-12-12",
+   "slot": "23:00"
+  },
+  {
+   "id": "how-long-does-a-roof-last-calc",
+   "slug": "how-long-does-a-roof-last",
+   "variant": "calc",
+   "date": "2026-12-13",
+   "slot": "15:00"
+  },
+  {
+   "id": "kitchen-remodel-cost-calc",
+   "slug": "kitchen-remodel-cost",
+   "variant": "calc",
+   "date": "2026-12-13",
+   "slot": "19:00"
+  },
+  {
+   "id": "bathroom-remodel-cost-calc",
+   "slug": "bathroom-remodel-cost",
+   "variant": "calc",
+   "date": "2026-12-13",
+   "slot": "23:00"
+  },
+  {
+   "id": "roof-replacement-cost-calc",
+   "slug": "roof-replacement-cost",
+   "variant": "calc",
+   "date": "2026-12-14",
+   "slot": "15:00"
+  },
+  {
+   "id": "tree-removal-cost-calc",
+   "slug": "tree-removal-cost",
+   "variant": "calc",
+   "date": "2026-12-14",
+   "slot": "19:00"
+  },
+  {
+   "id": "fence-installation-cost-calc",
+   "slug": "fence-installation-cost",
+   "variant": "calc",
+   "date": "2026-12-14",
+   "slot": "23:00"
+  },
+  {
+   "id": "chain-link-fence-cost-calc",
+   "slug": "chain-link-fence-cost",
+   "variant": "calc",
+   "date": "2026-12-15",
+   "slot": "15:00"
+  },
+  {
+   "id": "mold-remediation-cost-guide",
+   "slug": "mold-remediation-cost",
+   "variant": "guide",
+   "date": "2026-12-15",
+   "slot": "19:00"
+  },
+  {
+   "id": "water-damage-restoration-cost-guide",
+   "slug": "water-damage-restoration-cost",
+   "variant": "guide",
+   "date": "2026-12-15",
+   "slot": "23:00"
+  },
+  {
+   "id": "water-damage-restoration-guide",
+   "slug": "water-damage-restoration",
+   "variant": "guide",
+   "date": "2026-12-16",
+   "slot": "15:00"
+  },
+  {
+   "id": "ceiling-water-damage-repair-cost-guide",
+   "slug": "ceiling-water-damage-repair-cost",
+   "variant": "guide",
+   "date": "2026-12-16",
+   "slot": "19:00"
+  },
+  {
+   "id": "water-heater-replacement-cost-guide",
+   "slug": "water-heater-replacement-cost",
+   "variant": "guide",
+   "date": "2026-12-16",
+   "slot": "23:00"
+  },
+  {
+   "id": "how-long-does-a-roof-last-guide",
+   "slug": "how-long-does-a-roof-last",
+   "variant": "guide",
+   "date": "2026-12-17",
+   "slot": "15:00"
+  },
+  {
+   "id": "kitchen-remodel-cost-guide",
+   "slug": "kitchen-remodel-cost",
+   "variant": "guide",
+   "date": "2026-12-17",
+   "slot": "19:00"
+  },
+  {
+   "id": "bathroom-remodel-cost-guide",
+   "slug": "bathroom-remodel-cost",
+   "variant": "guide",
+   "date": "2026-12-17",
+   "slot": "23:00"
+  },
+  {
+   "id": "roof-replacement-cost-guide",
+   "slug": "roof-replacement-cost",
+   "variant": "guide",
+   "date": "2026-12-18",
+   "slot": "15:00"
+  },
+  {
+   "id": "tree-removal-cost-guide",
+   "slug": "tree-removal-cost",
+   "variant": "guide",
+   "date": "2026-12-18",
+   "slot": "19:00"
+  },
+  {
+   "id": "fence-installation-cost-guide",
+   "slug": "fence-installation-cost",
+   "variant": "guide",
+   "date": "2026-12-18",
+   "slot": "23:00"
+  },
+  {
+   "id": "chain-link-fence-cost-guide",
+   "slug": "chain-link-fence-cost",
+   "variant": "guide",
+   "date": "2026-12-19",
+   "slot": "15:00"
+  }
+ ]
+}

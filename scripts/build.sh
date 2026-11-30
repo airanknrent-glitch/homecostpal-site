@@ -12,4 +12,6 @@ OUT=dist/mu-plugins/hcp-core/assets/hcp.js
 if [ -x /opt/npm-tools/node_modules/esbuild/bin/esbuild ]; then ES=/opt/npm-tools/node_modules/esbuild/bin/esbuild; else ES="npx -y esbuild@0.24.0"; fi
 $ES "$SRC" --minify --target=es2015 --outfile="$OUT" --log-level=warning
 rm -f "$SRC"
+# Pinterest pins: schedule new ones (plan/pins_schedule.json) and render images not yet live
+python3 scripts/make_pins.py
 node -e "require('./engine.js')" && echo "BUILD OK: $(ls -la $OUT | awk '{print $5}') bytes hcp.js"

@@ -47,8 +47,8 @@ leave the queue unchanged, and report what failed.
    against its sources (numbers, units, years). Optionally `node test.js` for calculator sanity.
 5. **Deploy** (Hostinger connector tools `mcp__Hostinger_Connector__*`; load them with ToolSearch if deferred):
    - `hosting_files_generate-upload-url` with `{"username": "u985817853", "domain": "homecostpal.com"}`.
-   - `python3 scripts/upload.py "<url>" "<auth_key>" "<rest_auth_key>" "content/content.json,content/nav.json,assets/hcp.js"`
-     (all must print OK).
+   - `python3 scripts/upload.py "<url>" "<auth_key>" "<rest_auth_key>" "content/content.json,content/nav.json,assets/hcp.js,content/pins.json,hcp-pins/"`
+     (all must print OK). `hcp-pins/` uploads only the new Pinterest pin images the build rendered.
    - Purge: `wordpress_litespeed-cache_purge-lite-speed` with `{"username": "u985817853", "software": "31809325"}`, and
      `hosting_cache_clear` with `{"domain": "homecostpal.com"}` (if this one errors, continue; HTML is not cached long).
    - Visit https://homecostpal.com/ once with curl to trigger the content sync, wait ~10 s.
@@ -57,7 +57,7 @@ leave the queue unchanged, and report what failed.
    If the page is not live yet, wait and retry a few times; if it still fails, report it.
 7. **Ping search engines:** `python3 scripts/indexnow.py <slug> <calculator-slug> <pillar-slug>` (Bing, which feeds ChatGPT search
    and Copilot). Google picks it up from the sitemap; Search Console indexing requests need the owner's browser.
-8. **Record it:** in `plan/queue.json` set the entry's `status` to `done`, `published` to today and `url` to the live URL. Commit
+8. **Record it:** commit `plan/pins_schedule.json` too (the build schedules the new post's pins there). In `plan/queue.json` set the entry's `status` to `done`, `published` to today and `url` to the live URL. Commit
    with message `Publish <id> <slug>` and push to `main`.
 9. **Report** to the owner in Roman Urdu (a few lines): post title and URL, keywords covered, word count, what is next in the queue,
    and how many posts remain. If the queue is empty, say so and suggest the next plan (new calculators R-N1..F-N2 in
@@ -79,3 +79,14 @@ leave the queue unchanged, and report what failed.
   calculators is not set yet (owner will provide).
 - /water-damage-restoration/ is the 24/7 help page (service.js) that owns the service and "near me" water keywords.
   Blog posts never target those.
+
+## Pinterest (set up 1 Dec 2026)
+- `scripts/make_pins.py` (run by build.sh) gives every post, calculator and the water help page 2-3 pin designs
+  (1000x1500 JPG, numbers taken only from the page itself), schedules new pins into free daily slots
+  (3 a day: 15:00, 19:00, 23:00 UTC) in `plan/pins_schedule.json`, renders images that are not live yet into
+  `dist/uploads/hcp-pins/`, and writes `content/pins.json`.
+- The plugin (`inc/pins.php`) serves one RSS feed per board at https://homecostpal.com/pins/<board>.xml and shows a pin
+  only after its scheduled time. Pinterest Business "Bulk create Pins > Auto-publish" reads the feeds, so pins go out daily
+  with no laptop. Boards: water-damage, kitchen-remodel, bathroom-remodel, roofing, fence, tree-yard, plumbing.
+- Posts show their cost pin with a "Save this guide to Pinterest" link at the end.
+- Never change the dates of pins already in pins_schedule.json; new pins are appended by the script.
