@@ -27,7 +27,7 @@ leave the queue unchanged, and report what failed.
      found, write the post around what is sourced and say plainly what is not published.
 3. **Write `posts/<slug>.js`.** Copy the structure of `posts/chain-link-fence-cost.js` (the reference post). Rules the build enforces
    (`lib/validate.js`), plus the ones it cannot:
-   - `id`, `slug` exactly as in the queue; `date` = today (YYYY-MM-DD, Asia/Karachi); `cat` one of Remodeling, Roof, Yard,
+   - `id`, `slug` exactly as in the queue; `date` = today in America/New_York (YYYY-MM-DD; the WordPress site timezone, NOT Asia/Karachi, otherwise WordPress holds the post as "scheduled" and the URL gives 404); `cat` one of Remodeling, Roof, Yard,
      Plumbing, Restoration; `tool` and `linkFrom` = the related calculator id(s); short `guideLabel`.
    - `focus` keyword (defaults to `main`) goes in the SEO title, the H1 (`title`) and the first 100 words. If focus differs from main,
      main must be in an H2.
