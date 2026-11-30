@@ -7,7 +7,7 @@
 if (!defined('ABSPATH')) { exit; }
 
 /* Pinterest site-claim code (Settings > Claimed accounts > Website). Settings > HomeCostPal field overrides it. */
-if (!defined('HCP_PINTEREST_VERIFY')) { define('HCP_PINTEREST_VERIFY', ''); }
+if (!defined('HCP_PINTEREST_VERIFY')) { define('HCP_PINTEREST_VERIFY', 'c3468230996f8cee4d20e9f389140e3c'); }
 
 function hcp_pinterest_verify() {
     $v = trim((string) get_option('hcp_pinterest_verify', ''));

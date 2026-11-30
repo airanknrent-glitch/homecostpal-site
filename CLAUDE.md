@@ -89,4 +89,6 @@ leave the queue unchanged, and report what failed.
   only after its scheduled time. Pinterest Business "Bulk create Pins > Auto-publish" reads the feeds, so pins go out daily
   with no laptop. Boards: water-damage, kitchen-remodel, bathroom-remodel, roofing, fence, tree-yard, plumbing.
 - Posts show their cost pin with a "Save this guide to Pinterest" link at the end.
+- Pinterest account: https://www.pinterest.com/homecostpal/ (business, linked to the owner's login; website claimed
+  with the p:domain_verify tag in inc/pins.php). All 7 board feeds are connected in Settings > Bulk create Pins.
 - Never change the dates of pins already in pins_schedule.json; new pins are appended by the script.
