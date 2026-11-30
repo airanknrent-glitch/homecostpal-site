@@ -50,6 +50,13 @@
    "slot": "19:00"
   },
   {
+   "id": "flooded-basement-cleanup-cost",
+   "slug": "flooded-basement-cleanup",
+   "variant": "cost",
+   "date": "2026-12-01",
+   "slot": "15:00"
+  },
+  {
    "id": "water-damage-restoration-cost-calculator-cost",
    "slug": "water-damage-restoration-cost-calculator",
    "variant": "cost",
@@ -83,6 +90,20 @@
    "variant": "cost",
    "date": "2026-12-02",
    "slot": "23:00"
+  },
+  {
+   "id": "flooded-basement-cleanup-calc",
+   "slug": "flooded-basement-cleanup",
+   "variant": "calc",
+   "date": "2026-12-03",
+   "slot": "15:00"
+  },
+  {
+   "id": "flooded-basement-cleanup-guide",
+   "slug": "flooded-basement-cleanup",
+   "variant": "guide",
+   "date": "2026-12-03",
+   "slot": "19:00"
   },
   {
    "id": "water-heater-replacement-cost-calculator-cost",

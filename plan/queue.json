@@ -86,9 +86,9 @@
    "tool": "water",
    "pillar": "water-damage-restoration-cost",
    "note": "Safety first (electricity, sewage). Cost from water calculator by category; prevention from FEMA/EPA or extension sources.",
-   "status": "todo",
-   "published": null,
-   "url": null,
+   "status": "done",
+   "published": "2026-11-30",
+   "url": "https://homecostpal.com/flooded-basement-cleanup/",
    "added": "2026-11-30 (water damage expansion, KWS Everywhere US volumes)",
    "order": 3
   },
