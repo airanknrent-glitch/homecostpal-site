@@ -106,6 +106,27 @@
    "slot": "19:00"
   },
   {
+   "id": "does-homeowners-insurance-cover-water-damage-cost",
+   "slug": "does-homeowners-insurance-cover-water-damage",
+   "variant": "cost",
+   "date": "2026-12-03",
+   "slot": "23:00"
+  },
+  {
+   "id": "does-homeowners-insurance-cover-water-damage-calc",
+   "slug": "does-homeowners-insurance-cover-water-damage",
+   "variant": "calc",
+   "date": "2026-12-04",
+   "slot": "15:00"
+  },
+  {
+   "id": "does-homeowners-insurance-cover-water-damage-guide",
+   "slug": "does-homeowners-insurance-cover-water-damage",
+   "variant": "guide",
+   "date": "2026-12-04",
+   "slot": "19:00"
+  },
+  {
    "id": "water-heater-replacement-cost-calculator-cost",
    "slug": "water-heater-replacement-cost-calculator",
    "variant": "cost",
