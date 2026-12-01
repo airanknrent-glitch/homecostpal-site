@@ -81,7 +81,7 @@ E.TOOLS.forEach(t => {
 /* ---------- Posts (guides) ---------- */
 function article(slug, title, cat, excerpt, content, faq, seo, tool, date) {
   const d = date || UPDATED;
-  add({ key: "post-" + slug, type: "post", slug, title, cat, excerpt, tool, content, date: d + " 09:00:00",
+  add({ key: "post-" + slug, type: "post", slug, title, cat, excerpt, tool, content, date: d + " 00:00:00",
     seo, schema: [
       { "@type": "Article", "@id": SITE + "/" + slug + "/#article", headline: title, description: seo.desc, datePublished: d, dateModified: d, author: { "@type": "Organization", name: "HomeCostPal Research", url: SITE + "/about/" }, publisher: { "@id": SITE + "/#org" }, mainEntityOfPage: SITE + "/" + slug + "/", inLanguage: "en-US" },
       faqLd(faq), crumbs([["Home", "/"], ["Guides", "/guides/"], [title, "/" + slug + "/"]])] });

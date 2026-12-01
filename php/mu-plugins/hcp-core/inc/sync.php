@@ -47,7 +47,16 @@ function hcp_sync($data) {
             'comment_status' => 'closed',
             'ping_status' => 'closed',
         );
-        if ($item['type'] === 'post' && !empty($item['date']) && !$id) { $post['post_date'] = $item['date']; }
+        // Post dates come from content.json, on create and on every update, so a sync never resets them to "now".
+        // A date still in the future (site timezone) is left out, so the post publishes now instead of being held as scheduled.
+        if ($item['type'] === 'post' && !empty($item['date'])) {
+            $gmt = get_gmt_from_date($item['date']);
+            if (strtotime($gmt . ' UTC') <= time()) { $post['post_date'] = $item['date']; $post['post_date_gmt'] = $gmt; }
+        } elseif ($id) {
+            // pages (and posts without a date) keep the date they already have
+            $post['post_date'] = get_post_field('post_date', $id);
+            $post['post_date_gmt'] = get_post_field('post_date_gmt', $id);
+        }
         if ($id) { $post['ID'] = $id; }
         $id = wp_insert_post(wp_slash($post), true);
         if (is_wp_error($id)) { continue; }
