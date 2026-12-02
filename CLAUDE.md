@@ -65,7 +65,7 @@ leave the queue unchanged, and report what failed.
 
 ## Never
 - Never change calculator prices, the theme, the plugin or existing pages during a scheduled guide-post run; only add one post
-  (and its sources). The three SEO runs below may edit existing pages, but only within their own rules. Other changes need the owner.
+  (and its sources). The SEO runs below may edit existing pages, but only within their own rules. Other changes need the owner.
 - Never publish more than one post per run. Never delete posts.
 - Never put passwords or tokens in files.
 - Never add third-party "attribution" links.
@@ -105,11 +105,14 @@ leave the queue unchanged, and report what failed.
 - When content.json changes, also upload `content/embeds.json` so embeds match the calculators.
 
 ## SEO runs (scheduled, owner approved 2 Dec 2026)
-Shared rules for all three runs:
+Shared rules for all SEO runs (A to D):
 - Work from a fresh clone of `main`; `git pull --rebase` before pushing. Never run while a guide-post run is pushing.
 - Allowed edits: SEO titles and meta descriptions, H1/H2 wording, quick answers, FAQ entries, internal links between existing
-  pages, alt text, schema fixes, llms.txt and robots.txt bugs, fixing broken links, adding sourced facts. Every new figure
-  needs a dated source, exactly as in step 2 of the guide-post run.
+  pages, alt text, schema fixes, llms.txt and robots.txt bugs, fixing broken links, adding sourced facts, and (owner, 2 Dec
+  2026) new sections, tables and FAQs that cover competitor keywords and subtopics the page is missing. Every new figure
+  needs a dated source, exactly as in step 2 of the guide-post run. Keep posts within the validator's word range.
+- New pages are never created by these runs: a gap that needs its own page becomes a new `todo` entry in `plan/queue.json`
+  (see run D), and the guide-post run writes it.
 - Never: change calculator rates or engine math, change a URL or slug, delete or unpublish a post or page, change phone
   numbers or the call banners, change pins already scheduled, add paid or keyword-anchor links, cloak, add third-party
   "attribution" links, or edit anything in wp-admin.
@@ -159,15 +162,48 @@ Shared rules for all three runs:
 1. In Search Console Performance, last 28 days, Queries + Pages: list queries with the most impressions, and queries
    already ranking best (lowest position). Pick targets: position 2-30 with real impressions, matched to the page that ranks.
    Choose the 3-5 pages with the most target impressions. Never target "near me" terms on blog posts.
-2. For each chosen page, in its source (build.js SEO map for calculators, pillars.js for pillars, posts/*.js for posts,
+2. For each target query, look at the top 3 organic results (WebSearch, or Semrush/Ahrefs SERP data if the plan allows) and
+   WebFetch them: note the subtopics, questions, tables and keywords they cover that our page does not.
+3. For each chosen page, in its source (build.js SEO map for calculators, pillars.js for pillars, posts/*.js for posts,
    service.js for the 24/7 water page):
    - put the main target query in the SEO title (keyword first) and description, and make the title more clickable;
    - make sure the quick answer answers that query in the first 100 words with sourced numbers;
    - add or sharpen an H2 section for the query and closely related queries seen in Search Console;
    - add an FAQ that uses the real query wording (FAQ rules still apply);
    - add 2-3 internal links to the page from related pages, with natural descriptive anchors (vary them, no exact-match spam);
+   - cover the competitor subtopics from step 2 in our own words, with our own sourced numbers;
    - check the facts and sources on the page are current (dated sources only).
-3. Build, deploy, verify, ping. Then request indexing for each changed URL in Search Console.
-4. Log each page with its before numbers (query, position, impressions, clicks, CTR) in `plan/seo_log.md`, so next month's
+4. Build, deploy, verify, ping. Then request indexing for each changed URL in Search Console.
+5. Log each page with its before numbers (query, position, impressions, clicks, CTR) in `plan/seo_log.md`, so next month's
    run can compare and decide whether to keep or adjust. Commit `Monthly page improvement <date>`, push.
-5. Report in Roman Urdu: pages changed, target queries, before numbers, and last month's results if a previous log exists.
+6. Report in Roman Urdu: pages changed, target queries, before numbers, and last month's results if a previous log exists.
+
+### D. Weekly competitor keyword gap + content additions (cloud, no laptop needed)
+The most important run for rankings (owner, 2 Dec 2026): whatever keywords the top-ranking competitors use, we cover too, and
+whatever they leave out, we fill.
+1. Pick this week's cluster, rotating in this order and noting it in `plan/seo_log.md`: water damage (incl. mold), roof,
+   kitchen, bathroom, plumbing + water heaters + tankless, fence, tree. One cluster per run.
+2. Find who ranks: for the cluster's 3-5 head terms (the calculator keyword and the pillar keyword), see the current top 10
+   (WebSearch, or Semrush/Ahrefs SERP data if the plan allows). Usual competitors: HomeGuide, Angi, HomeAdvisor, Fixr, Forbes
+   Home, This Old House, Bob Vila, Inch Calculator, Homewyse, Thumbtack, Houzz, Omni. Pick the 3 strongest pages that rank.
+3. Their keywords: Semrush `organic_research` > `resource_organic` on each competitor URL (database us, sort volume_desc,
+   export keyword, position, volume, keyword_difficulty, url). Budget: at most 150 Semrush rows per run (10 API units a row);
+   stop earlier if units run low and say so. Volumes: KWS Everywhere `get_keyword_metrics` if the plan is active, else the
+   Semrush volumes (say which). Ubersuggest is a fallback (free plan: 3 reports a day). Never invent volumes or difficulty.
+4. The gap: drop keywords we already cover (search the built `dist/.../content.json` text for each phrase), "near me" terms,
+   brand terms (unless the page is about that brand's price, as with Servpro), and keywords with no cost or calculator intent.
+   Sort the rest into:
+   - **Add to an existing page** (a subtopic of a page we have: a per-square-foot figure, a material, a room, a question):
+     add an H2 section, table rows or an FAQ in plain English with dated sources, using the exact phrase where it reads
+     naturally. Up to 8 such additions per run, highest volume first.
+   - **Needs its own page**: append a new entry to `plan/queue.json` (next `order` numbers, after any water posts still
+     todo; fields like the existing entries: id with the cluster letter, slug, working_title, main, kws, kw_volumes, vol,
+     tool, pillar, note naming the competitor URL and the source of the volumes, status "todo", added "<date> (competitor
+     gap)"). Up to 5 new entries per run. Never duplicate a keyword already in the queue, a pillar or a calculator.
+   - **Needs a new calculator**: list it in the report for the owner (new calculators need a human decision).
+   - **What competitors miss** (no ZIP pricing, no line items, no sources, old dates, unanswered questions): make sure our page
+     shows that advantage clearly in its quick answer or an H2.
+5. Build, deploy, verify, ping, log (cluster, competitors, gap counts, Semrush units used), commit
+   `Competitor gap <cluster> <date>`, push.
+6. Report in Roman Urdu: the cluster, the 3 competitors, how many gap keywords were found, what was added to which pages,
+   the new queue entries (keyword and volume), calculator ideas for the owner, and Semrush units left.
