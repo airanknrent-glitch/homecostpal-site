@@ -78,6 +78,34 @@ E.TOOLS.forEach(t => {
       crumbs([["Home", "/"], ["Calculators", "/calculators/"], [t.name, "/" + t.slug + "/"]])] });
 });
 
+/* ---------- Embeddable calculators: /embed/<id>/ bodies (served by inc/embed.php) and the /embed-calculators/ page ---------- */
+const EMB = E.TOOLS.filter(t => !t.info);
+const embeds = { tools: {} };
+EMB.forEach(t => { const { v, e } = ests[t.id]; embeds.tools[t.id] = { name: t.name, h1: t.h1, slug: t.slug, html: UI.widget(t, v, e) }; });
+fs.writeFileSync(path.join(MU, "content", "embeds.json"), JSON.stringify(embeds));
+{
+  const first = EMB[0];
+  const snip = (t) => `<iframe src="https://homecostpal.com/embed/${t.id}/" title="${t.name} cost calculator by HomeCostPal" data-hcp-embed loading="lazy" style="width:100%;max-width:820px;height:1150px;border:0"></iframe>\n<p style="font-size:13px;margin:4px 0 0">Calculator by <a href="https://homecostpal.com/${t.slug}/" rel="nofollow">HomeCostPal</a></p>\n<script async src="https://homecostpal.com/embed.js"></script>`;
+  const opts = EMB.map(t => `<option value="${t.id}" data-slug="${t.slug}" data-name="${esc(t.name)}">${esc(t.name)} calculator</option>`).join("");
+  const list = EMB.map(t => `<li><a href="/${t.slug}/">${esc(t.h1)}</a></li>`).join("");
+  const efaq = [
+    ["Is the embeddable calculator really free?", "Yes. You can add any HomeCostPal calculator to your website, blog or client portal at no cost and with no sign-up. Copy the code, paste it into an HTML block, and the calculator works right away. We ask only that you keep the small credit line under it."],
+    ["Will the calculator show my visitors local prices?", "Yes. Visitors can type their 5-digit ZIP code inside the calculator. Labor is then scaled with local trade wages from the U.S. Bureau of Labor Statistics and materials with regional price levels from the U.S. Bureau of Economic Analysis, the same way as on HomeCostPal."],
+    ["Does the embed work on WordPress, Wix and Squarespace?", "The code is a standard iframe plus a small script that sets the height, so it works on any site builder that accepts custom HTML. In WordPress, use a Custom HTML block. In Wix or Squarespace, use their embed or code block. If scripts are blocked, the iframe still works at a fixed height."],
+    ["Do prices in the embedded calculator stay up to date?", "Yes. The calculator loads from HomeCostPal each time, so when we update a price, a source or a wage figure, every embedded copy updates too. You never need to change the code on your site. Every price still shows its source on the full calculator page."],
+    ["Can I change the design or remove the credit link?", "Please keep the calculator and the credit line as they are. The credit tells your visitors where the estimate comes from and where to read the sources. If you need a different size, change the width or height in the code. For other changes, email contact@homecostpal.com."]
+  ];
+  add({ key: "embed-calculators", type: "page", slug: "embed-calculators", title: "Free Calculators for Your Website", full: 1,
+    content: `<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <span>Free calculators for your website</span></nav><header class="phead"><h1>Free home cost calculators for your website</h1><p class="lede">Add a free home cost calculator to your website in under a minute. Pick one of ${EMB.length} calculators, copy the code and paste it into any page. Your visitors get a line-by-line estimate for their ZIP code, and you never have to update the prices yourself.</p></header>` +
+      `<section class="card embpick" id="embedpicker"><div class="field"><label for="embsel">Choose a calculator</label><select id="embsel">${opts}</select></div><div class="field"><label for="embcode">Copy this code into your page</label><textarea id="embcode" rows="6" readonly spellcheck="false">${esc(snip(first))}</textarea></div><div class="ctarow"><button class="btn" type="button" data-copyembed>Copy code</button><span class="hint" id="embmsg" aria-live="polite"></span></div></section>` +
+      `<section><h2 class="h3">Preview</h2><iframe id="embprev" src="/embed/${first.id}/" title="Calculator preview" data-hcp-embed loading="lazy" style="width:100%;height:1150px;border:0"></iframe></section>` +
+      `<div class="cols"><section id="how-embed"><h2 class="h3">How to add a calculator to your site</h2><ol class="list"><li>Choose a calculator above. The preview shows exactly what your visitors will see.</li><li>Press Copy code.</li><li>In WordPress, add a Custom HTML block and paste the code. On Wix, Squarespace, Webflow or Shopify, use their embed or code block.</li><li>Publish the page. The calculator sets its own height and works on phones.</li></ol></section>` +
+      `<section id="embed-rules"><h2 class="h3">Simple rules</h2><ul class="list"><li>Free for any website, including contractor, real estate and home blogs.</li><li>Keep the credit line under the calculator.</li><li>Do not change the estimates or present them as quotes.</li><li>Prices and sources update automatically.</li></ul></section></div>` +
+      `<section class="card"><h2 class="h3">All embeddable calculators</h2><ul class="list">${list}</ul></section>` + UI.faqHtml(efaq),
+    seo: { title: "Free Home Cost Calculators for Your Website | HomeCostPal", desc: "Embed a free home cost calculator on your website: kitchen, bath, roof, fence, plumbing, mold and water damage, priced by ZIP code. Copy, paste, done." },
+    schema: [webpage("/embed-calculators/", "Free home cost calculators for your website", "Embed a free home cost calculator on your website."), faqLd(efaq), crumbs([["Home", "/"], ["Free calculators for your website", "/embed-calculators/"]])] });
+}
+
 /* ---------- Posts (guides) ---------- */
 function article(slug, title, cat, excerpt, content, faq, seo, tool, date) {
   const d = date || UPDATED;

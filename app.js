@@ -154,7 +154,34 @@
     }
   })();
 
+  // /embed-calculators/: tool picker, live preview and copy-code box
+  function embedPicker() {
+    var sel = document.getElementById("embsel"), code = document.getElementById("embcode"), prev = document.getElementById("embprev"), msg = document.getElementById("embmsg");
+    if (!sel || !code) return;
+    var site = "https://homecostpal.com";
+    function snip() {
+      var o = sel.options[sel.selectedIndex], id = o.value;
+      code.value = '<iframe src="' + site + '/embed/' + id + '/" title="' + o.getAttribute("data-name") + ' cost calculator by HomeCostPal" data-hcp-embed loading="lazy" style="width:100%;max-width:820px;height:1150px;border:0"></iframe>\n<p style="font-size:13px;margin:4px 0 0">Calculator by <a href="' + site + '/' + o.getAttribute("data-slug") + '/" rel="nofollow">HomeCostPal</a></p>\n<script async src="' + site + '/embed.js"></' + 'script>';
+      if (prev) prev.src = "/embed/" + id + "/";
+      if (msg) msg.textContent = "";
+    }
+    var want = (location.search.match(/[?&]tool=([a-z]+)/) || [])[1];
+    if (want) for (var i = 0; i < sel.options.length; i++) if (sel.options[i].value === want) { sel.selectedIndex = i; snip(); }
+    sel.addEventListener("change", snip);
+    code.addEventListener("focus", function () { code.select(); });
+    document.addEventListener("click", function (e) {
+      if (!e.target.closest("[data-copyembed]")) return;
+      code.select();
+      var done = function () { if (msg) msg.textContent = "Copied. Paste it into an HTML block on your page."; };
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(code.value).then(done, function () { try { document.execCommand("copy"); done(); } catch (x) {} });
+      else { try { document.execCommand("copy"); done(); } catch (x) {} }
+    });
+    // auto-height for the preview, same as embed.js on partner sites
+    window.addEventListener("message", function (e) { if (e.origin !== location.origin || !e.data || !e.data.hcpEmbed || !prev || e.source !== prev.contentWindow) return; prev.style.height = Math.min(4000, Math.max(300, +e.data.height || 0)) + "px"; });
+  }
+
   function init() {
+    embedPicker();
     if (state.zip) $$(".zipin").forEach(function (i) { i.value = state.zip; });
     badge(); renderSaved(); updateAll();
     if (state.zip) loadZip().then(function () { if (Z.zip[state.zip] === undefined) { state.zip = null; return; } pill(); updateAll(); }, function () {});

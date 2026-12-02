@@ -18,3 +18,4 @@ require_once HCP_DIR . '/inc/front.php';
 require_once HCP_DIR . '/inc/settings.php';
 require_once HCP_DIR . '/inc/indexnow.php';
 require_once HCP_DIR . '/inc/pins.php';
+require_once HCP_DIR . '/inc/embed.php';

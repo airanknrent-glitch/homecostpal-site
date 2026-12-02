@@ -162,7 +162,7 @@
     return head +
       '<div class="tool"><form class="card inputs" data-tool="' + t.id + '" onsubmit="return false"><h2 class="h4 step"><span>1</span>Your project</h2>' + form(t, v, errs) + "</form>" +
       '<section class="card out" aria-live="polite" id="out">' + result(t, v, est, z) + "</section></div>" +
-      (opts.post ? "" : '<div class="byline"><span>Updated 29 Nov 2026</span><span>By HomeCostPal Research</span><span>Data: BEA 2024, BLS May 2025</span><span><a href="' + L("methodology") + '">How we estimate</a></span></div>') +
+      (opts.post ? "" : '<div class="byline"><span>Updated 29 Nov 2026</span><span>By HomeCostPal Research</span><span>Data: BEA 2024, BLS May 2025</span><span><a href="' + L("methodology") + '">How we estimate</a></span>' + (t.info ? "" : '<span><a href="' + L("embed-calculators") + '?tool=' + t.id + '">Add this calculator to your site</a></span>') + "</div>") +
       (t.info ? "" : '<section class="card" id="breakdown"><h2 class="h3">Line-by-line breakdown</h2><div id="detail">' + detail(t, v, est) + "</div></section>") +
       (t.info ? "" : nextSteps(t)) +
       optTable(t, v) +
@@ -234,9 +234,17 @@
     return '<section id="calculator" class="embedcalc"><h2>' + esc(h2) + '</h2><p>' + intro + '</p><div class="tool"><form class="card inputs" data-tool="' + t.id + '" onsubmit="return false">' + form(t, v, {}) + '</form><section class="card out" aria-live="polite" id="out">' + result(t, v, est, null) + '</section></div><p class="hint">Want every line item, next steps and the cost by option? Open the full <a href="' + L(t.slug) + '">' + esc(t.name.toLowerCase()) + ' cost calculator</a>.</p></section>';
   }
 
+  /* Body of the framable /embed/<id>/ page: inputs, estimate, line items and a credit line back to the full calculator. */
+  function widget(t, v, est) {
+    return '<div class="whead">' + icon(t.id, "ic md") + '<p class="wtitle">' + esc(t.h1) + '</p></div>' +
+      '<div class="tool"><form class="card inputs" data-tool="' + t.id + '" onsubmit="return false">' + form(t, v, {}) + '</form><section class="card out" aria-live="polite" id="out">' + result(t, v, est, null) + '</section></div>' +
+      '<details class="card" id="breakdown"><summary>Line-by-line breakdown</summary><div id="detail">' + detail(t, v, est) + '</div></details>' +
+      '<p class="wcredit">Estimates, not quotes. Free calculator by <a href="' + L(t.slug) + '">HomeCostPal</a>, with sources for every price.</p>';
+  }
+
   /* Register a published guide so its calculator page links to it (build time). */
   function addGuide(id, slug, t) { LIVE[id] = LIVE[id] || []; if (!LIVE[id].some(function (x) { return x.slug === slug; })) LIVE[id].push({ slug: slug, t: t }); }
 
-  var api = { addGuide: addGuide, embed: embed, optTable: optTable, faqHtml: faqHtml, sourcesList: sourcesList, card: card, home: home, toolPage: toolPage, toolsPage: toolsPage, article: article, savedPage: savedPage, result: result, detail: detail, money: $, icon: icon, esc: esc, callBtn: callBtn, L: L, CATN: CATN };
+  var api = { addGuide: addGuide, embed: embed, widget: widget, optTable: optTable, faqHtml: faqHtml, sourcesList: sourcesList, card: card, home: home, toolPage: toolPage, toolsPage: toolsPage, article: article, savedPage: savedPage, result: result, detail: detail, money: $, icon: icon, esc: esc, callBtn: callBtn, L: L, CATN: CATN };
   if (typeof module !== "undefined" && module.exports) module.exports = api; else root.CostUI = api;
 })(this);
