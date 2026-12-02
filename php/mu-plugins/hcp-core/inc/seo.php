@@ -43,7 +43,7 @@ function hcp_meta_desc() {
     if (is_home()) { $id = (int) get_option('page_for_posts'); return $id ? (string) get_post_meta($id, '_hcp_desc', true) : ''; }
     if (is_category()) {
         $d = term_description();
-        return $d ? wp_strip_all_tags($d) : 'HomeCostPal cost guides about ' . single_cat_title('', false) . ' projects, with dated sources and calculators.';
+        return $d ? wp_strip_all_tags($d) : 'Plain-English ' . single_cat_title('', false) . ' cost guides from HomeCostPal: U.S. prices, line items and dated sources, each linked to a free cost calculator by ZIP code.';
     }
     return '';
 }
@@ -112,7 +112,7 @@ function hcp_print_schema() {
     }
     $types = wp_list_pluck($graph, '@type');
     if (!in_array('Organization', $types, true)) {
-        $graph[] = array('@type' => 'Organization', '@id' => '{{SITE}}/#org', 'name' => 'HomeCostPal', 'url' => '{{SITE}}/', 'logo' => array('@type' => 'ImageObject', 'url' => get_stylesheet_directory_uri() . '/assets/logo-512.png', 'width' => 512, 'height' => 512));
+        $graph[] = array('@type' => 'Organization', '@id' => '{{SITE}}/#org', 'name' => 'HomeCostPal', 'url' => '{{SITE}}/', 'sameAs' => array('https://www.pinterest.com/homecostpal/'), 'logo' => array('@type' => 'ImageObject', 'url' => get_stylesheet_directory_uri() . '/assets/logo-512.png', 'width' => 512, 'height' => 512));
     }
     if (!in_array('WebSite', $types, true)) {
         $graph[] = array('@type' => 'WebSite', '@id' => '{{SITE}}/#website', 'url' => '{{SITE}}/', 'name' => 'HomeCostPal', 'publisher' => array('@id' => '{{SITE}}/#org'));
@@ -152,21 +152,46 @@ add_filter('robots_txt', function ($out, $public) {
     return $r;
 }, 99, 2);
 
-/* ---------- llms.txt ---------- */
-add_action('init', function () {
-    $path = isset($_SERVER['REQUEST_URI']) ? strtok($_SERVER['REQUEST_URI'], '?') : '';
-    if ($path !== '/llms.txt') { return; }
+/* ---------- llms.txt ----------
+ * The Hostinger Tools plugin writes a static /llms.txt into the web root, which the server serves before WordPress runs,
+ * so the dynamic route below never fired. We keep the route (for when no file exists) and also write our own text into
+ * that file: when the file does not start with our header, or at most every 6 hours when its content is out of date. */
+define('HCP_LLMS_HEAD', '# HomeCostPal: home project cost calculators by ZIP code');
+function hcp_llms_body() {
     $site = hcp_site();
-    $o = "# HomeCostPal: home project cost calculators by ZIP code\n\n";
+    $o = HCP_LLMS_HEAD . "\n\n";
     $o .= "> HomeCostPal is an independent website with free cost calculators for U.S. homeowners. Each calculator builds a line-by-line estimate from published price ranges and adjusts labor and materials for the user's ZIP code with U.S. Bureau of Labor Statistics wages (May 2025) and U.S. Bureau of Economic Analysis price levels (2024). Every price shows its source and date. Estimates are ranges, not quotes.\n\n";
     $o .= "## What makes HomeCostPal different\n- Line-item estimates instead of one national average\n- Local labor and material prices for 33,642 U.S. ZIP codes\n- A named, dated source next to every price\n- Free, no sign-up, no form required to see an estimate\n\n";
     $o .= "## Calculators\n";
     foreach (hcp_tools() as $t) { $o .= '- [' . $t['name'] . ' cost calculator](' . $site . '/' . $t['slug'] . '/): ' . $t['blurb'] . ' Typical ' . $t['typical'] . " at U.S. average prices.\n"; }
+    $o .= '- [All calculators](' . $site . "/calculators/)\n";
     $o .= "\n## Guides\n";
-    foreach (get_posts(array('numberposts' => 50, 'post_status' => 'publish')) as $p) { $o .= '- [' . get_the_title($p) . '](' . get_permalink($p) . ")\n"; }
+    foreach (get_posts(array('numberposts' => 100, 'post_status' => 'publish')) as $p) {
+        $d = (string) get_post_meta($p->ID, '_hcp_desc', true);
+        $o .= '- [' . html_entity_decode(get_the_title($p), ENT_QUOTES, 'UTF-8') . '](' . get_permalink($p) . ')' . ($d ? ': ' . $d : '') . "\n";
+    }
+    $o .= "\n## Help and tools\n- [24/7 water damage help](" . $site . "/water-damage-restoration/): what water damage restoration involves, first steps, and a 24/7 number that connects to independent local providers\n- [Embed a calculator on your site](" . $site . "/embed-calculators/)\n";
     $o .= "\n## About and methodology\n- [How we estimate](" . $site . "/methodology/)\n- [Editorial policy](" . $site . "/editorial-policy/)\n- [About](" . $site . "/about/)\n- [Disclosure](" . $site . "/disclosure/)\n";
+    return $o;
+}
+add_action('init', function () {
+    $path = isset($_SERVER['REQUEST_URI']) ? strtok($_SERVER['REQUEST_URI'], '?') : '';
+    if ($path !== '/llms.txt') { return; }
     header('Content-Type: text/plain; charset=utf-8');
     header('X-Robots-Tag: noindex');
-    echo $o;
+    echo hcp_llms_body();
     exit;
 }, 1);
+add_action('shutdown', function () {
+    if (wp_doing_ajax() || (defined('REST_REQUEST') && REST_REQUEST) || is_admin()) { return; }
+    $f = ABSPATH . 'llms.txt';
+    if (file_exists($f) && !is_writable($f)) { return; }
+    if (!file_exists($f) && !is_writable(ABSPATH)) { return; }
+    $head = '';
+    if (file_exists($f)) { $h = @fopen($f, 'r'); if ($h) { $head = (string) fread($h, strlen(HCP_LLMS_HEAD)); fclose($h); } }
+    $ours = ($head === HCP_LLMS_HEAD);
+    if ($ours && get_transient('hcp_llms_checked')) { return; }
+    set_transient('hcp_llms_checked', 1, 6 * HOUR_IN_SECONDS);
+    $body = hcp_llms_body();
+    if (!$ours || (string) @file_get_contents($f) !== $body) { @file_put_contents($f, $body, LOCK_EX); }
+});

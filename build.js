@@ -19,7 +19,7 @@ const esc = UI.esc;
 const defaults = {}, ests = {};
 E.TOOLS.forEach(t => { if (t.info) return; const r = E.readValues(t, {}); const e = E.estimate(t, r.v, 1, t.cont); ests[t.id] = { v: r.v, e }; defaults[t.id] = UI.money(e.lo) + " to " + UI.money(e.hi); });
 
-const org = { "@type": "Organization", "@id": SITE + "/#org", name: BRAND, url: SITE + "/", email: CONTACT, logo: { "@type": "ImageObject", url: SITE + "/wp-content/themes/homecostpal/assets/logo-512.png", width: 512, height: 512 } };
+const org = { "@type": "Organization", "@id": SITE + "/#org", name: BRAND, url: SITE + "/", email: CONTACT, sameAs: ["https://www.pinterest.com/homecostpal/"], logo: { "@type": "ImageObject", url: SITE + "/wp-content/themes/homecostpal/assets/logo-512.png", width: 512, height: 512 } };
 const website = { "@type": "WebSite", "@id": SITE + "/#website", url: SITE + "/", name: BRAND, publisher: { "@id": SITE + "/#org" }, inLanguage: "en-US" };
 function crumbs(items) { return { "@type": "BreadcrumbList", itemListElement: items.map((it, i) => ({ "@type": "ListItem", position: i + 1, name: it[0], item: SITE + it[1] })) }; }
 function faqLd(faq) { return { "@type": "FAQPage", mainEntity: faq.map(q => ({ "@type": "Question", name: q[0], acceptedAnswer: { "@type": "Answer", text: q[1] } })) }; }
@@ -41,7 +41,7 @@ add({ key: "home", type: "page", slug: "home", title: "Home", full: 1, content: 
 
 /* ---------- Calculators hub ---------- */
 add({ key: "calculators", type: "page", slug: "calculators", title: "Home Cost Calculators", full: 1, content: UI.toolsPage(defaults),
-  seo: { title: "Home Cost Calculators: 10 Free Estimators by ZIP | HomeCostPal", desc: "Compare ten free home cost calculators: remodels, roof, fence, tree removal, plumbing, water heaters, mold and water damage, priced for your ZIP code." },
+  seo: { title: "Home Cost Calculators: 10 Free ZIP Estimators | HomeCostPal", desc: "Compare ten free home cost calculators: remodels, roof, fence, tree removal, plumbing, water heaters, mold and water damage, priced for your ZIP code." },
   schema: [webpage("/calculators/", "Home cost calculators", "Ten free home cost calculators priced by ZIP code."), crumbs([["Home", "/"], ["Calculators", "/calculators/"]]),
     { "@type": "ItemList", itemListElement: E.TOOLS.filter(t => !t.info).map((t, i) => ({ "@type": "ListItem", position: i + 1, name: t.h1, url: SITE + "/" + t.slug + "/" })) }] });
 
@@ -143,7 +143,7 @@ const POST_OUT = POSTS.map(p => { const o = p.build(B, { E, UI }); article(p.slu
 
 /* ---------- Guides (blog index page) ---------- */
 add({ key: "guides", type: "page", slug: "guides", title: "Home Cost Guides", full: 0, content: "",
-  seo: { title: "Home Cost Guides: Prices, Planning and Lifespans | HomeCostPal", desc: "Plain-English home cost guides for U.S. homeowners, each linked to its calculator, with dated sources for every price." },
+  seo: { title: "Home Cost Guides: Prices, Planning, Lifespans | HomeCostPal", desc: "Plain-English home cost guides for U.S. homeowners: prices, line items and lifespans, each linked to its calculator, with a dated source for every price." },
   schema: [webpage("/guides/", "Home cost guides", "Home cost guides linked to calculators."), crumbs([["Home", "/"], ["Guides", "/guides/"]])] });
 
 /* ---------- Utility and trust pages ---------- */
@@ -156,7 +156,7 @@ add({ key: "my-estimates", type: "page", slug: "my-estimates", title: "My Estima
   seo: { title: "My Saved Estimates | HomeCostPal", desc: "Your saved home project cost estimates in one place. Add up a whole project, print it, or take it to contractor quotes." }, schema: [] });
 
 simple("methodology", "methodology", "How We Estimate Costs",
-  { title: "How We Estimate Home Project Costs: Methodology | HomeCostPal", desc: "How HomeCostPal builds estimates: published price ranges, ZIP-level labor wages from BLS, BEA price levels, contingency and update schedule." },
+  { title: "How We Estimate Home Project Costs | HomeCostPal", desc: "How HomeCostPal builds estimates: published price ranges, ZIP-level labor wages from BLS, BEA price levels, contingency and update schedule." },
   `<section class="card prose"><p>Every HomeCostPal calculator follows the same steps, and every figure links to its source with the date we checked it.</p>
 <h2 class="h3">1. Published price ranges</h2><p>For each line item we take low and high installed prices from cost guides and member-reported project data, including HomeGuide, HomeAdvisor, Angi, Fixr, Inch Calculator and Housecall Pro. Where sources disagree we use the lowest low and the highest high, and we show each source's page date. Each calculator lists its sources at the bottom of the page.</p>
 <h2 class="h3">2. Your ZIP code</h2><p>Each ZIP code is matched to its metro area using the Census Bureau's 2020 ZIP-to-county relationship file and the 2023 metro area definitions from the U.S. Office of Management and Budget. Labor is scaled by the local mean hourly wage for each trade divided by the national mean, from the U.S. Bureau of Labor Statistics Occupational Employment and Wage Statistics, May 2025 (released 15 May 2026). Materials are scaled by the local goods price level from the U.S. Bureau of Economic Analysis Regional Price Parities, 2024 (released 19 Feb 2026). ZIP codes outside a metro area use state values. In total, 33,642 ZIP codes are priced.</p>
@@ -185,7 +185,7 @@ simple("contact", "contact", "Contact Us",
   { lede: "Questions, corrections or ideas? We would like to hear from you." });
 
 simple("privacy-policy", "privacy-policy", "Privacy Policy",
-  { title: "Privacy Policy | HomeCostPal", desc: "How HomeCostPal handles information: what stays in your browser, what our host logs, phone calls to local providers, cookies and your choices." },
+  { title: "Privacy Policy: What We Collect | HomeCostPal", desc: "How HomeCostPal handles information: what stays in your browser, what our host logs, phone calls to local providers, cookies and your choices." },
   `<section class="card prose"><p><b>Last updated:</b> 29 November 2026</p>
 <p>This policy explains what information HomeCostPal (homecostpal.com, "we") handles and why. Questions: <a href="mailto:${CONTACT}">${CONTACT}</a>.</p>
 <h2 class="h3">Information that stays on your device</h2><p>Our calculators work without an account. The ZIP code you enter and any estimates you save are stored in your own browser's local storage so they are there next time. They are not sent to us. To look up local prices, your browser downloads our ZIP price file; the ZIP code you typed is matched on your device. You can clear this data at any time by clearing your browser's site data.</p>
@@ -199,7 +199,7 @@ simple("privacy-policy", "privacy-policy", "Privacy Policy",
   { lede: "What we collect, what stays in your browser, and your choices." });
 
 simple("terms", "terms", "Terms of Use",
-  { title: "Terms of Use | HomeCostPal", desc: "Terms for using HomeCostPal: estimates are not quotes, independent service providers, third-party links, limits of liability and how to contact us." },
+  { title: "Terms of Use for Our Calculators | HomeCostPal", desc: "Terms for using HomeCostPal: estimates are not quotes, independent service providers, third-party links, limits of liability and how to contact us." },
   `<section class="card prose"><p><b>Last updated:</b> 29 November 2026</p>
 <p>By using homecostpal.com you agree to these terms. If you do not agree, please do not use the site.</p>
 <h2 class="h3">Estimates are not quotes</h2><p>Our calculators and guides give estimates based on published price ranges and public data. They are for planning only. Actual prices depend on your home, your location, material choices, permits and the contractor. Always get written quotes before you hire anyone.</p>
@@ -219,7 +219,7 @@ simple("disclosure", "disclosure", "Advertising and Referral Disclosure",
   { lede: "How HomeCostPal makes money, in plain words." });
 
 simple("editorial-policy", "editorial-policy", "Editorial Policy",
-  { title: "Editorial Policy: Sources, Updates and Corrections | HomeCostPal", desc: "How HomeCostPal researches, sources, reviews and updates its calculators and guides, and how we handle corrections." },
+  { title: "Editorial Policy: Sources and Corrections | HomeCostPal", desc: "How HomeCostPal researches, sources, reviews and updates its home cost calculators and guides, how often prices are checked, and how we handle corrections." },
   `<section class="card prose"><h2 class="h3">Sources first</h2><p>Every price on HomeCostPal comes from a named source: published cost guides, member-reported project data, or public data from the U.S. Bureau of Labor Statistics and the U.S. Bureau of Economic Analysis. We show the source and the date we checked it. We do not invent numbers, and when sources disagree we show the full range.</p>
 <h2 class="h3">How we write</h2><p>Guides are written for homeowners in plain English, answer the main question first and link to the matching calculator. We use software tools, including AI writing assistants, to help draft and check pages. Every figure is checked against its cited source before it is published, and the HomeCostPal Research team is responsible for every page.</p>
 <h2 class="h3">Updates</h2><p>We review prices every quarter, BEA price levels every December and BLS wages every May. Each page shows when it was last updated.</p>
