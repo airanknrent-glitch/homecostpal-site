@@ -47,7 +47,7 @@ leave the queue unchanged, and report what failed.
    against its sources (numbers, units, years). Optionally `node test.js` for calculator sanity.
 5. **Deploy** (Hostinger connector tools `mcp__Hostinger_Connector__*`; load them with ToolSearch if deferred):
    - `hosting_files_generate-upload-url` with `{"username": "u985817853", "domain": "homecostpal.com"}`.
-   - `python3 scripts/upload.py "<url>" "<auth_key>" "<rest_auth_key>" "content/content.json,content/nav.json,assets/hcp.js,content/pins.json,hcp-pins/"`
+   - `python3 scripts/upload.py "<url>" "<auth_key>" "<rest_auth_key>" "content/content.json,content/nav.json,content/embeds.json,assets/hcp.js,content/pins.json,hcp-pins/"`
      (all must print OK). `hcp-pins/` uploads only the new Pinterest pin images the build rendered.
    - Purge: `wordpress_litespeed-cache_purge-lite-speed` with `{"username": "u985817853", "software": "31809325"}`, and
      `hosting_cache_clear` with `{"domain": "homecostpal.com"}` (if this one errors, continue; HTML is not cached long).
