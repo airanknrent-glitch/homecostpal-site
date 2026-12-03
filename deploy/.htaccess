@@ -1,3 +1,11 @@
+# BEGIN HomeCostPal canonical host
+# One 301 hop: any www request (http or https) goes straight to https://homecostpal.com
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteCond %{HTTP_HOST} ^www\.homecostpal\.com$ [NC]
+RewriteRule ^(.*)$ https://homecostpal.com/$1 [R=301,L]
+</IfModule>
+# END HomeCostPal canonical host
 # BEGIN LSCACHE
 ## LITESPEED WP CACHE PLUGIN - Do not edit the contents of this block! ##
 <IfModule mod_rewrite.c>
