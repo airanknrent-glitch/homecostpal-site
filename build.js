@@ -138,6 +138,7 @@ function article(slug, title, cat, excerpt, content, faq, seo, tool, date) {
 
 require("./pillars.js")({ E, UI, article });
 require("./service.js")({ E, UI, add, webpage, faqLd, crumbs, SITE });
+require("./study.js")({ E, UI, add, webpage, faqLd, crumbs, SITE, DIST: OUT });
 const B = require("./lib/blocks.js")(E, UI);
 const POST_OUT = POSTS.map(p => { const o = p.build(B, { E, UI }); article(p.slug, p.title, p.cat, o.excerpt, o.content, o.faq, o.seo, p.tool, p.date); return { p, o }; });
 

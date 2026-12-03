@@ -330,3 +330,5 @@ footer{border-top:1px solid var(--line);background:var(--soft)}
 .embpick{display:flex;flex-direction:column;gap:14px}
 .embpick textarea{width:100%;font:13px/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;padding:10px 12px;border:1px solid #cfd4da;border-radius:10px;background:var(--soft);color:var(--ink);resize:vertical}
 #embprev{background:#fff;border-radius:12px}
+/* /home-cost-index/ tables: metro names left-aligned */
+.ptable.ltab th:nth-child(2),.ptable.ltab td:nth-child(2){text-align:left}
