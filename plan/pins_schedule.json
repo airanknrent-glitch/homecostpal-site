@@ -127,6 +127,13 @@
    "slot": "19:00"
   },
   {
+   "id": "metal-roof-cost-cost",
+   "slug": "metal-roof-cost",
+   "variant": "cost",
+   "date": "2026-12-04",
+   "slot": "23:00"
+  },
+  {
    "id": "water-heater-replacement-cost-calculator-cost",
    "slug": "water-heater-replacement-cost-calculator",
    "variant": "cost",
@@ -426,6 +433,20 @@
    "variant": "guide",
    "date": "2026-12-19",
    "slot": "15:00"
+  },
+  {
+   "id": "metal-roof-cost-calc",
+   "slug": "metal-roof-cost",
+   "variant": "calc",
+   "date": "2026-12-19",
+   "slot": "19:00"
+  },
+  {
+   "id": "metal-roof-cost-guide",
+   "slug": "metal-roof-cost",
+   "variant": "guide",
+   "date": "2026-12-19",
+   "slot": "23:00"
   }
  ]
 }
