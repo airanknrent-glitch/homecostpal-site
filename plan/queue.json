@@ -1,938 +1,938 @@
 {
-  "rules": "Publish in 'order'. Each post must use every keyword in 'kws' verbatim (build.js checks). Never target a pillar head term or a calculator keyword. 'near me' keywords are never blog targets. Posts with tool 'water' show the 24/7 water damage call banner and must link to /water-damage-restoration/.",
-  "queue": [
-    {
-      "id": "F-2",
-      "slug": "chain-link-fence-cost",
-      "working_title": "Chain Link Fence Cost: Installed Price per Foot (with Calculator)",
-      "main": "cost of a chain link fence installed",
-      "kws": [
-        "cost of a chain link fence installed",
-        "chain link fence cost",
-        "chain link fence cost per foot",
-        "chain link fence cost calculator"
-      ],
-      "kw_volumes": {
-        "cost of a chain link fence installed": 18100,
-        "chain link fence cost": 12100,
-        "chain link fence cost per foot": 1900,
-        "chain link fence cost calculator": 1300
-      },
-      "vol": 33400,
-      "tool": "fence",
-      "pillar": "fence-installation-cost",
-      "note": "Embed fence tool preset to chain link",
-      "status": "done",
-      "published": "2026-11-29",
-      "order": 1,
-      "url": "https://homecostpal.com/chain-link-fence-cost/"
-    },
-    {
-      "id": "W-2",
-      "slug": "ceiling-water-damage-repair-cost",
-      "working_title": "Ceiling Water Damage Repair Cost",
-      "main": "ceiling water damage repair cost",
-      "kws": [
-        "ceiling water damage repair cost",
-        "ceiling damage from water",
-        "water damage ceiling",
-        "water leak ceiling",
-        "ceiling water damage repair",
-        "leaking ceiling repair",
-        "cost to fix water damage ceiling"
-      ],
-      "kw_volumes": {
-        "ceiling water damage repair cost": 880,
-        "ceiling damage from water": 2900,
-        "water damage ceiling": 2900,
-        "water leak ceiling": 2900,
-        "ceiling water damage repair": 2400,
-        "leaking ceiling repair": 1300,
-        "cost to fix water damage ceiling": 880
-      },
-      "vol": 14160,
-      "tool": "water",
-      "pillar": "water-damage-restoration-cost",
-      "note": "",
-      "status": "done",
-      "published": "2026-11-30",
-      "order": 2,
-      "url": "https://homecostpal.com/ceiling-water-damage-repair-cost/"
-    },
-    {
-      "id": "W-4",
-      "slug": "flooded-basement-cleanup",
-      "working_title": "Basement Flooding: Cleanup Steps, Cost and Prevention",
-      "main": "basement flooding",
-      "kws": [
-        "basement flooding",
-        "flood damage",
-        "water in basement",
-        "basement flood clean up",
-        "water removal basement",
-        "preventing basement flooding",
-        "basement flood cleanup cost"
-      ],
-      "kw_volumes": {
-        "basement flooding": 5400,
-        "flood damage": 1900,
-        "water in basement": 1600,
-        "basement flood clean up": 1600,
-        "water removal basement": 720,
-        "preventing basement flooding": 720,
-        "basement flood cleanup cost": 210
-      },
-      "vol": 12150,
-      "tool": "water",
-      "pillar": "water-damage-restoration-cost",
-      "note": "Safety first (electricity, sewage). Cost from water calculator by category; prevention from FEMA/EPA or extension sources.",
-      "status": "done",
-      "published": "2026-11-30",
-      "url": "https://homecostpal.com/flooded-basement-cleanup/",
-      "added": "2026-11-30 (water damage expansion, KWS Everywhere US volumes)",
-      "order": 3
-    },
-    {
-      "id": "W-3",
-      "slug": "does-homeowners-insurance-cover-water-damage",
-      "working_title": "Does Homeowners Insurance Cover Water Damage? What Is and Is Not Covered",
-      "main": "does homeowners insurance cover water damage",
-      "kws": [
-        "does homeowners insurance cover water damage",
-        "does insurance cover water damage",
-        "water damage insurance claim"
-      ],
-      "kw_volumes": {
-        "does homeowners insurance cover water damage": 1600,
-        "does insurance cover water damage": 320,
-        "water damage insurance claim": 480
-      },
-      "vol": 2400,
-      "tool": "water",
-      "pillar": "water-damage-restoration-cost",
-      "note": "Use insurer or state insurance department pages and NAIC/III as sources; no legal advice; explain sudden vs gradual, flood policy (NFIP), claim steps.",
-      "status": "done",
-      "published": "2026-12-01",
-      "url": "https://homecostpal.com/does-homeowners-insurance-cover-water-damage/",
-      "added": "2026-11-30 (water damage expansion, KWS Everywhere US volumes)",
-      "order": 4
-    },
-    {
-      "id": "R-2",
-      "slug": "metal-roof-cost",
-      "working_title": "Metal Roof Cost: Installed Price for Steel, Aluminum and Standing Seam",
-      "main": "metal roof cost",
-      "kws": [
-        "metal roof cost",
-        "metal roof installation cost",
-        "standing seam metal roof cost"
-      ],
-      "kw_volumes": {
-        "metal roof cost": 12100,
-        "metal roof installation cost": 8100,
-        "standing seam metal roof cost": 3600
-      },
-      "vol": 23800,
-      "tool": "roof",
-      "pillar": "roof-replacement-cost",
-      "note": "",
-      "status": "done",
-      "published": "2026-12-03",
-      "order": 5,
-      "url": "https://homecostpal.com/metal-roof-cost/"
-    },
-    {
-      "id": "W-6",
-      "slug": "sewage-backup-cleanup-cost",
-      "working_title": "Sewage Backup Cleanup Cost and What to Do First",
-      "main": "sewage backup cleanup",
-      "kws": [
-        "sewage backup cleanup",
-        "sewage backup cleanup cost",
-        "sewage cleanup cost"
-      ],
-      "kw_volumes": {
-        "sewage backup cleanup": 720,
-        "sewage backup cleanup cost": 260,
-        "sewage cleanup cost": 50
-      },
-      "vol": 1030,
-      "tool": "water",
-      "pillar": "water-damage-restoration-cost",
-      "note": "Category 3 water pricing from water tool; health safety from CDC/EPA; 'sewage cleanup' itself belongs to /water-damage-restoration/.",
-      "status": "todo",
-      "published": null,
-      "url": null,
-      "added": "2026-11-30 (water damage expansion, KWS Everywhere US volumes)",
-      "order": 6
-    },
-    {
-      "id": "B-2",
-      "slug": "small-bathroom-renovation-cost",
-      "working_title": "Small Bathroom Renovation Cost: Prices for 5x8 and Half Baths",
-      "main": "renovate small bathroom",
-      "kws": [
-        "renovate small bathroom"
-      ],
-      "kw_volumes": {
-        "renovate small bathroom": 14800
-      },
-      "vol": 14800,
-      "tool": "bathroom",
-      "pillar": "bathroom-remodel-cost",
-      "note": "",
-      "status": "todo",
-      "published": null,
-      "order": 7,
-      "url": null
-    },
-    {
-      "id": "W-7",
-      "slug": "hardwood-floor-water-damage",
-      "working_title": "Water Damage to Hardwood Floors: Repair, Replace and Cost",
-      "main": "water damage to hardwood floors",
-      "kws": [
-        "water damage to hardwood floors",
-        "fix hardwood floor water damage",
-        "hardwood floor water damage repair cost"
-      ],
-      "kw_volumes": {
-        "water damage to hardwood floors": 1600,
-        "fix hardwood floor water damage": 880,
-        "hardwood floor water damage repair cost": 70
-      },
-      "vol": 2550,
-      "tool": "water",
-      "pillar": "water-damage-restoration-cost",
-      "note": "Hardwood replacement $7-$25/sq ft is in the water tool; find a dated source for refinishing/repair.",
-      "status": "todo",
-      "published": null,
-      "url": null,
-      "added": "2026-11-30 (water damage expansion, KWS Everywhere US volumes)",
-      "order": 8
-    },
-    {
-      "id": "TL-1",
-      "slug": "tankless-water-heater-maintenance",
-      "working_title": "Tankless Water Heater Maintenance: Flushing and Yearly Cost",
-      "main": "tankless water heater maintenance",
-      "kws": [
-        "tankless water heater maintenance"
-      ],
-      "kw_volumes": {
-        "tankless water heater maintenance": 14800
-      },
-      "vol": 14800,
-      "tool": "tankless",
-      "pillar": "water-heater-replacement-cost",
-      "note": "",
-      "status": "todo",
-      "published": null,
-      "order": 9,
-      "url": null
-    },
-    {
-      "id": "W-8",
-      "slug": "drywall-water-damage-repair",
-      "working_title": "Drywall Repair After Water Damage: When to Replace and Cost",
-      "main": "drywall repair after water damage",
-      "kws": [
-        "drywall repair after water damage",
-        "wall water damage",
-        "water damage in walls",
-        "drywall water damage repair cost"
-      ],
-      "kw_volumes": {
-        "drywall repair after water damage": 1000,
-        "wall water damage": 720,
-        "water damage in walls": 210,
-        "drywall water damage repair cost": 140
-      },
-      "vol": 2070,
-      "tool": "water",
-      "pillar": "water-damage-restoration-cost",
-      "note": "Drywall $1.50-$3.50/sq ft is in the water tool; add dated drywall repair source.",
-      "status": "todo",
-      "published": null,
-      "url": null,
-      "added": "2026-11-30 (water damage expansion, KWS Everywhere US volumes)",
-      "order": 10
-    },
-    {
-      "id": "F-3",
-      "slug": "vinyl-fence-cost",
-      "working_title": "Vinyl Fence Cost: Installation Price per Foot",
-      "main": "vinyl fence installation cost",
-      "kws": [
-        "vinyl fence installation cost",
-        "vinyl fence cost"
-      ],
-      "kw_volumes": {
-        "vinyl fence installation cost": 6600,
-        "vinyl fence cost": 3600
-      },
-      "vol": 10200,
-      "tool": "fence",
-      "pillar": "fence-installation-cost",
-      "note": "",
-      "status": "todo",
-      "published": null,
-      "order": 11,
-      "url": null
-    },
-    {
-      "id": "W-5",
-      "slug": "mold-after-water-damage",
-      "working_title": "Water Damage Mold: How Fast It Grows and What Removal Costs",
-      "main": "water damage mold",
-      "kws": [
-        "water damage mold",
-        "water mold damage",
-        "mold after water damage"
-      ],
-      "kw_volumes": {
-        "water damage mold": 1000,
-        "water mold damage": 1000,
-        "mold after water damage": 70
-      },
-      "vol": 2070,
-      "tool": "water",
-      "pillar": "mold-remediation-cost",
-      "note": "EPA 24-48 hour drying guidance; link mold calculator and mold pillar; costs from mold tool sources.",
-      "status": "todo",
-      "published": null,
-      "url": null,
-      "added": "2026-11-30 (water damage expansion, KWS Everywhere US volumes)",
-      "order": 12
-    },
-    {
-      "id": "P-3",
-      "slug": "burst-pipe-repair-cost",
-      "working_title": "Burst Pipe Repair Cost: What to Expect",
-      "main": "cost of fixing burst pipe",
-      "kws": [
-        "cost of fixing burst pipe",
-        "burst pipe water damage"
-      ],
-      "kw_volumes": {
-        "cost of fixing burst pipe": 480,
-        "burst pipe water damage": 210
-      },
-      "vol": 690,
-      "tool": "water",
-      "pillar": "water-damage-restoration-cost",
-      "note": "Link to water damage tool",
-      "status": "todo",
-      "published": null,
-      "order": 13,
-      "url": null
-    },
-    {
-      "id": "R-3",
-      "slug": "roof-repair-cost",
-      "working_title": "Roof Repair Cost by Problem (with Calculator)",
-      "main": "roof repair cost",
-      "kws": [
-        "roof repair cost",
-        "roof repair cost calculator",
-        "roof leak"
-      ],
-      "kw_volumes": {
-        "roof repair cost": 5400,
-        "roof repair cost calculator": 880,
-        "roof leak": 8100
-      },
-      "vol": 14380,
-      "tool": "roof",
-      "pillar": "roof-replacement-cost",
-      "note": "Embed mini repair calculator; needs repair price source",
-      "status": "todo",
-      "published": null,
-      "order": 14,
-      "url": null
-    },
-    {
-      "id": "T-2",
-      "slug": "stump-grinding-cost",
-      "working_title": "Stump Grinding vs Stump Removal Cost (with Calculator)",
-      "main": "stump grinding cost",
-      "kws": [
-        "stump grinding cost",
-        "stump removal cost",
-        "stump removal cost calculator"
-      ],
-      "kw_volumes": {
-        "stump grinding cost": 4400,
-        "stump removal cost": 4400,
-        "stump removal cost calculator": 210
-      },
-      "vol": 9010,
-      "tool": "tree",
-      "pillar": "tree-removal-cost",
-      "note": "One post for both: same intent",
-      "status": "todo",
-      "published": null,
-      "order": 15,
-      "url": null
-    },
-    {
-      "id": "K-2",
-      "slug": "cabinet-refacing-cost",
-      "working_title": "Cabinet Refacing Cost: Price per Kitchen and per Linear Foot",
-      "main": "cabinet refacing cost",
-      "kws": [
-        "cabinet refacing cost",
-        "refacing kitchen cabinets price"
-      ],
-      "kw_volumes": {
-        "cabinet refacing cost": 5400,
-        "refacing kitchen cabinets price": 2900
-      },
-      "vol": 8300,
-      "tool": "kitchen",
-      "pillar": "kitchen-remodel-cost",
-      "note": "Needs dated refacing price source",
-      "status": "todo",
-      "published": null,
-      "order": 16,
-      "url": null
-    },
-    {
-      "id": "R-7",
-      "slug": "roof-maintenance",
-      "working_title": "Roof Maintenance Checklist by Season",
-      "main": "roof maintenance",
-      "kws": [
-        "roof maintenance"
-      ],
-      "kw_volumes": {
-        "roof maintenance": 8100
-      },
-      "vol": 8100,
-      "tool": "roof",
-      "pillar": "roof-replacement-cost",
-      "note": "Info; link to lifespan guide",
-      "status": "todo",
-      "published": null,
-      "order": 17,
-      "url": null
-    },
-    {
-      "id": "H-4",
-      "slug": "water-heater-prices",
-      "working_title": "Water Heater Prices: Unit Cost by Type and Size",
-      "main": "price of a water heater",
-      "kws": [
-        "price of a water heater"
-      ],
-      "kw_volumes": {
-        "price of a water heater": 8100
-      },
-      "vol": 8100,
-      "tool": "waterheater",
-      "pillar": "water-heater-replacement-cost",
-      "note": "Product price intent: unit-only prices, sourced",
-      "status": "todo",
-      "published": null,
-      "order": 18,
-      "url": null
-    },
-    {
-      "id": "B-3",
-      "slug": "walk-in-shower-cost",
-      "working_title": "Walk-In Shower Cost (with Shower Remodel Calculator)",
-      "main": "walk in shower cost",
-      "kws": [
-        "walk in shower cost",
-        "shower remodel cost calculator"
-      ],
-      "kw_volumes": {
-        "walk in shower cost": 6600,
-        "shower remodel cost calculator": 720
-      },
-      "vol": 7320,
-      "tool": "bathroom",
-      "pillar": "bathroom-remodel-cost",
-      "note": "Embed mini shower calculator",
-      "status": "todo",
-      "published": null,
-      "order": 19,
-      "url": null
-    },
-    {
-      "id": "F-4",
-      "slug": "wood-fence-cost",
-      "working_title": "Wood Fence Cost: Installation Price by Wood Type",
-      "main": "wood fence installation cost",
-      "kws": [
-        "wood fence installation cost",
-        "wood fence cost"
-      ],
-      "kw_volumes": {
-        "wood fence installation cost": 4400,
-        "wood fence cost": 2400
-      },
-      "vol": 6800,
-      "tool": "fence",
-      "pillar": "fence-installation-cost",
-      "note": "",
-      "status": "todo",
-      "published": null,
-      "order": 20,
-      "url": null
-    },
-    {
-      "id": "B-4",
-      "slug": "bathroom-addition-cost",
-      "working_title": "Bathroom Addition Cost: Adding a Full or Half Bath",
-      "main": "bathroom addition cost",
-      "kws": [
-        "bathroom addition cost"
-      ],
-      "kw_volumes": {
-        "bathroom addition cost": 6600
-      },
-      "vol": 6600,
-      "tool": "bathroom",
-      "pillar": "bathroom-remodel-cost",
-      "note": "Needs dated addition price source",
-      "status": "todo",
-      "published": null,
-      "order": 21,
-      "url": null
-    },
-    {
-      "id": "H-5",
-      "slug": "replace-water-heater-element",
-      "working_title": "Replacing a Water Heater Heating Element: Steps and Cost",
-      "main": "replacing a heating element in a water heater",
-      "kws": [
-        "replacing a heating element in a water heater"
-      ],
-      "kw_volumes": {
-        "replacing a heating element in a water heater": 6600
-      },
-      "vol": 6600,
-      "tool": "waterheater",
-      "pillar": "water-heater-replacement-cost",
-      "note": "How-to; electrical safety",
-      "status": "todo",
-      "published": null,
-      "order": 22,
-      "url": null
-    },
-    {
-      "id": "K-4",
-      "slug": "small-kitchen-remodel-cost",
-      "working_title": "Small Kitchen Remodel Cost (and How to Renovate a Small Kitchen)",
-      "main": "renovate small kitchen",
-      "kws": [
-        "renovate small kitchen",
-        "small kitchen remodel cost"
-      ],
-      "kw_volumes": {
-        "renovate small kitchen": 3600,
-        "small kitchen remodel cost": 1300
-      },
-      "vol": 4900,
-      "tool": "kitchen",
-      "pillar": "kitchen-remodel-cost",
-      "note": "",
-      "status": "todo",
-      "published": null,
-      "order": 23,
-      "url": null
-    },
-    {
-      "id": "K-3",
-      "slug": "budget-kitchen-remodel",
-      "working_title": "Budget Kitchen Remodel: What You Can Get at Each Price Level",
-      "main": "budget kitchen remodel",
-      "kws": [
-        "budget kitchen remodel"
-      ],
-      "kw_volumes": {
-        "budget kitchen remodel": 4400
-      },
-      "vol": 4400,
-      "tool": "kitchen",
-      "pillar": "kitchen-remodel-cost",
-      "note": "Use tool's low-end lines; no invented tiers",
-      "status": "todo",
-      "published": null,
-      "order": 24,
-      "url": null
-    },
-    {
-      "id": "R-4",
-      "slug": "roofer-cost",
-      "working_title": "How Much Do Roofers Charge? Labor and Price per Square",
-      "main": "roofer cost",
-      "kws": [
-        "roofer cost"
-      ],
-      "kw_volumes": {
-        "roofer cost": 4400
-      },
-      "vol": 4400,
-      "tool": "roof",
-      "pillar": "roof-replacement-cost",
-      "note": "",
-      "status": "todo",
-      "published": null,
-      "order": 25,
-      "url": null
-    },
-    {
-      "id": "R-5",
-      "slug": "repairing-roof-shingles",
-      "working_title": "Repairing Roof Shingles: When to DIY and What a Pro Charges",
-      "main": "repairing roof shingles",
-      "kws": [
-        "repairing roof shingles"
-      ],
-      "kw_volumes": {
-        "repairing roof shingles": 4400
-      },
-      "vol": 4400,
-      "tool": "roof",
-      "pillar": "roof-replacement-cost",
-      "note": "How-to intent; safety first",
-      "status": "todo",
-      "published": null,
-      "order": 26,
-      "url": null
-    },
-    {
-      "id": "T-3",
-      "slug": "tree-trimming-cost",
-      "working_title": "Tree Trimming Cost by Tree Size",
-      "main": "tree trimming cost",
-      "kws": [
-        "tree trimming cost"
-      ],
-      "kw_volumes": {
-        "tree trimming cost": 4400
-      },
-      "vol": 4400,
-      "tool": "tree",
-      "pillar": "tree-removal-cost",
-      "note": "",
-      "status": "todo",
-      "published": null,
-      "order": 27,
-      "url": null
-    },
-    {
-      "id": "M-2",
-      "slug": "mold-inspection-cost",
-      "working_title": "Mold Inspection Cost and Testing Prices",
-      "main": "cost of mold inspection",
-      "kws": [
-        "cost of mold inspection"
-      ],
-      "kw_volumes": {
-        "cost of mold inspection": 4400
-      },
-      "vol": 4400,
-      "tool": "mold",
-      "pillar": "mold-remediation-cost",
-      "note": "",
-      "status": "todo",
-      "published": null,
-      "order": 28,
-      "url": null
-    },
-    {
-      "id": "B-5",
-      "slug": "bathtub-replacement-cost",
-      "working_title": "Bathtub Replacement Cost by Tub Type",
-      "main": "bathtub replacement cost",
-      "kws": [
-        "bathtub replacement cost"
-      ],
-      "kw_volumes": {
-        "bathtub replacement cost": 3600
-      },
-      "vol": 3600,
-      "tool": "bathroom",
-      "pillar": "bathroom-remodel-cost",
-      "note": "",
-      "status": "todo",
-      "published": null,
-      "order": 29,
-      "url": null
-    },
-    {
-      "id": "F-5",
-      "slug": "privacy-fence-cost",
-      "working_title": "Privacy Fence Cost by Material and Height",
-      "main": "privacy fence cost",
-      "kws": [
-        "privacy fence cost"
-      ],
-      "kw_volumes": {
-        "privacy fence cost": 3600
-      },
-      "vol": 3600,
-      "tool": "fence",
-      "pillar": "fence-installation-cost",
-      "note": "",
-      "status": "todo",
-      "published": null,
-      "order": 30,
-      "url": null
-    },
-    {
-      "id": "H-2",
-      "slug": "50-gallon-water-heater-replacement-cost",
-      "working_title": "50-Gallon Water Heater Replacement Cost",
-      "main": "water heater replacement cost 50 gallon",
-      "kws": [
-        "water heater replacement cost 50 gallon"
-      ],
-      "kw_volumes": {
-        "water heater replacement cost 50 gallon": 3600
-      },
-      "vol": 3600,
-      "tool": "waterheater",
-      "pillar": "water-heater-replacement-cost",
-      "note": "",
-      "status": "todo",
-      "published": null,
-      "order": 31,
-      "url": null
-    },
-    {
-      "id": "H-3",
-      "slug": "gas-water-heater-replacement-cost",
-      "working_title": "Gas Water Heater Replacement Cost",
-      "main": "gas water heater replacement cost",
-      "kws": [
-        "gas water heater replacement cost"
-      ],
-      "kw_volumes": {
-        "gas water heater replacement cost": 3600
-      },
-      "vol": 3600,
-      "tool": "waterheater",
-      "pillar": "water-heater-replacement-cost",
-      "note": "",
-      "status": "todo",
-      "published": null,
-      "order": 32,
-      "url": null
-    },
-    {
-      "id": "T-4",
-      "slug": "low-cost-tree-removal",
-      "working_title": "Low-Cost Tree Removal: Ways to Pay Less (and When It Is Free)",
-      "main": "low cost tree removal",
-      "kws": [
-        "low cost tree removal"
-      ],
-      "kw_volumes": {
-        "low cost tree removal": 2900
-      },
-      "vol": 2900,
-      "tool": "tree",
-      "pillar": "tree-removal-cost",
-      "note": "Only sourced programs; no invented free offers",
-      "status": "todo",
-      "published": null,
-      "order": 33,
-      "url": null
-    },
-    {
-      "id": "F-7",
-      "slug": "invisible-fence-cost",
-      "working_title": "Invisible Dog Fence Cost: Wired vs Wireless",
-      "main": "invisible fence cost",
-      "kws": [
-        "invisible fence cost"
-      ],
-      "kw_volumes": {
-        "invisible fence cost": 2400
-      },
-      "vol": 2400,
-      "tool": "fence",
-      "pillar": "fence-installation-cost",
-      "note": "Different data (pet fence); needs own source",
-      "status": "todo",
-      "published": null,
-      "order": 34,
-      "url": null
-    },
-    {
-      "id": "P-1",
-      "slug": "plumber-hourly-rate",
-      "working_title": "Plumber Hourly Rate in 2026 (and Service Call Fees)",
-      "main": "plumber hourly rate",
-      "kws": [
-        "plumber hourly rate"
-      ],
-      "kw_volumes": {
-        "plumber hourly rate": 2400
-      },
-      "vol": 2400,
-      "tool": "plumbing",
-      "pillar": "water-heater-replacement-cost",
-      "note": "BLS plumber wage + published rates",
-      "status": "todo",
-      "published": null,
-      "order": 35,
-      "url": null
-    },
-    {
-      "id": "K-5",
-      "slug": "kitchen-cabinet-replacement-cost",
-      "working_title": "Kitchen Cabinet Replacement Cost (with Cabinet Calculator)",
-      "main": "kitchen cabinet replacement cost",
-      "kws": [
-        "kitchen cabinet replacement cost",
-        "kitchen cabinet cost calculator"
-      ],
-      "kw_volumes": {
-        "kitchen cabinet replacement cost": 1900,
-        "kitchen cabinet cost calculator": 480
-      },
-      "vol": 2380,
-      "tool": "kitchen",
-      "pillar": "kitchen-remodel-cost",
-      "note": "Embed mini cabinet calculator",
-      "status": "todo",
-      "published": null,
-      "order": 36,
-      "url": null
-    },
-    {
-      "id": "K-6",
-      "slug": "countertop-replacement-cost",
-      "working_title": "Countertop Replacement Cost by Material (with Calculator)",
-      "main": "countertop replacement cost",
-      "kws": [
-        "countertop replacement cost",
-        "countertop cost calculator"
-      ],
-      "kw_volumes": {
-        "countertop replacement cost": 1900,
-        "countertop cost calculator": 390
-      },
-      "vol": 2290,
-      "tool": "kitchen",
-      "pillar": "kitchen-remodel-cost",
-      "note": "Embed mini countertop calculator; needs per-sq-ft source by material",
-      "status": "todo",
-      "published": null,
-      "order": 37,
-      "url": null
-    },
-    {
-      "id": "F-6",
-      "slug": "aluminum-fence-cost",
-      "working_title": "Aluminum Fence Installation Cost",
-      "main": "aluminum fence installation cost",
-      "kws": [
-        "aluminum fence installation cost"
-      ],
-      "kw_volumes": {
-        "aluminum fence installation cost": 1900
-      },
-      "vol": 1900,
-      "tool": "fence",
-      "pillar": "fence-installation-cost",
-      "note": "",
-      "status": "todo",
-      "published": null,
-      "order": 38,
-      "url": null
-    },
-    {
-      "id": "M-4",
-      "slug": "attic-basement-mold-remediation-cost",
-      "working_title": "Attic and Basement Mold Remediation Cost",
-      "main": "attic mold remediation cost",
-      "kws": [
-        "attic mold remediation cost",
-        "basement mold remediation cost"
-      ],
-      "kw_volumes": {
-        "attic mold remediation cost": 1000,
-        "basement mold remediation cost": 880
-      },
-      "vol": 1880,
-      "tool": "mold",
-      "pillar": "mold-remediation-cost",
-      "note": "One post, two sections",
-      "status": "todo",
-      "published": null,
-      "order": 39,
-      "url": null
-    },
-    {
-      "id": "M-3",
-      "slug": "black-mold-removal-cost",
-      "working_title": "Black Mold Removal Cost",
-      "main": "black mold removal cost",
-      "kws": [
-        "black mold removal cost"
-      ],
-      "kw_volumes": {
-        "black mold removal cost": 1300
-      },
-      "vol": 1300,
-      "tool": "mold",
-      "pillar": "mold-remediation-cost",
-      "note": "",
-      "status": "todo",
-      "published": null,
-      "order": 40,
-      "url": null
-    },
-    {
-      "id": "P-2",
-      "slug": "house-repiping-cost",
-      "working_title": "Whole-House Repiping Cost (with Calculator)",
-      "main": "house repiping cost",
-      "kws": [
-        "house repiping cost",
-        "whole house repipe cost",
-        "house repiping cost calculator"
-      ],
-      "kw_volumes": {
-        "house repiping cost": 590,
-        "whole house repipe cost": 170,
-        "house repiping cost calculator": 390
-      },
-      "vol": 1150,
-      "tool": "plumbing",
-      "pillar": "water-heater-replacement-cost",
-      "note": "Embed mini repipe calculator; needs source",
-      "status": "todo",
-      "published": null,
-      "order": 41,
-      "url": null
-    },
-    {
-      "id": "P-4",
-      "slug": "slab-leak-repair-cost",
-      "working_title": "Slab Leak Repair Cost: Detection, Repair Methods and Prices",
-      "main": "slab leak repair cost",
-      "kws": [
-        "slab leak repair cost"
-      ],
-      "kw_volumes": {
-        "slab leak repair cost": 1000
-      },
-      "vol": 1000,
-      "tool": "plumbing",
-      "pillar": "water-heater-replacement-cost",
-      "note": "Needs dated slab leak source (HomeGuide/HomeAdvisor/Angi); link water damage pillar too.",
-      "status": "todo",
-      "published": null,
-      "url": null,
-      "added": "2026-11-30 (water damage expansion, KWS Everywhere US volumes)",
-      "order": 42
-    }
-  ]
+ "rules": "Publish in 'order'. Each post must use every keyword in 'kws' verbatim (build.js checks). Never target a pillar head term or a calculator keyword. 'near me' keywords are never blog targets. Posts with tool 'water' show the 24/7 water damage call banner and must link to /water-damage-restoration/.",
+ "queue": [
+  {
+   "id": "F-2",
+   "slug": "chain-link-fence-cost",
+   "working_title": "Chain Link Fence Cost: Installed Price per Foot (with Calculator)",
+   "main": "cost of a chain link fence installed",
+   "kws": [
+    "cost of a chain link fence installed",
+    "chain link fence cost",
+    "chain link fence cost per foot",
+    "chain link fence cost calculator"
+   ],
+   "kw_volumes": {
+    "cost of a chain link fence installed": 18100,
+    "chain link fence cost": 12100,
+    "chain link fence cost per foot": 1900,
+    "chain link fence cost calculator": 1300
+   },
+   "vol": 33400,
+   "tool": "fence",
+   "pillar": "fence-installation-cost",
+   "note": "Embed fence tool preset to chain link",
+   "status": "done",
+   "published": "2026-11-29",
+   "order": 1,
+   "url": "https://homecostpal.com/chain-link-fence-cost/"
+  },
+  {
+   "id": "W-2",
+   "slug": "ceiling-water-damage-repair-cost",
+   "working_title": "Ceiling Water Damage Repair Cost",
+   "main": "ceiling water damage repair cost",
+   "kws": [
+    "ceiling water damage repair cost",
+    "ceiling damage from water",
+    "water damage ceiling",
+    "water leak ceiling",
+    "ceiling water damage repair",
+    "leaking ceiling repair",
+    "cost to fix water damage ceiling"
+   ],
+   "kw_volumes": {
+    "ceiling water damage repair cost": 880,
+    "ceiling damage from water": 2900,
+    "water damage ceiling": 2900,
+    "water leak ceiling": 2900,
+    "ceiling water damage repair": 2400,
+    "leaking ceiling repair": 1300,
+    "cost to fix water damage ceiling": 880
+   },
+   "vol": 14160,
+   "tool": "water",
+   "pillar": "water-damage-restoration-cost",
+   "note": "",
+   "status": "done",
+   "published": "2026-11-30",
+   "order": 2,
+   "url": "https://homecostpal.com/ceiling-water-damage-repair-cost/"
+  },
+  {
+   "id": "W-4",
+   "slug": "flooded-basement-cleanup",
+   "working_title": "Basement Flooding: Cleanup Steps, Cost and Prevention",
+   "main": "basement flooding",
+   "kws": [
+    "basement flooding",
+    "flood damage",
+    "water in basement",
+    "basement flood clean up",
+    "water removal basement",
+    "preventing basement flooding",
+    "basement flood cleanup cost"
+   ],
+   "kw_volumes": {
+    "basement flooding": 5400,
+    "flood damage": 1900,
+    "water in basement": 1600,
+    "basement flood clean up": 1600,
+    "water removal basement": 720,
+    "preventing basement flooding": 720,
+    "basement flood cleanup cost": 210
+   },
+   "vol": 12150,
+   "tool": "water",
+   "pillar": "water-damage-restoration-cost",
+   "note": "Safety first (electricity, sewage). Cost from water calculator by category; prevention from FEMA/EPA or extension sources.",
+   "status": "done",
+   "published": "2026-11-30",
+   "url": "https://homecostpal.com/flooded-basement-cleanup/",
+   "added": "2026-11-30 (water damage expansion, KWS Everywhere US volumes)",
+   "order": 3
+  },
+  {
+   "id": "W-3",
+   "slug": "does-homeowners-insurance-cover-water-damage",
+   "working_title": "Does Homeowners Insurance Cover Water Damage? What Is and Is Not Covered",
+   "main": "does homeowners insurance cover water damage",
+   "kws": [
+    "does homeowners insurance cover water damage",
+    "does insurance cover water damage",
+    "water damage insurance claim"
+   ],
+   "kw_volumes": {
+    "does homeowners insurance cover water damage": 1600,
+    "does insurance cover water damage": 320,
+    "water damage insurance claim": 480
+   },
+   "vol": 2400,
+   "tool": "water",
+   "pillar": "water-damage-restoration-cost",
+   "note": "Use insurer or state insurance department pages and NAIC/III as sources; no legal advice; explain sudden vs gradual, flood policy (NFIP), claim steps.",
+   "status": "done",
+   "published": "2026-12-01",
+   "url": "https://homecostpal.com/does-homeowners-insurance-cover-water-damage/",
+   "added": "2026-11-30 (water damage expansion, KWS Everywhere US volumes)",
+   "order": 4
+  },
+  {
+   "id": "R-2",
+   "slug": "metal-roof-cost",
+   "working_title": "Metal Roof Cost: Installed Price for Steel, Aluminum and Standing Seam",
+   "main": "metal roof cost",
+   "kws": [
+    "metal roof cost",
+    "metal roof installation cost",
+    "standing seam metal roof cost"
+   ],
+   "kw_volumes": {
+    "metal roof cost": 12100,
+    "metal roof installation cost": 8100,
+    "standing seam metal roof cost": 3600
+   },
+   "vol": 23800,
+   "tool": "roof",
+   "pillar": "roof-replacement-cost",
+   "note": "",
+   "status": "done",
+   "published": "2026-12-03",
+   "order": 5,
+   "url": "https://homecostpal.com/metal-roof-cost/"
+  },
+  {
+   "id": "W-6",
+   "slug": "sewage-backup-cleanup-cost",
+   "working_title": "Sewage Backup Cleanup Cost and What to Do First",
+   "main": "sewage backup cleanup",
+   "kws": [
+    "sewage backup cleanup",
+    "sewage backup cleanup cost",
+    "sewage cleanup cost"
+   ],
+   "kw_volumes": {
+    "sewage backup cleanup": 720,
+    "sewage backup cleanup cost": 260,
+    "sewage cleanup cost": 50
+   },
+   "vol": 1030,
+   "tool": "water",
+   "pillar": "water-damage-restoration-cost",
+   "note": "Category 3 water pricing from water tool; health safety from CDC/EPA; 'sewage cleanup' itself belongs to /water-damage-restoration/.",
+   "status": "todo",
+   "published": null,
+   "url": null,
+   "added": "2026-11-30 (water damage expansion, KWS Everywhere US volumes)",
+   "order": 6
+  },
+  {
+   "id": "B-2",
+   "slug": "small-bathroom-renovation-cost",
+   "working_title": "Small Bathroom Renovation Cost: Prices for 5x8 and Half Baths",
+   "main": "renovate small bathroom",
+   "kws": [
+    "renovate small bathroom"
+   ],
+   "kw_volumes": {
+    "renovate small bathroom": 14800
+   },
+   "vol": 14800,
+   "tool": "bathroom",
+   "pillar": "bathroom-remodel-cost",
+   "note": "",
+   "status": "todo",
+   "published": null,
+   "order": 7,
+   "url": null
+  },
+  {
+   "id": "W-7",
+   "slug": "hardwood-floor-water-damage",
+   "working_title": "Water Damage to Hardwood Floors: Repair, Replace and Cost",
+   "main": "water damage to hardwood floors",
+   "kws": [
+    "water damage to hardwood floors",
+    "fix hardwood floor water damage",
+    "hardwood floor water damage repair cost"
+   ],
+   "kw_volumes": {
+    "water damage to hardwood floors": 1600,
+    "fix hardwood floor water damage": 880,
+    "hardwood floor water damage repair cost": 70
+   },
+   "vol": 2550,
+   "tool": "water",
+   "pillar": "water-damage-restoration-cost",
+   "note": "Hardwood replacement $7-$25/sq ft is in the water tool; find a dated source for refinishing/repair.",
+   "status": "todo",
+   "published": null,
+   "url": null,
+   "added": "2026-11-30 (water damage expansion, KWS Everywhere US volumes)",
+   "order": 8
+  },
+  {
+   "id": "TL-1",
+   "slug": "tankless-water-heater-maintenance",
+   "working_title": "Tankless Water Heater Maintenance: Flushing and Yearly Cost",
+   "main": "tankless water heater maintenance",
+   "kws": [
+    "tankless water heater maintenance"
+   ],
+   "kw_volumes": {
+    "tankless water heater maintenance": 14800
+   },
+   "vol": 14800,
+   "tool": "tankless",
+   "pillar": "water-heater-replacement-cost",
+   "note": "",
+   "status": "todo",
+   "published": null,
+   "order": 9,
+   "url": null
+  },
+  {
+   "id": "W-8",
+   "slug": "drywall-water-damage-repair",
+   "working_title": "Drywall Repair After Water Damage: When to Replace and Cost",
+   "main": "drywall repair after water damage",
+   "kws": [
+    "drywall repair after water damage",
+    "wall water damage",
+    "water damage in walls",
+    "drywall water damage repair cost"
+   ],
+   "kw_volumes": {
+    "drywall repair after water damage": 1000,
+    "wall water damage": 720,
+    "water damage in walls": 210,
+    "drywall water damage repair cost": 140
+   },
+   "vol": 2070,
+   "tool": "water",
+   "pillar": "water-damage-restoration-cost",
+   "note": "Drywall $1.50-$3.50/sq ft is in the water tool; add dated drywall repair source.",
+   "status": "todo",
+   "published": null,
+   "url": null,
+   "added": "2026-11-30 (water damage expansion, KWS Everywhere US volumes)",
+   "order": 10
+  },
+  {
+   "id": "F-3",
+   "slug": "vinyl-fence-cost",
+   "working_title": "Vinyl Fence Cost: Installation Price per Foot",
+   "main": "vinyl fence installation cost",
+   "kws": [
+    "vinyl fence installation cost",
+    "vinyl fence cost"
+   ],
+   "kw_volumes": {
+    "vinyl fence installation cost": 6600,
+    "vinyl fence cost": 3600
+   },
+   "vol": 10200,
+   "tool": "fence",
+   "pillar": "fence-installation-cost",
+   "note": "",
+   "status": "todo",
+   "published": null,
+   "order": 11,
+   "url": null
+  },
+  {
+   "id": "W-5",
+   "slug": "mold-after-water-damage",
+   "working_title": "Water Damage Mold: How Fast It Grows and What Removal Costs",
+   "main": "water damage mold",
+   "kws": [
+    "water damage mold",
+    "water mold damage",
+    "mold after water damage"
+   ],
+   "kw_volumes": {
+    "water damage mold": 1000,
+    "water mold damage": 1000,
+    "mold after water damage": 70
+   },
+   "vol": 2070,
+   "tool": "water",
+   "pillar": "mold-remediation-cost",
+   "note": "EPA 24-48 hour drying guidance; link mold calculator and mold pillar; costs from mold tool sources.",
+   "status": "todo",
+   "published": null,
+   "url": null,
+   "added": "2026-11-30 (water damage expansion, KWS Everywhere US volumes)",
+   "order": 12
+  },
+  {
+   "id": "P-3",
+   "slug": "burst-pipe-repair-cost",
+   "working_title": "Burst Pipe Repair Cost: What to Expect",
+   "main": "cost of fixing burst pipe",
+   "kws": [
+    "cost of fixing burst pipe",
+    "burst pipe water damage"
+   ],
+   "kw_volumes": {
+    "cost of fixing burst pipe": 480,
+    "burst pipe water damage": 210
+   },
+   "vol": 690,
+   "tool": "water",
+   "pillar": "water-damage-restoration-cost",
+   "note": "Link to water damage tool",
+   "status": "todo",
+   "published": null,
+   "order": 13,
+   "url": null
+  },
+  {
+   "id": "R-3",
+   "slug": "roof-repair-cost",
+   "working_title": "Roof Repair Cost by Problem (with Calculator)",
+   "main": "roof repair cost",
+   "kws": [
+    "roof repair cost",
+    "roof repair cost calculator",
+    "roof leak"
+   ],
+   "kw_volumes": {
+    "roof repair cost": 5400,
+    "roof repair cost calculator": 880,
+    "roof leak": 8100
+   },
+   "vol": 14380,
+   "tool": "roof",
+   "pillar": "roof-replacement-cost",
+   "note": "Embed mini repair calculator; needs repair price source",
+   "status": "todo",
+   "published": null,
+   "order": 14,
+   "url": null
+  },
+  {
+   "id": "T-2",
+   "slug": "stump-grinding-cost",
+   "working_title": "Stump Grinding vs Stump Removal Cost (with Calculator)",
+   "main": "stump grinding cost",
+   "kws": [
+    "stump grinding cost",
+    "stump removal cost",
+    "stump removal cost calculator"
+   ],
+   "kw_volumes": {
+    "stump grinding cost": 4400,
+    "stump removal cost": 4400,
+    "stump removal cost calculator": 210
+   },
+   "vol": 9010,
+   "tool": "tree",
+   "pillar": "tree-removal-cost",
+   "note": "One post for both: same intent",
+   "status": "todo",
+   "published": null,
+   "order": 15,
+   "url": null
+  },
+  {
+   "id": "K-2",
+   "slug": "cabinet-refacing-cost",
+   "working_title": "Cabinet Refacing Cost: Price per Kitchen and per Linear Foot",
+   "main": "cabinet refacing cost",
+   "kws": [
+    "cabinet refacing cost",
+    "refacing kitchen cabinets price"
+   ],
+   "kw_volumes": {
+    "cabinet refacing cost": 5400,
+    "refacing kitchen cabinets price": 2900
+   },
+   "vol": 8300,
+   "tool": "kitchen",
+   "pillar": "kitchen-remodel-cost",
+   "note": "Needs dated refacing price source",
+   "status": "todo",
+   "published": null,
+   "order": 16,
+   "url": null
+  },
+  {
+   "id": "R-7",
+   "slug": "roof-maintenance",
+   "working_title": "Roof Maintenance Checklist by Season",
+   "main": "roof maintenance",
+   "kws": [
+    "roof maintenance"
+   ],
+   "kw_volumes": {
+    "roof maintenance": 8100
+   },
+   "vol": 8100,
+   "tool": "roof",
+   "pillar": "roof-replacement-cost",
+   "note": "Info; link to lifespan guide",
+   "status": "todo",
+   "published": null,
+   "order": 17,
+   "url": null
+  },
+  {
+   "id": "H-4",
+   "slug": "water-heater-prices",
+   "working_title": "Water Heater Prices: Unit Cost by Type and Size",
+   "main": "price of a water heater",
+   "kws": [
+    "price of a water heater"
+   ],
+   "kw_volumes": {
+    "price of a water heater": 8100
+   },
+   "vol": 8100,
+   "tool": "waterheater",
+   "pillar": "water-heater-replacement-cost",
+   "note": "Product price intent: unit-only prices, sourced",
+   "status": "todo",
+   "published": null,
+   "order": 18,
+   "url": null
+  },
+  {
+   "id": "B-3",
+   "slug": "walk-in-shower-cost",
+   "working_title": "Walk-In Shower Cost (with Shower Remodel Calculator)",
+   "main": "walk in shower cost",
+   "kws": [
+    "walk in shower cost",
+    "shower remodel cost calculator"
+   ],
+   "kw_volumes": {
+    "walk in shower cost": 6600,
+    "shower remodel cost calculator": 720
+   },
+   "vol": 7320,
+   "tool": "bathroom",
+   "pillar": "bathroom-remodel-cost",
+   "note": "Embed mini shower calculator",
+   "status": "todo",
+   "published": null,
+   "order": 19,
+   "url": null
+  },
+  {
+   "id": "F-4",
+   "slug": "wood-fence-cost",
+   "working_title": "Wood Fence Cost: Installation Price by Wood Type",
+   "main": "wood fence installation cost",
+   "kws": [
+    "wood fence installation cost",
+    "wood fence cost"
+   ],
+   "kw_volumes": {
+    "wood fence installation cost": 4400,
+    "wood fence cost": 2400
+   },
+   "vol": 6800,
+   "tool": "fence",
+   "pillar": "fence-installation-cost",
+   "note": "",
+   "status": "todo",
+   "published": null,
+   "order": 20,
+   "url": null
+  },
+  {
+   "id": "B-4",
+   "slug": "bathroom-addition-cost",
+   "working_title": "Bathroom Addition Cost: Adding a Full or Half Bath",
+   "main": "bathroom addition cost",
+   "kws": [
+    "bathroom addition cost"
+   ],
+   "kw_volumes": {
+    "bathroom addition cost": 6600
+   },
+   "vol": 6600,
+   "tool": "bathroom",
+   "pillar": "bathroom-remodel-cost",
+   "note": "Needs dated addition price source",
+   "status": "todo",
+   "published": null,
+   "order": 21,
+   "url": null
+  },
+  {
+   "id": "H-5",
+   "slug": "replace-water-heater-element",
+   "working_title": "Replacing a Water Heater Heating Element: Steps and Cost",
+   "main": "replacing a heating element in a water heater",
+   "kws": [
+    "replacing a heating element in a water heater"
+   ],
+   "kw_volumes": {
+    "replacing a heating element in a water heater": 6600
+   },
+   "vol": 6600,
+   "tool": "waterheater",
+   "pillar": "water-heater-replacement-cost",
+   "note": "How-to; electrical safety",
+   "status": "todo",
+   "published": null,
+   "order": 22,
+   "url": null
+  },
+  {
+   "id": "K-4",
+   "slug": "small-kitchen-remodel-cost",
+   "working_title": "Small Kitchen Remodel Cost (and How to Renovate a Small Kitchen)",
+   "main": "renovate small kitchen",
+   "kws": [
+    "renovate small kitchen",
+    "small kitchen remodel cost"
+   ],
+   "kw_volumes": {
+    "renovate small kitchen": 3600,
+    "small kitchen remodel cost": 1300
+   },
+   "vol": 4900,
+   "tool": "kitchen",
+   "pillar": "kitchen-remodel-cost",
+   "note": "",
+   "status": "todo",
+   "published": null,
+   "order": 23,
+   "url": null
+  },
+  {
+   "id": "K-3",
+   "slug": "budget-kitchen-remodel",
+   "working_title": "Budget Kitchen Remodel: What You Can Get at Each Price Level",
+   "main": "budget kitchen remodel",
+   "kws": [
+    "budget kitchen remodel"
+   ],
+   "kw_volumes": {
+    "budget kitchen remodel": 4400
+   },
+   "vol": 4400,
+   "tool": "kitchen",
+   "pillar": "kitchen-remodel-cost",
+   "note": "Use tool's low-end lines; no invented tiers",
+   "status": "todo",
+   "published": null,
+   "order": 24,
+   "url": null
+  },
+  {
+   "id": "R-4",
+   "slug": "roofer-cost",
+   "working_title": "How Much Do Roofers Charge? Labor and Price per Square",
+   "main": "roofer cost",
+   "kws": [
+    "roofer cost"
+   ],
+   "kw_volumes": {
+    "roofer cost": 4400
+   },
+   "vol": 4400,
+   "tool": "roof",
+   "pillar": "roof-replacement-cost",
+   "note": "",
+   "status": "todo",
+   "published": null,
+   "order": 25,
+   "url": null
+  },
+  {
+   "id": "R-5",
+   "slug": "repairing-roof-shingles",
+   "working_title": "Repairing Roof Shingles: When to DIY and What a Pro Charges",
+   "main": "repairing roof shingles",
+   "kws": [
+    "repairing roof shingles"
+   ],
+   "kw_volumes": {
+    "repairing roof shingles": 4400
+   },
+   "vol": 4400,
+   "tool": "roof",
+   "pillar": "roof-replacement-cost",
+   "note": "How-to intent; safety first",
+   "status": "todo",
+   "published": null,
+   "order": 26,
+   "url": null
+  },
+  {
+   "id": "T-3",
+   "slug": "tree-trimming-cost",
+   "working_title": "Tree Trimming Cost by Tree Size",
+   "main": "tree trimming cost",
+   "kws": [
+    "tree trimming cost"
+   ],
+   "kw_volumes": {
+    "tree trimming cost": 4400
+   },
+   "vol": 4400,
+   "tool": "tree",
+   "pillar": "tree-removal-cost",
+   "note": "",
+   "status": "todo",
+   "published": null,
+   "order": 27,
+   "url": null
+  },
+  {
+   "id": "M-2",
+   "slug": "mold-inspection-cost",
+   "working_title": "Mold Inspection Cost and Testing Prices",
+   "main": "cost of mold inspection",
+   "kws": [
+    "cost of mold inspection"
+   ],
+   "kw_volumes": {
+    "cost of mold inspection": 4400
+   },
+   "vol": 4400,
+   "tool": "mold",
+   "pillar": "mold-remediation-cost",
+   "note": "",
+   "status": "todo",
+   "published": null,
+   "order": 28,
+   "url": null
+  },
+  {
+   "id": "B-5",
+   "slug": "bathtub-replacement-cost",
+   "working_title": "Bathtub Replacement Cost by Tub Type",
+   "main": "bathtub replacement cost",
+   "kws": [
+    "bathtub replacement cost"
+   ],
+   "kw_volumes": {
+    "bathtub replacement cost": 3600
+   },
+   "vol": 3600,
+   "tool": "bathroom",
+   "pillar": "bathroom-remodel-cost",
+   "note": "",
+   "status": "todo",
+   "published": null,
+   "order": 29,
+   "url": null
+  },
+  {
+   "id": "F-5",
+   "slug": "privacy-fence-cost",
+   "working_title": "Privacy Fence Cost by Material and Height",
+   "main": "privacy fence cost",
+   "kws": [
+    "privacy fence cost"
+   ],
+   "kw_volumes": {
+    "privacy fence cost": 3600
+   },
+   "vol": 3600,
+   "tool": "fence",
+   "pillar": "fence-installation-cost",
+   "note": "",
+   "status": "todo",
+   "published": null,
+   "order": 30,
+   "url": null
+  },
+  {
+   "id": "H-2",
+   "slug": "50-gallon-water-heater-replacement-cost",
+   "working_title": "50-Gallon Water Heater Replacement Cost",
+   "main": "water heater replacement cost 50 gallon",
+   "kws": [
+    "water heater replacement cost 50 gallon"
+   ],
+   "kw_volumes": {
+    "water heater replacement cost 50 gallon": 3600
+   },
+   "vol": 3600,
+   "tool": "waterheater",
+   "pillar": "water-heater-replacement-cost",
+   "note": "",
+   "status": "todo",
+   "published": null,
+   "order": 31,
+   "url": null
+  },
+  {
+   "id": "H-3",
+   "slug": "gas-water-heater-replacement-cost",
+   "working_title": "Gas Water Heater Replacement Cost",
+   "main": "gas water heater replacement cost",
+   "kws": [
+    "gas water heater replacement cost"
+   ],
+   "kw_volumes": {
+    "gas water heater replacement cost": 3600
+   },
+   "vol": 3600,
+   "tool": "waterheater",
+   "pillar": "water-heater-replacement-cost",
+   "note": "",
+   "status": "todo",
+   "published": null,
+   "order": 32,
+   "url": null
+  },
+  {
+   "id": "T-4",
+   "slug": "low-cost-tree-removal",
+   "working_title": "Low-Cost Tree Removal: Ways to Pay Less (and When It Is Free)",
+   "main": "low cost tree removal",
+   "kws": [
+    "low cost tree removal"
+   ],
+   "kw_volumes": {
+    "low cost tree removal": 2900
+   },
+   "vol": 2900,
+   "tool": "tree",
+   "pillar": "tree-removal-cost",
+   "note": "Only sourced programs; no invented free offers",
+   "status": "todo",
+   "published": null,
+   "order": 33,
+   "url": null
+  },
+  {
+   "id": "F-7",
+   "slug": "invisible-fence-cost",
+   "working_title": "Invisible Dog Fence Cost: Wired vs Wireless",
+   "main": "invisible fence cost",
+   "kws": [
+    "invisible fence cost"
+   ],
+   "kw_volumes": {
+    "invisible fence cost": 2400
+   },
+   "vol": 2400,
+   "tool": "fence",
+   "pillar": "fence-installation-cost",
+   "note": "Different data (pet fence); needs own source",
+   "status": "todo",
+   "published": null,
+   "order": 34,
+   "url": null
+  },
+  {
+   "id": "P-1",
+   "slug": "plumber-hourly-rate",
+   "working_title": "Plumber Hourly Rate in 2026 (and Service Call Fees)",
+   "main": "plumber hourly rate",
+   "kws": [
+    "plumber hourly rate"
+   ],
+   "kw_volumes": {
+    "plumber hourly rate": 2400
+   },
+   "vol": 2400,
+   "tool": "plumbing",
+   "pillar": "water-heater-replacement-cost",
+   "note": "BLS plumber wage + published rates",
+   "status": "todo",
+   "published": null,
+   "order": 35,
+   "url": null
+  },
+  {
+   "id": "K-5",
+   "slug": "kitchen-cabinet-replacement-cost",
+   "working_title": "Kitchen Cabinet Replacement Cost (with Cabinet Calculator)",
+   "main": "kitchen cabinet replacement cost",
+   "kws": [
+    "kitchen cabinet replacement cost",
+    "kitchen cabinet cost calculator"
+   ],
+   "kw_volumes": {
+    "kitchen cabinet replacement cost": 1900,
+    "kitchen cabinet cost calculator": 480
+   },
+   "vol": 2380,
+   "tool": "kitchen",
+   "pillar": "kitchen-remodel-cost",
+   "note": "Embed mini cabinet calculator",
+   "status": "todo",
+   "published": null,
+   "order": 36,
+   "url": null
+  },
+  {
+   "id": "K-6",
+   "slug": "countertop-replacement-cost",
+   "working_title": "Countertop Replacement Cost by Material (with Calculator)",
+   "main": "countertop replacement cost",
+   "kws": [
+    "countertop replacement cost",
+    "countertop cost calculator"
+   ],
+   "kw_volumes": {
+    "countertop replacement cost": 1900,
+    "countertop cost calculator": 390
+   },
+   "vol": 2290,
+   "tool": "kitchen",
+   "pillar": "kitchen-remodel-cost",
+   "note": "Embed mini countertop calculator; needs per-sq-ft source by material",
+   "status": "todo",
+   "published": null,
+   "order": 37,
+   "url": null
+  },
+  {
+   "id": "F-6",
+   "slug": "aluminum-fence-cost",
+   "working_title": "Aluminum Fence Installation Cost",
+   "main": "aluminum fence installation cost",
+   "kws": [
+    "aluminum fence installation cost"
+   ],
+   "kw_volumes": {
+    "aluminum fence installation cost": 1900
+   },
+   "vol": 1900,
+   "tool": "fence",
+   "pillar": "fence-installation-cost",
+   "note": "",
+   "status": "todo",
+   "published": null,
+   "order": 38,
+   "url": null
+  },
+  {
+   "id": "M-4",
+   "slug": "attic-basement-mold-remediation-cost",
+   "working_title": "Attic and Basement Mold Remediation Cost",
+   "main": "attic mold remediation cost",
+   "kws": [
+    "attic mold remediation cost",
+    "basement mold remediation cost"
+   ],
+   "kw_volumes": {
+    "attic mold remediation cost": 1000,
+    "basement mold remediation cost": 880
+   },
+   "vol": 1880,
+   "tool": "mold",
+   "pillar": "mold-remediation-cost",
+   "note": "One post, two sections",
+   "status": "todo",
+   "published": null,
+   "order": 39,
+   "url": null
+  },
+  {
+   "id": "M-3",
+   "slug": "black-mold-removal-cost",
+   "working_title": "Black Mold Removal Cost",
+   "main": "black mold removal cost",
+   "kws": [
+    "black mold removal cost"
+   ],
+   "kw_volumes": {
+    "black mold removal cost": 1300
+   },
+   "vol": 1300,
+   "tool": "mold",
+   "pillar": "mold-remediation-cost",
+   "note": "",
+   "status": "todo",
+   "published": null,
+   "order": 40,
+   "url": null
+  },
+  {
+   "id": "P-2",
+   "slug": "house-repiping-cost",
+   "working_title": "Whole-House Repiping Cost (with Calculator)",
+   "main": "house repiping cost",
+   "kws": [
+    "house repiping cost",
+    "whole house repipe cost",
+    "house repiping cost calculator"
+   ],
+   "kw_volumes": {
+    "house repiping cost": 590,
+    "whole house repipe cost": 170,
+    "house repiping cost calculator": 390
+   },
+   "vol": 1150,
+   "tool": "plumbing",
+   "pillar": "water-heater-replacement-cost",
+   "note": "Embed mini repipe calculator; needs source",
+   "status": "todo",
+   "published": null,
+   "order": 41,
+   "url": null
+  },
+  {
+   "id": "P-4",
+   "slug": "slab-leak-repair-cost",
+   "working_title": "Slab Leak Repair Cost: Detection, Repair Methods and Prices",
+   "main": "slab leak repair cost",
+   "kws": [
+    "slab leak repair cost"
+   ],
+   "kw_volumes": {
+    "slab leak repair cost": 1000
+   },
+   "vol": 1000,
+   "tool": "plumbing",
+   "pillar": "water-heater-replacement-cost",
+   "note": "Needs dated slab leak source (HomeGuide/HomeAdvisor/Angi); link water damage pillar too.",
+   "status": "todo",
+   "published": null,
+   "url": null,
+   "added": "2026-11-30 (water damage expansion, KWS Everywhere US volumes)",
+   "order": 42
+  }
+ ]
 }
