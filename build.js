@@ -19,7 +19,7 @@ const esc = UI.esc;
 const defaults = {}, ests = {};
 E.TOOLS.forEach(t => { if (t.info) return; const r = E.readValues(t, {}); const e = E.estimate(t, r.v, 1, t.cont); ests[t.id] = { v: r.v, e }; defaults[t.id] = UI.money(e.lo) + " to " + UI.money(e.hi); });
 
-const org = { "@type": "Organization", "@id": SITE + "/#org", name: BRAND, url: SITE + "/", email: CONTACT, sameAs: ["https://www.pinterest.com/homecostpal/"], logo: { "@type": "ImageObject", url: SITE + "/wp-content/themes/homecostpal/assets/logo-512.png", width: 512, height: 512 } };
+const org = { "@type": "Organization", "@id": SITE + "/#org", name: BRAND, url: SITE + "/", email: CONTACT, sameAs: ["https://www.pinterest.com/homecostpal/", "https://bsky.app/profile/homecostpal.com", "https://www.youtube.com/@homecostpal", "https://gravatar.com/homecostpal"], logo: { "@type": "ImageObject", url: SITE + "/wp-content/themes/homecostpal/assets/logo-512.png", width: 512, height: 512 } };
 const website = { "@type": "WebSite", "@id": SITE + "/#website", url: SITE + "/", name: BRAND, publisher: { "@id": SITE + "/#org" }, inLanguage: "en-US" };
 function crumbs(items) { return { "@type": "BreadcrumbList", itemListElement: items.map((it, i) => ({ "@type": "ListItem", position: i + 1, name: it[0], item: SITE + it[1] })) }; }
 function faqLd(faq) { return { "@type": "FAQPage", mainEntity: faq.map(q => ({ "@type": "Question", name: q[0], acceptedAnswer: { "@type": "Answer", text: q[1] } })) }; }

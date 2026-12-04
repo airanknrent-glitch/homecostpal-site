@@ -112,7 +112,7 @@ function hcp_print_schema() {
     }
     $types = wp_list_pluck($graph, '@type');
     if (!in_array('Organization', $types, true)) {
-        $graph[] = array('@type' => 'Organization', '@id' => '{{SITE}}/#org', 'name' => 'HomeCostPal', 'url' => '{{SITE}}/', 'sameAs' => array('https://www.pinterest.com/homecostpal/'), 'logo' => array('@type' => 'ImageObject', 'url' => get_stylesheet_directory_uri() . '/assets/logo-512.png', 'width' => 512, 'height' => 512));
+        $graph[] = array('@type' => 'Organization', '@id' => '{{SITE}}/#org', 'name' => 'HomeCostPal', 'url' => '{{SITE}}/', 'sameAs' => array('https://www.pinterest.com/homecostpal/', 'https://bsky.app/profile/homecostpal.com', 'https://www.youtube.com/@homecostpal', 'https://gravatar.com/homecostpal'), 'logo' => array('@type' => 'ImageObject', 'url' => get_stylesheet_directory_uri() . '/assets/logo-512.png', 'width' => 512, 'height' => 512));
     }
     if (!in_array('WebSite', $types, true)) {
         $graph[] = array('@type' => 'WebSite', '@id' => '{{SITE}}/#website', 'url' => '{{SITE}}/', 'name' => 'HomeCostPal', 'publisher' => array('@id' => '{{SITE}}/#org'));
