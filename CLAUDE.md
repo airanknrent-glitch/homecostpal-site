@@ -195,7 +195,15 @@ whatever they leave out, we fill.
    Sort the rest into:
    - **Add to an existing page** (a subtopic of a page we have: a per-square-foot figure, a material, a room, a question):
      add an H2 section, table rows or an FAQ in plain English with dated sources, using the exact phrase where it reads
-     naturally. Up to 8 such additions per run, highest volume first.
+     naturally. **No per-run cap (owner, 4 Dec 2026): every relevant gap keyword goes on the site the same day, none
+     skipped.** Calculator keywords (estimate, estimator, calculator, price sheet, free estimate, "how much to ...")
+     go on the calculator page (an `EXTRA` section in build.js: line prices from the engine and `B.scen` tables).
+     Rewordings of a pillar head term ("how much is X", "X prices", "average cost for X") go on the pillar, spread
+     over sections, tables and FAQs so each reads naturally (no stuffing: each phrase once, in a real sentence).
+     A keyword that fits a queued `todo` post goes on the closest live page once AND into that queue entry's
+     `kws`/`kw_volumes`, so the post covers it in depth later. If no dated source exists for a figure the keyword asks
+     for, use the phrase and say plainly that no sourced figure is published (never invent one). Afterwards re-run
+     the gap check on the rebuilt content.json: every relevant keyword must be found, and the log says how many.
    - **Needs its own page**: append a new entry to `plan/queue.json` (next `order` numbers, after any water posts still
      todo; fields like the existing entries: id with the cluster letter, slug, working_title, main, kws, kw_volumes, vol,
      tool, pillar, note naming the competitor URL and the source of the volumes, status "todo", added "<date> (competitor

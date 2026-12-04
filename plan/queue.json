@@ -194,17 +194,19 @@
    "kws": [
     "water damage to hardwood floors",
     "fix hardwood floor water damage",
-    "hardwood floor water damage repair cost"
+    "hardwood floor water damage repair cost",
+    "water damage subfloor repair cost"
    ],
    "kw_volumes": {
     "water damage to hardwood floors": 1600,
     "fix hardwood floor water damage": 880,
-    "hardwood floor water damage repair cost": 70
+    "hardwood floor water damage repair cost": 70,
+    "water damage subfloor repair cost": 90
    },
-   "vol": 2550,
+   "vol": 2640,
    "tool": "water",
    "pillar": "water-damage-restoration-cost",
-   "note": "Hardwood replacement $7-$25/sq ft is in the water tool; find a dated source for refinishing/repair.",
+   "note": "Hardwood replacement $7-$25/sq ft is in the water tool; find a dated source for refinishing/repair. Extra kws added 2026-12-04 from competitor gap (Semrush US volumes).",
    "status": "todo",
    "published": null,
    "url": null,
@@ -240,18 +242,20 @@
     "drywall repair after water damage",
     "wall water damage",
     "water damage in walls",
-    "drywall water damage repair cost"
+    "drywall water damage repair cost",
+    "water damage wall repair cost"
    ],
    "kw_volumes": {
     "drywall repair after water damage": 1000,
     "wall water damage": 720,
     "water damage in walls": 210,
-    "drywall water damage repair cost": 140
+    "drywall water damage repair cost": 140,
+    "water damage wall repair cost": 170
    },
-   "vol": 2070,
+   "vol": 2240,
    "tool": "water",
    "pillar": "water-damage-restoration-cost",
-   "note": "Drywall $1.50-$3.50/sq ft is in the water tool; add dated drywall repair source.",
+   "note": "Drywall $1.50-$3.50/sq ft is in the water tool; add dated drywall repair source. Extra kws added 2026-12-04 from competitor gap (Semrush US volumes).",
    "status": "todo",
    "published": null,
    "url": null,
@@ -854,16 +858,22 @@
    "main": "attic mold remediation cost",
    "kws": [
     "attic mold remediation cost",
-    "basement mold remediation cost"
+    "basement mold remediation cost",
+    "cost to remediate mold in basement",
+    "basement mold removal cost",
+    "attic mold removal cost"
    ],
    "kw_volumes": {
     "attic mold remediation cost": 1000,
-    "basement mold remediation cost": 880
+    "basement mold remediation cost": 880,
+    "cost to remediate mold in basement": 880,
+    "basement mold removal cost": 720,
+    "attic mold removal cost": 720
    },
-   "vol": 1880,
+   "vol": 4200,
    "tool": "mold",
    "pillar": "mold-remediation-cost",
-   "note": "One post, two sections",
+   "note": "One post, two sections Extra kws added 2026-12-04 from competitor gap (Semrush US volumes).",
    "status": "todo",
    "published": null,
    "order": 39,
