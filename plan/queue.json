@@ -933,6 +933,71 @@
    "url": null,
    "added": "2026-11-30 (water damage expansion, KWS Everywhere US volumes)",
    "order": 42
+  },
+  {
+   "id": "W-9",
+   "slug": "crawl-space-water-damage-repair-cost",
+   "working_title": "Water in Crawl Space Repair Cost: Drying, Vapor Barrier and Encapsulation",
+   "main": "water in crawl space repair cost",
+   "kws": [
+    "water in crawl space repair cost"
+   ],
+   "kw_volumes": {
+    "water in crawl space repair cost": 2900
+   },
+   "vol": 2900,
+   "tool": "water",
+   "pillar": "water-damage-restoration-cost",
+   "note": "Competitor gap: Angi https://www.angi.com/articles/how-much-does-it-cost-repair-water-damage.htm ranks only #58, KD 8 (Semrush). Volumes: Semrush US (KWS Everywhere plan expired 4 Dec 2026). HomeGuide mold page lists vapor barrier $2-$4/sq ft and crawl space encapsulation $3-$7/sq ft; find a dated crawl space water removal/drying source (HomeGuide/Angi/This Old House). Link mold pillar too.",
+   "status": "todo",
+   "published": null,
+   "url": null,
+   "added": "2026-12-04 (competitor gap)",
+   "order": 43
+  },
+  {
+   "id": "M-5",
+   "slug": "hvac-mold-removal-cost",
+   "working_title": "HVAC Mold Removal Cost: Air Ducts, Coils and Furnace",
+   "main": "hvac mold removal cost",
+   "kws": [
+    "hvac mold removal cost",
+    "mold remediation hvac cost"
+   ],
+   "kw_volumes": {
+    "hvac mold removal cost": 480,
+    "mold remediation hvac cost": 260
+   },
+   "vol": 740,
+   "tool": "mold",
+   "pillar": "mold-remediation-cost",
+   "note": "Competitor gap: HomeGuide https://homeguide.com/costs/mold-removal-cost ranks #18-25 (Semrush). Volumes: Semrush US (KWS Everywhere plan expired). HomeGuide: HVAC system/ducts $2,000-$10,000, duct cleaning $200-$1,000 plus $70-$150 sanitizing (no date shown, checked 4 Dec 2026); add a second dated source.",
+   "status": "todo",
+   "published": null,
+   "url": null,
+   "added": "2026-12-04 (competitor gap)",
+   "order": 44
+  },
+  {
+   "id": "M-6",
+   "slug": "roof-mold-treatment-cost",
+   "working_title": "Roof Mold Treatment Cost: Moss, Algae and Roof Cleaning Prices",
+   "main": "roof mold treatment cost",
+   "kws": [
+    "roof mold treatment cost"
+   ],
+   "kw_volumes": {
+    "roof mold treatment cost": 1000
+   },
+   "vol": 1000,
+   "tool": "roof",
+   "pillar": "roof-replacement-cost",
+   "note": "Competitor gap: HomeGuide https://homeguide.com/costs/mold-removal-cost ranks #22, KD 14 (Semrush). Volumes: Semrush US (KWS Everywhere plan expired). Needs a dated roof cleaning / moss and algae treatment source (HomeGuide, Angi, Fixr); link mold pillar and roof calculator.",
+   "status": "todo",
+   "published": null,
+   "url": null,
+   "added": "2026-12-04 (competitor gap)",
+   "order": 45
   }
  ]
 }
