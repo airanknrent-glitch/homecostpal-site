@@ -55,19 +55,34 @@ POSTS.forEach(p => (p.linkFrom || [p.tool]).filter(Boolean).forEach(id => UI.add
 const SEO = {
   kitchen: ["Kitchen Remodel Cost Calculator (2026): Estimate by ZIP", (d) => `Estimate your kitchen remodel cost by ZIP code. A typical 150 sq ft kitchen runs ${d}. See cabinets, counters, floors and labor line by line.`],
   bathroom: ["Bathroom Remodel Cost Calculator (2026): Estimate by ZIP", (d) => `Estimate your bathroom remodel cost by ZIP code. A typical 40 sq ft full bath runs ${d}. See fixtures, tile, plumbing and labor line by line.`],
-  roof: ["Roof Replacement Cost Calculator (2026): Price by ZIP", (d) => `Price a roof replacement by ZIP code. A typical 2,000 sq ft architectural shingle roof runs ${d}. Compare 7 roofing materials with sources.`],
+  roof: ["New Roof Calculator: Roof Replacement Cost by ZIP (2026)", (d) => `New roof calculator: price a roof replacement by ZIP code. A typical 2,000 sq ft architectural shingle roof runs ${d}. Compare 7 materials.`],
   tree: ["Tree Removal Cost Calculator (2026): Estimate by ZIP", (d) => `Estimate tree removal cost by tree height, count, stumps and haul-away for your ZIP code. A typical job runs ${d}. Free, with sources.`],
-  fence: ["Fence Cost Calculator (2026): Price per Foot by ZIP", (d) => `Price a new fence by the foot for your ZIP code. A typical 150 ft wood fence runs ${d}. Compare 6 materials, gates and old fence removal.`],
+  fence: ["Fence Cost Calculator and Estimator: Price per Foot by ZIP", (d) => `Free fence cost calculator and pricing estimator for your ZIP code. A typical 150 ft wood fence runs ${d}. Compare 6 materials and gates.`],
   plumbing: ["Plumbing Cost Estimator (2026): Job Prices by ZIP", (d) => `Estimate common plumbing job prices for your ZIP code, with service call and after-hours options. A typical toilet install runs ${d}.`],
   waterheater: ["Water Heater Replacement Cost Calculator (2026)", (d) => `Estimate water heater replacement cost by type and ZIP code. A 50-gallon tank runs ${d} installed. Compare tank, tankless and heat pump.`],
   tankless: ["Tankless Water Heater Cost Calculator: Install and Payback", (d) => `Estimate tankless water heater cost and payback for your ZIP code. Gas tankless runs ${d} installed. Compare yearly energy cost vs a tank.`],
   mold: ["Mold Remediation Cost Calculator (2026): Estimate by ZIP", (d) => `Estimate mold remediation cost by area or location in the home for your ZIP code. A 100 sq ft job runs ${d} with inspection. Free, sourced.`],
   water: ["Water Damage Restoration Cost Calculator (2026)", (d) => `Estimate water damage restoration cost by area, water category and flooring for your ZIP code. A 500 sq ft job runs ${d}. Free, sourced.`]
 };
+/* Extra server-rendered sections for single calculator pages (monthly page improvement, 4 Dec 2026). Figures: engine SOURCES or calculator estimates. */
+const TB = require("./lib/blocks.js")(E, UI);
+const EXTRA = {
+  roof: () => { const t = TB.T("roof");
+    return TB.sec("new-roof-calculator", "New roof calculator: how your roof replacement cost is figured",
+      `<p>Roofers price a new roof by the square, which is 100 sq ft of roof surface. This calculator turns your roof area into squares, multiplies them by the installed price for the material you pick ($425 to $2,200 per square, labor included, from the sources listed below), and adds tear-off at $100 to $150 per square plus a 10% contingency. If you only know your home's footprint, it adds roof area for the pitch.</p>` +
+      TB.scen(t, "Roof area, architectural shingles", [["1,000 sq ft (10 squares)", { area: 1000 }], ["1,500 sq ft (15 squares)", { area: 1500 }], ["2,000 sq ft (20 squares)", { area: 2000 }], ["2,500 sq ft (25 squares)", { area: 2500 }], ["3,000 sq ft (30 squares)", { area: 3000 }]]) +
+      `<p class="hint">${TB.note}</p><p><b>Flat or low-slope roof?</b> The materials above are for pitched roofs. An EPDM rubber roof costs $3.50 to $10.00 per sq ft installed according to HomeGuide, or $4.25 to $12 according to This Old House, so a 1,000 sq ft flat roof lands roughly between $3,500 and $12,000. The two sources disagree, so get quotes from flat-roof specialists.</p><p>For averages, asphalt shingle details and extra costs, read the <a href="/roof-replacement-cost/">roof replacement cost guide</a>. Weighing steel panels? See the <a href="/metal-roof-cost/">metal roof cost guide</a>, and check how many years your current roof has left in the <a href="/how-long-does-a-roof-last/">roof lifespan guide</a>.</p>`); },
+  fence: () => { const t = TB.T("fence");
+    return TB.sec("fence-cost-estimator", "Fence cost estimator: price per foot by material",
+      `<p>This fence pricing calculator multiplies your fence length by HomeAdvisor's installed price per linear foot for the material, then adds gates, extra height, old fence removal and the permit as separate lines. Installed prices per linear foot, labor included:</p>` +
+      TB.table(["Material", "Installed price per linear ft"], [["Chain link", "$9 to $30"], ["Wood", "$20 to $50"], ["Vinyl", "$30 to $60"], ["Aluminum", "$25 to $75"], ["Composite (brands such as Trex)", "$20 to $85"], ["Wrought iron", "$50 to $85"]]) +
+      `<p class="hint">HomeAdvisor installed prices (2025 page).</p><p>Use the estimate like a quote calculator before you call installers: ask each one to price the same lines, then compare. Slopes, rocky soil, tree roots and local height rules are what usually move a real quote away from the estimate. For chain link prices by height, coating and gate type, see the <a href="/chain-link-fence-cost/">chain link fence cost guide</a>; for averages and choosing a material, read the <a href="/fence-installation-cost/">fence installation cost guide</a>.</p>`); }
+};
 E.TOOLS.forEach(t => {
   if (t.info) return;
   const { v, e } = ests[t.id];
-  const html = UI.toolPage(t, v, e, null, {}).replace('<div class="byline">', "[hcp_callbox tool=\"" + t.id + "\"]" + '<div class="byline">');
+  let html = UI.toolPage(t, v, e, null, {}).replace('<div class="byline">', "[hcp_callbox tool=\"" + t.id + "\"]" + '<div class="byline">');
+  if (EXTRA[t.id]) html = html.replace('<div class="cols">', EXTRA[t.id]() + '<div class="cols">');
   const [title, descF] = SEO[t.id];
   add({ key: "tool-" + t.id, type: "page", slug: t.slug, title: t.h1, full: 1, tool: t.id, content: html,
     seo: { title, desc: descF(defaults[t.id]) },

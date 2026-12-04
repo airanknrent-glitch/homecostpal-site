@@ -25,6 +25,8 @@
     cvv: { t: "Cost vs Value 2025 national report (cited only)", u: "https://www.jlconline.com/cost-vs-value/2025/national/", d: "2025 report" },
     hg_bath: { t: "HomeGuide: bathroom remodel cost", u: "https://homeguide.com/costs/bathroom-remodel-cost", d: "no date shown; page served a Columbus, OH version" },
     inch_bath: { t: "Inch Calculator: bathroom renovation cost guide", u: "https://www.inchcalculator.com/bathroom-renovation-cost-guide/", d: "updated Jul 2023" },
+    hg_rubber: { t: "HomeGuide: rubber roof cost (EPDM, TPO, PVC)", u: "https://www.homeguide.com/costs/rubber-roof-cost", d: "no date shown; checked 4 Dec 2026" },
+    toh_rubber: { t: "This Old House: rubber roof cost guide", u: "https://www.thisoldhouse.com/roofing/rubber-roof-cost", d: "updated 06/11/2026 (2026 guide); checked 4 Dec 2026" },
     inch_roof: { t: "Inch Calculator: cost to replace a roof", u: "https://inchcalculator.com/new-roof-cost", d: "updated Jul 2023" },
     nachi: { t: "InterNACHI life expectancy figures (as listed by This Old House)", u: "https://www.thisoldhouse.com/roofing/how-long-does-a-roof-last", d: "checked 13 Nov 2026" },
     roofobs: { t: "Roof Observations: typical roof lifespan by system", u: "https://roofobservations.com/roof-lifespan-for-every-type-of-roof/", d: "checked 13 Nov 2026" },
@@ -154,9 +156,11 @@
       ["How much does a new roof cost?", "For about 2,000 sq ft of roof, Inch Calculator reports $6,700 to $25,000, averaging $14,000. Material choice moves the price most."],
       ["What is a roofing square?", "100 sq ft of roof surface. Roofers price by the square."],
       ["Is a metal roof worth it?", "Metal costs more up front ($450 to $2,100 per square) but lasts 40 to 80 years versus about 20 to 30 for asphalt (InterNACHI)."],
-      ["Should I tear off the old shingles?", "Usually yes. Tear-off adds $100 to $150 per square but lets the roofer check the decking."]
+      ["Should I tear off the old shingles?", "Usually yes. Tear-off adds $100 to $150 per square but lets the roofer check the decking."],
+      ["How do I use a new roof calculator?", "Enter your roof area, or your home's footprint and pitch, pick the roofing material and add your ZIP code. The calculator converts the area to roofing squares, prices each line and shows a low, likely and high cost."],
+      ["Does this calculator price an EPDM or rubber roof?", "No, it covers pitched-roof materials. For a flat roof, EPDM rubber runs $3.50 to $10.00 per sq ft installed (HomeGuide) or $4.25 to $12 (This Old House). Multiply your roof area by those rates for a rough range."]
     ],
-    sources: ["inch_roof", "cvv", "nachi"] },
+    sources: ["inch_roof", "cvv", "nachi", "hg_rubber", "toh_rubber"] },
 
   /* ---------------- ROOF LIFESPAN (information tool) ---------------- */
   { id: "rooflife", slug: "how-long-does-a-roof-last", name: "Roof Lifespan", cat: "Exterior", zipKey: null, info: true,
@@ -250,7 +254,9 @@
       ["How much does a fence cost per foot?", "HomeAdvisor lists chain link $9 to $30, wood $20 to $50, vinyl $30 to $60 and aluminum $25 to $75 per linear foot installed."],
       ["What is the cheapest fence?", "Chain link, followed by basic wood."],
       ["Wood or vinyl?", "Vinyl costs more up front but needs little upkeep; wood is cheaper and needs staining or sealing."],
-      ["Do I need a fence permit?", "Many cities require one, especially for fences over 6 ft or near property lines. Fees run about $40 to $150."]
+      ["Do I need a fence permit?", "Many cities require one, especially for fences over 6 ft or near property lines. Fees run about $40 to $150."],
+      ["Is a fence cost estimator as accurate as a quote?", "No. A fence pricing calculator sets a budget from published per-foot prices. A quote adds what only a site visit shows: slopes, rocky soil, the exact gate count and local rules. Compare quotes against the line-by-line breakdown."],
+      ["How much does a composite (Trex) fence cost per foot?", "HomeAdvisor lists composite fencing, the category that includes brands such as Trex, at $20 to $85 per linear foot installed. Pick Composite in the calculator to price your length."]
     ],
     sources: ["ha_fence", "angi_fence", "inch_fence"] },
 
