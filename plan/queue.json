@@ -160,9 +160,9 @@
    "tool": "water",
    "pillar": "water-damage-restoration-cost",
    "note": "Category 3 water pricing from water tool; health safety from CDC/EPA; 'sewage cleanup' itself belongs to /water-damage-restoration/.",
-   "status": "todo",
-   "published": null,
-   "url": null,
+   "status": "done",
+   "published": "2026-12-05",
+   "url": "https://homecostpal.com/sewage-backup-cleanup-cost/",
    "added": "2026-11-30 (water damage expansion, KWS Everywhere US volumes)",
    "order": 6
   },

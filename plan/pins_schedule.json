@@ -447,6 +447,27 @@
    "variant": "guide",
    "date": "2026-12-19",
    "slot": "23:00"
+  },
+  {
+   "id": "sewage-backup-cleanup-cost-cost",
+   "slug": "sewage-backup-cleanup-cost",
+   "variant": "cost",
+   "date": "2026-12-20",
+   "slot": "15:00"
+  },
+  {
+   "id": "sewage-backup-cleanup-cost-calc",
+   "slug": "sewage-backup-cleanup-cost",
+   "variant": "calc",
+   "date": "2026-12-20",
+   "slot": "19:00"
+  },
+  {
+   "id": "sewage-backup-cleanup-cost-guide",
+   "slug": "sewage-backup-cleanup-cost",
+   "variant": "guide",
+   "date": "2026-12-20",
+   "slot": "23:00"
   }
  ]
 }
