@@ -23,3 +23,7 @@ One entry per scheduled SEO run (audit, weekly report, monthly improvement). New
 - 2026-12-05: Crunchbase profile live (crunchbase.com/organization/homecostpal); added to Organization sameAs.
 - 2026-12-06: Medium publication medium.com/homecostpal (under the owner's @airanknrent account, which Redbud also uses; brand kept separate as a publication). First story imported from /home-cost-index/ (canonical = homecostpal.com). Added to Organization sameAs.
 - 2026-12-06: Weekly Search Console report (run B, baseline week 28 Nov-4 Dec): 0 clicks, 1,940 impressions, avg position 67.4, 642 queries, 26 pages with impressions; previous week had no data. Indexed 33 / not indexed 4 (all by design). Sitemap OK (42 discovered). Requested indexing: /sewage-backup-cleanup-cost/, /water-damage-restoration/, /water-heater-replacement-cost-calculator/, /embed-calculators/. Data: plan/gsc/2026-12-06-weekly.json. No site changes.
+
+## 2026-12-06 | Trust and legal pages (owner request)
+- Rewrote About (196 -> 722 words, AboutPage schema, founder, standards, funding, profiles), Contact (107 -> 449, ContactPage schema, topic table, corrections, emergency note), Privacy Policy (413 -> 1,696, 18 sections incl. calls, embeds, US state rights, matches real setup: no cookies/analytics/third-party scripts), Terms of Use (246 -> 1,386, 16 sections incl. embed license, providers, liability cap).
+- New page /disclaimer/ (749 words). Added to footer and llms.txt with privacy, terms and contact.

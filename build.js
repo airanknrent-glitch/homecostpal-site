@@ -180,7 +180,7 @@ add({ key: "guides", type: "page", slug: "guides", title: "Home Cost Guides", fu
 function simple(key, slug, title, seo, html, opts) {
   opts = opts || {};
   add({ key, type: "page", slug, title, full: 1, robots: opts.robots || "", content: `<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <span>${esc(title)}</span></nav><header class="phead"><h1>${esc(opts.h1 || title)}</h1>${opts.lede ? `<p class="lede">${opts.lede}</p>` : ""}</header>` + html,
-    seo, schema: [webpage("/" + slug + "/", opts.h1 || title, seo.desc), crumbs([["Home", "/"], [title, "/" + slug + "/"]])] });
+    seo, schema: [Object.assign(webpage("/" + slug + "/", opts.h1 || title, seo.desc), opts.type ? { "@type": opts.type } : {}), crumbs([["Home", "/"], [title, "/" + slug + "/"]])] });
 }
 add({ key: "my-estimates", type: "page", slug: "my-estimates", title: "My Estimates", full: 1, robots: "noindex,follow", content: UI.savedPage(),
   seo: { title: "My Saved Estimates | HomeCostPal", desc: "Your saved home project cost estimates in one place. Add up a whole project, print it, or take it to contractor quotes." }, schema: [] });
@@ -198,47 +198,7 @@ simple("methodology", "methodology", "How We Estimate Costs",
 <p class="hint">Public data: U.S. Bureau of Economic Analysis; U.S. Bureau of Labor Statistics; U.S. Census Bureau; U.S. Office of Management and Budget.</p></section>`,
   { h1: "How we estimate home project costs", lede: "HomeCostPal estimates start from published price ranges, then adjust labor and materials for your ZIP code with federal wage and price data." });
 
-simple("about", "about", "About HomeCostPal",
-  { title: "About HomeCostPal: Free Home Cost Calculators | HomeCostPal", desc: "HomeCostPal builds free, transparent home cost calculators for U.S. homeowners, with line items, local labor rates and a dated source for every price." },
-  `<section class="card prose"><p>HomeCostPal is an independent website that builds free cost calculators for U.S. homeowners. We started it because most cost pages show one national number with no sources. Ours show each line of a job, adjust labor and materials for your ZIP code, and list the source and date of every price.</p>
-<h2 class="h3">Who we are</h2><p>HomeCostPal is run by a small team that works on U.S. home-services marketing and research. Our calculators and guides are written and checked by the HomeCostPal Research team. We are a publisher, not a contractor: we do not perform home projects.</p>
-<h2 class="h3">What we promise</h2><ul class="list"><li>Estimates are free and never hidden behind a form.</li><li>Every price has a source and a date, and we explain our <a href="/methodology/">methodology</a>.</li><li>We fix errors quickly and note the change. See our <a href="/editorial-policy/">editorial policy</a>.</li></ul>
-<h2 class="h3">How we make money</h2><p>We may earn money from advertising and from calls to independent local service providers made through phone numbers on our site. Money never changes an estimate. Read our full <a href="/disclosure/">advertising and referral disclosure</a>.</p>
-<h2 class="h3">Contact</h2><p>Questions or corrections: <a href="mailto:${CONTACT}">${CONTACT}</a> or the <a href="/contact/">contact page</a>.</p></section>`,
-  { lede: "Free, transparent home cost calculators for U.S. homeowners." });
-
-simple("contact", "contact", "Contact Us",
-  { title: "Contact HomeCostPal | HomeCostPal", desc: "Contact HomeCostPal with questions, corrections or partnership ideas. We read every message and fix confirmed errors quickly." },
-  `<section class="card prose"><p>Email us at <a href="mailto:${CONTACT}">${CONTACT}</a>. We read every message and usually reply within two business days.</p>
-<h2 class="h3">Corrections</h2><p>If a price or fact on our site looks wrong, tell us the page and what you found, with a source if you have one. We check every report and update the page when a correction is confirmed.</p>
-<h2 class="h3">Need a contractor?</h2><p>HomeCostPal is a publisher, not a contractor, and we cannot give quotes or schedule work by email. Use any calculator to estimate your project, then compare written quotes from licensed local pros.</p></section>`,
-  { lede: "Questions, corrections or ideas? We would like to hear from you." });
-
-simple("privacy-policy", "privacy-policy", "Privacy Policy",
-  { title: "Privacy Policy: What We Collect | HomeCostPal", desc: "How HomeCostPal handles information: what stays in your browser, what our host logs, phone calls to local providers, cookies and your choices." },
-  `<section class="card prose"><p><b>Last updated:</b> 29 November 2026</p>
-<p>This policy explains what information HomeCostPal (homecostpal.com, "we") handles and why. Questions: <a href="mailto:${CONTACT}">${CONTACT}</a>.</p>
-<h2 class="h3">Information that stays on your device</h2><p>Our calculators work without an account. The ZIP code you enter and any estimates you save are stored in your own browser's local storage so they are there next time. They are not sent to us. To look up local prices, your browser downloads our ZIP price file; the ZIP code you typed is matched on your device. You can clear this data at any time by clearing your browser's site data.</p>
-<h2 class="h3">Information our hosting provider logs</h2><p>Like most websites, our hosting provider automatically records technical information such as IP address, browser type, the pages requested and the time of the request. We use these logs only to keep the site running and secure.</p>
-<h2 class="h3">Phone calls</h2><p>Some pages show a phone number. When you call it, your call is connected through a call-routing partner to an independent local service provider in your area. To connect and bill the call, the partner and the provider may receive your phone number, the time and length of the call and the area you are calling from, and calls may be recorded for quality and billing purposes. Those providers are not part of HomeCostPal, and their own privacy practices apply to anything you share with them.</p>
-<h2 class="h3">Email</h2><p>If you email us, we use your email address and message only to reply and to fix any issue you report.</p>
-<h2 class="h3">Cookies, analytics and advertising</h2><p>We do not currently use analytics or advertising cookies. If we add analytics (for example Google Analytics) or advertising (for example Google AdSense), we will update this policy first. In that case third-party vendors, including Google, may use cookies to serve and measure ads, and you can manage personalized ads in your Google ad settings.</p>
-<h2 class="h3">Children</h2><p>This site is for adults planning home projects and is not directed to children under 13.</p>
-<h2 class="h3">Your choices and rights</h2><p>Depending on where you live, you may have the right to ask what personal information we hold about you and to ask us to delete it. We do not sell personal information we collect on this site. Contact us at the email above and we will respond as required by law.</p>
-<h2 class="h3">Changes</h2><p>We will post any changes to this policy on this page with a new date.</p></section>`,
-  { lede: "What we collect, what stays in your browser, and your choices." });
-
-simple("terms", "terms", "Terms of Use",
-  { title: "Terms of Use for Our Calculators | HomeCostPal", desc: "Terms for using HomeCostPal: estimates are not quotes, independent service providers, third-party links, limits of liability and how to contact us." },
-  `<section class="card prose"><p><b>Last updated:</b> 29 November 2026</p>
-<p>By using homecostpal.com you agree to these terms. If you do not agree, please do not use the site.</p>
-<h2 class="h3">Estimates are not quotes</h2><p>Our calculators and guides give estimates based on published price ranges and public data. They are for planning only. Actual prices depend on your home, your location, material choices, permits and the contractor. Always get written quotes before you hire anyone.</p>
-<h2 class="h3">Independent service providers</h2><p>HomeCostPal does not perform home improvement, repair or restoration work. Phone numbers on our site connect you with independent local providers. We do not employ, supervise or guarantee them, and any agreement you make is between you and the provider. Check licensing and insurance before you sign.</p>
-<h2 class="h3">Third-party links</h2><p>We link to sources and other websites so you can check our figures. We are not responsible for their content or practices.</p>
-<h2 class="h3">No warranty and limits of liability</h2><p>The site is provided as is, without warranties of any kind. To the fullest extent the law allows, HomeCostPal is not liable for decisions you make or losses you suffer based on information on the site.</p>
-<h2 class="h3">Content</h2><p>Text, calculators and design on this site belong to HomeCostPal. You may share links and short quotes with credit. Facts and figures from the sources we cite belong to those sources.</p>
-<h2 class="h3">Changes and contact</h2><p>We may update these terms and will post changes here. Questions: <a href="mailto:${CONTACT}">${CONTACT}</a>.</p></section>`,
-  { lede: "The rules for using HomeCostPal." });
+require("./lib/trust_pages.js")({ simple, CONTACT, E, SITE });
 
 simple("disclosure", "disclosure", "Advertising and Referral Disclosure",
   { title: "Advertising and Referral Disclosure | HomeCostPal", desc: "How HomeCostPal makes money: ads and referral fees for calls to independent local providers. Money never changes an estimate." },
