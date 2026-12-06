@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-06",
+  "run": "B. Weekly Search Console report",
+  "property": "sc-domain:homecostpal.com",
+  "search_type": "web",
+  "period": {"current": "2026-11-28..2026-12-04", "previous": "2026-11-21..2026-11-27", "gsc_last_update": "data through 2026-12-04"},
+  "headline": {
+    "current": {"clicks": 0, "impressions": 1940, "ctr_pct": 0.0, "avg_position": 67.4},
+    "previous": {"clicks": 0, "impressions": 0, "ctr_pct": null, "avg_position": null},
+    "note": "Previous 7 days have no data (GSC: 'Processing data'); first impressions appear 2026-11-28/29, so this is the baseline week. The 28-day view equals the 7-day view."
+  },
+  "query_count": 642,
+  "new_queries": "All 642 queries are new (no data in the previous period).",
+  "top_queries": [
+    ["water damage restoration cost",0,71,83.1],["mold remediation cost",0,52,92.5],["chain link fence cost",0,43,52.4],
+    ["water heater replacement cost",0,36,83.1],["fence cost calculator",0,27,42.1],["chain fence cost",0,27,78.0],
+    ["mold removal cost",0,19,90.7],["how much does mold remediation cost",0,18,88.9],["chain link fence installation cost",0,17,29.9],
+    ["flooded basement cleanup cost",0,16,70.2],["kitchen remodel cost",0,15,79.9],["new roof calculator",0,13,26.9],
+    ["tree removal cost calculator",0,12,30.7],["does homeowners insurance cover water damage",0,12,72.9],
+    ["does home insurance cover water damage",0,12,92.8],["tankless water heater replacement cost",0,11,77.4],
+    ["does homeowners insurance cover flood damage",0,11,89.3],["water heater cost",0,11,89.6],["tankless water heater cost",0,10,86.9],
+    ["bathroom remodeling estimate",0,10,89.3],["water damage insurance",0,10,89.8],["tree removal costs",0,10,95.7],
+    ["does insurance cover water damage",0,9,62.1],["chain link fence cost per foot",0,9,66.6],["plumbing installation cost estimate",0,9,70.3]
+  ],
+  "top_queries_columns": ["query","clicks","impressions","position"],
+  "top_pages": [
+    ["/chain-link-fence-cost/",308,54.3],["/mold-remediation-cost/",190,87.7],["/fence-cost-calculator/",160,41.8],
+    ["/does-homeowners-insurance-cover-water-damage/",159,80.8],["/water-heater-replacement-cost/",154,83.5],
+    ["/bathroom-remodel-cost-calculator/",143,72.0],["/water-damage-restoration-cost/",137,68.5],["/kitchen-remodel-cost/",127,74.3],
+    ["/roof-replacement-cost/",71,84.8],["/tree-removal-cost/",62,62.9],["/mold-remediation-cost-calculator/",48,55.5],
+    ["/water-damage-restoration-cost-calculator/",46,48.6],["/ceiling-water-damage-repair-cost/",43,41.9],
+    ["/flooded-basement-cleanup/",42,56.2],["/tankless-water-heater-cost-calculator/",40,74.6]
+  ],
+  "top_pages_columns": ["page","impressions","position"],
+  "pages_with_impressions": 26,
+  "striking_distance": [
+    ["fence calculator",8,7.2,"/fence-cost-calculator/"],
+    ["online water damage restoration quote",6,8.3,"/water-damage-restoration-cost-calculator/ + /water-damage-restoration-cost/"],
+    ["fence pricing calculator",3,8.7,"/fence-cost-calculator/"],
+    ["cost to build a fence calculator",3,11.3,"/fence-cost-calculator/"],
+    ["yard fence estimate calculator",3,17.3,"/fence-cost-calculator/ (likely)"],
+    ["fence calculater",2,5.5,""],["wrought iron fence cost calculator",2,13.5,""],["fence quote calculator",2,14.5,""],
+    ["6 ft chain link fence cost",2,15.0,""],["fence estimate calculator",2,15.0,""],["6' chain link fence cost",2,16.0,""],
+    ["4 foot chain link fence installation cost",2,17.0,""],["mould remediation cost",1,4.0,""]
+  ],
+  "striking_distance_columns": ["query","impressions","position","page"],
+  "indexing": {
+    "report_last_update": "2026-11-30",
+    "indexed": 33, "not_indexed": 4,
+    "reasons": [
+      {"reason": "Page with redirect", "pages": 2, "examples": ["http://homecostpal.com/", "https://www.homecostpal.com/"], "action": "none, by design"},
+      {"reason": "Excluded by noindex tag", "pages": 1, "examples": ["/my-estimates/"], "action": "none, by design"},
+      {"reason": "Crawled - currently not indexed", "pages": 1, "examples": ["/comments/feed/"], "action": "none, feed URL"}
+    ]
+  },
+  "sitemaps": [{"url": "https://homecostpal.com/wp-sitemap.xml", "submitted": "2026-11-29", "last_read": "2026-12-05", "status": "Success", "discovered_pages": 42}],
+  "url_inspection": {
+    "requested_indexing": ["/sewage-backup-cleanup-cost/", "/water-damage-restoration/", "/water-heater-replacement-cost-calculator/", "/embed-calculators/"],
+    "checked_already_indexed": ["/home-cost-index/", "/methodology/"],
+    "quota_hit": false
+  },
+  "bing": "not checked"
+}
