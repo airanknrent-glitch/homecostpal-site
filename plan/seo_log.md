@@ -27,3 +27,6 @@ One entry per scheduled SEO run (audit, weekly report, monthly improvement). New
 ## 2026-12-06 | Trust and legal pages (owner request)
 - Rewrote About (196 -> 722 words, AboutPage schema, founder, standards, funding, profiles), Contact (107 -> 449, ContactPage schema, topic table, corrections, emergency note), Privacy Policy (413 -> 1,696, 18 sections incl. calls, embeds, US state rights, matches real setup: no cookies/analytics/third-party scripts), Terms of Use (246 -> 1,386, 16 sections incl. embed license, providers, liability cap).
 - New page /disclaimer/ (749 words). Added to footer and llms.txt with privacy, terms and contact.
+
+## 2026-12-06 | AdSense prep (owner request)
+- Removed founder name from About. Privacy policy section 6a with Google-required AdSense disclosures (status: not live). Disclosure updated. New inc/ads.php (dormant until publisher ID saved; excludes water pages). Settings field added.

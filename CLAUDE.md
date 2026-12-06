@@ -215,3 +215,10 @@ whatever they leave out, we fill.
    `Competitor gap <cluster> <date>`, push.
 6. Report in Roman Urdu: the cluster, the 3 competitors, how many gap keywords were found, what was added to which pages,
    the new queue entries (keyword and volume), calculator ideas for the owner, and Semrush units left.
+
+## Google AdSense (prepared 6 Dec 2026, not live yet)
+- `inc/ads.php` adds the AdSense meta tag, the Auto ads script and /ads.txt only when a publisher ID (ca-pub-...) is saved in
+  wp-admin Settings > HomeCostPal. Ads never load on water damage pages (`_hcp_tool` = water), My Estimates, search, 404 or /embed/.
+- The privacy policy (lib/trust_pages.js, section 6a) says "Status: ads are not live yet". When the owner saves the ID, change that
+  status line, the disclosure bullet and the short-version bullet to present tense in the same deploy.
+- Never place ads inside calculator results or next to call buttons. Never ask anyone to click ads.
