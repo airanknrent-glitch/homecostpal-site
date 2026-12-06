@@ -1,0 +1,5 @@
+# Medium import log (publication: medium.com/homecostpal)
+
+One line per imported story: date (PKT) | source URL | Medium URL | canonical OK
+
+- 2026-12-06 | https://homecostpal.com/home-cost-index/ | https://medium.com/homecostpal/home-repair-and-remodel-costs-by-city-the-2026-home-project-cost-index-9d9da49c69d1 | yes
