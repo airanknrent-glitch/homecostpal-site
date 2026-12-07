@@ -152,6 +152,11 @@
     return '<section class="card"><h2 class="h3">Guides for this project</h2><ul class="glist">' + g.map(function (x) { return '<li><a href="' + L(x.slug) + '">' + icon("guide", "ic sm") + esc(x.t) + "</a></li>"; }).join("") + "</ul></section>";
   }
 
+  /* Labeled frame header so a calculator reads as a tool, not page text. */
+  function toolHead(t) {
+    return '<div class="toolhead"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2.5" width="16" height="19" rx="2.5"/><rect x="7.5" y="6" width="9" height="3.5" rx="1"/><path d="M8 13.5h.01M12 13.5h.01M16 13.5h.01M8 17.5h.01M12 17.5h.01M16 17.5h.01"/></svg><span class="tht">' + esc(t.h1) + '</span><span class="ths">Free · Priced for your ZIP code</span></div>';
+  }
+
   /* opts.post: render as a blog post body (no breadcrumb or H1; the theme prints them). */
   function toolPage(t, v, est, z, errs, opts) {
     opts = opts || {};
@@ -160,7 +165,7 @@
       '<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="' + L("calculators") + '">Calculators</a> / <span>' + esc(t.name) + "</span></nav>" +
       '<header class="phead"><div class="phi">' + icon(t.id, "ic lg") + "<h1>" + esc(t.h1) + '</h1></div><p class="lede">' + (t.info ? esc(t.blurb) : "A typical " + esc(t.summary(v)) + " costs <b>" + $(est.lo) + " to " + $(est.hi) + "</b> at U.S. average prices, with a likely cost near <b>" + $(est.likely) + "</b>. Change the options below or add your ZIP code for a local estimate with every line item shown.") + "</p></header>";
     return head +
-      '<div class="tool"><form class="card inputs" data-tool="' + t.id + '" onsubmit="return false"><h2 class="h4 step"><span>1</span>Your project</h2>' + form(t, v, errs) + "</form>" +
+      '<div class="tool">' + toolHead(t) + '<form class="card inputs" data-tool="' + t.id + '" onsubmit="return false"><h2 class="h4 step"><span>1</span>Your project</h2>' + form(t, v, errs) + "</form>" +
       '<section class="card out" aria-live="polite" id="out">' + result(t, v, est, z) + "</section></div>" +
       (opts.post ? "" : '<div class="byline"><span>Updated 29 Nov 2026</span><span>By HomeCostPal Research</span><span>Data: BEA 2024, BLS May 2025</span><span><a href="' + L("methodology") + '">How we estimate</a></span>' + (t.info ? "" : '<span><a href="' + L("embed-calculators") + '?tool=' + t.id + '">Add this calculator to your site</a></span>') + "</div>") +
       (t.info ? "" : '<section class="card" id="breakdown"><h2 class="h3">Line-by-line breakdown</h2><div id="detail">' + detail(t, v, est) + "</div></section>") +
@@ -231,7 +236,7 @@
 
   /* Embedded calculator block for guide posts (one per page). */
   function embed(t, v, est, h2, intro) {
-    return '<section id="calculator" class="embedcalc"><h2>' + esc(h2) + '</h2><p>' + intro + '</p><div class="tool"><form class="card inputs" data-tool="' + t.id + '" onsubmit="return false">' + form(t, v, {}) + '</form><section class="card out" aria-live="polite" id="out">' + result(t, v, est, null) + '</section></div><p class="hint">Want every line item, next steps and the cost by option? Open the full <a href="' + L(t.slug) + '">' + esc(t.name.toLowerCase()) + ' cost calculator</a>.</p></section>';
+    return '<section id="calculator" class="embedcalc"><h2>' + esc(h2) + '</h2><p>' + intro + '</p><div class="tool">' + toolHead(t) + '<form class="card inputs" data-tool="' + t.id + '" onsubmit="return false">' + form(t, v, {}) + '</form><section class="card out" aria-live="polite" id="out">' + result(t, v, est, null) + '</section></div><p class="hint">Want every line item, next steps and the cost by option? Open the full <a href="' + L(t.slug) + '">' + esc(t.name.toLowerCase()) + ' cost calculator</a>.</p></section>';
   }
 
   /* Body of the framable /embed/<id>/ page: inputs, estimate, line items and a credit line back to the full calculator. */
