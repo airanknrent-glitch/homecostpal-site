@@ -468,6 +468,27 @@
    "variant": "guide",
    "date": "2026-12-20",
    "slot": "23:00"
+  },
+  {
+   "id": "small-bathroom-renovation-cost-cost",
+   "slug": "small-bathroom-renovation-cost",
+   "variant": "cost",
+   "date": "2026-12-21",
+   "slot": "15:00"
+  },
+  {
+   "id": "small-bathroom-renovation-cost-calc",
+   "slug": "small-bathroom-renovation-cost",
+   "variant": "calc",
+   "date": "2026-12-21",
+   "slot": "19:00"
+  },
+  {
+   "id": "small-bathroom-renovation-cost-guide",
+   "slug": "small-bathroom-renovation-cost",
+   "variant": "guide",
+   "date": "2026-12-21",
+   "slot": "23:00"
   }
  ]
 }
