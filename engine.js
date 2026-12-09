@@ -153,10 +153,10 @@
     check: "Inch Calculator lists a typical total of $6,700 to $25,000 and an average of $14,000 for about 2,000 sq ft. Cost vs Value 2025 asphalt replacement: $31,871 (larger test house).",
     assume: ["One roofing square is 100 sq ft of roof surface.", "From a footprint, roof area = footprint x sqrt(pitch squared + 144) / 12. Overhangs and dormers are not added.", "Labor is inside the installed price (40% to 50% per the source).", "Number of stories and complex roof shapes add cost but no source priced them."],
     faq: [
-      ["How much does a new roof cost?", "For about 2,000 sq ft of roof, Inch Calculator reports $6,700 to $25,000, averaging $14,000. Material choice moves the price most."],
-      ["What is a roofing square?", "100 sq ft of roof surface. Roofers price by the square."],
-      ["Is a metal roof worth it?", "Metal costs more up front ($450 to $2,100 per square) but lasts 40 to 80 years versus about 20 to 30 for asphalt (InterNACHI)."],
-      ["Should I tear off the old shingles?", "Usually yes. Tear-off adds $100 to $150 per square but lets the roofer check the decking."],
+      ["How much does a new roof cost?", "For about 2,000 sq ft of roof, Inch Calculator reports $6,700 to $25,000, with an average of $14,000. Material choice moves the price most: 3-tab asphalt shingles run $425 to $825 per square installed, while slate runs $1,200 to $2,200. Tear-off, rotten decking and your local labor rates add to the total, which this calculator adjusts by ZIP code."],
+      ["What is a roofing square?", "A roofing square is 100 sq ft of roof surface, and roofers price materials and labor by the square. A 2,000 sq ft roof is 20 squares. Roof surface is larger than the house footprint because of the slope, so this calculator can convert a footprint and pitch into roof area before it counts the squares."],
+      ["Is a metal roof worth it?", "It depends on how long you will stay in the home. Metal costs more up front, about $450 to $1,700 per square installed for steel and $650 to $2,100 for aluminum, but lasts 40 to 80 years versus about 20 to 30 for asphalt shingles (InterNACHI). Over a long stay you may replace an asphalt roof twice in that time."],
+      ["Should I tear off the old shingles?", "Usually yes. Tear-off adds $100 to $150 per square, or about $2,000 to $3,000 for a 20-square roof, but it lets the roofer find and replace rotten decking before the new roof goes on. Rotten decking is found only after tear-off, so this calculator lets you enter your own repair allowance."],
       ["How do I use a new roof calculator?", "Enter your roof area, or your home's footprint and pitch, pick the roofing material and add your ZIP code. The calculator converts the area to roofing squares, prices each line and shows a low, likely and high cost."],
       ["Does this calculator price an EPDM or rubber roof?", "No, it covers pitched-roof materials. For a flat roof, EPDM rubber runs $3.50 to $10.00 per sq ft installed (HomeGuide) or $4.25 to $12 (This Old House). Multiply your roof area by those rates for a rough range."]
     ],
@@ -184,10 +184,10 @@
       return { L: L, remLo: remLo, remHi: remHi, status: status, signs: signs };
     },
     faq: [
-      ["How long does an asphalt shingle roof last?", "InterNACHI lists about 20 years for 3-tab and 30 years for architectural shingles. Heat, storms and poor attic ventilation shorten that."],
-      ["Which roof lasts the longest?", "Slate (60 to 150 years) and clay or concrete tile (100+ years per InterNACHI), then metal at 40 to 80 years."],
-      ["What are signs I need a new roof?", "Curling or missing shingles, granules in the gutters, leaks and a sagging roof line. Any of these is a reason for a professional inspection."],
-      ["Does a warranty mean the roof lasts that long?", "No. Warranties cover defects and are often shorter than real service life."]
+      ["How long does an asphalt shingle roof last?", "InterNACHI lists about 20 years for 3-tab shingles, within a range of 12 to 25, and about 30 years for architectural shingles, within 25 to 40. Heat, storms and poor attic ventilation shorten that life, while good ventilation and prompt repairs help a roof reach the top of its range."],
+      ["Which roof lasts the longest?", "Slate lasts longest at 60 to 150 years, followed by clay or concrete tile at 50 to 100 years or more, per InterNACHI figures listed by This Old House. Metal comes next at 40 to 80 years. These materials also cost the most to install and are heavy, so a roofer should confirm the structure can carry them."],
+      ["What are signs I need a new roof?", "Common signs are curling or missing shingles, shingle granules collecting in the gutters, leaks or water stains on the ceiling, and a sagging roof line. Any one of these is a reason to book a professional inspection, especially on a roof that is near the end of its typical life for its material."],
+      ["Does a warranty mean the roof lasts that long?", "No. A roof warranty mostly covers manufacturing defects, not normal wear, so its length is not a promise of how long the roof will last. Real service life depends on the material, the climate, attic ventilation and upkeep, so use the typical lifespan for your material, not the warranty length, to plan when to replace the roof."]
     ],
     sources: ["nachi", "roofobs"] },
 

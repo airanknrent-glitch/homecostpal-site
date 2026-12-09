@@ -19,7 +19,8 @@ function hcp_meta_title() {
         $id = (int) get_option('page_for_posts');
         $t = $id ? get_post_meta($id, '_hcp_title', true) : '';
         $paged = get_query_var('paged');
-        return ($t ? $t : 'Home Cost Guides | HomeCostPal') . ($paged > 1 ? ' (Page ' . (int) $paged . ')' : '');
+        if ($paged > 1) { return 'Home Cost Guides, Page ' . (int) $paged . ' | HomeCostPal'; }
+        return $t ? $t : 'Home Cost Guides | HomeCostPal';
     }
     if (is_category()) { return single_cat_title('', false) . ' Cost Guides | HomeCostPal'; }
     if (is_search()) { return 'Search results | HomeCostPal'; }
@@ -170,7 +171,7 @@ function hcp_llms_body() {
         $d = (string) get_post_meta($p->ID, '_hcp_desc', true);
         $o .= '- [' . html_entity_decode(get_the_title($p), ENT_QUOTES, 'UTF-8') . '](' . get_permalink($p) . ')' . ($d ? ': ' . $d : '') . "\n";
     }
-    $o .= "\n## Help and tools\n- [24/7 water damage help](" . $site . "/water-damage-restoration/): what water damage restoration involves, first steps, and a 24/7 number that connects to independent local providers\n- [Embed a calculator on your site](" . $site . "/embed-calculators/)\n";
+    $o .= "\n## Help and tools\n- [24/7 water damage help](" . $site . "/water-damage-restoration/): what water damage restoration involves, first steps, and a 24/7 number that connects to independent local providers\n- [Home Project Cost Index 2026](" . $site . "/home-cost-index/): data study pricing 8 home projects in 430 U.S. areas from BLS wages and BEA price levels, with a free CSV\n- [Embed a calculator on your site](" . $site . "/embed-calculators/)\n";
     $o .= "\n## About and methodology\n- [How we estimate](" . $site . "/methodology/)\n- [Editorial policy](" . $site . "/editorial-policy/)\n- [About](" . $site . "/about/)\n- [Disclosure](" . $site . "/disclosure/)\n- [Disclaimer](" . $site . "/disclaimer/)\n- [Privacy policy](" . $site . "/privacy-policy/)\n- [Terms of use](" . $site . "/terms/)\n- [Contact](" . $site . "/contact/)\n";
     return $o;
 }
