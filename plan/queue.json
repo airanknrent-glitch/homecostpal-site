@@ -339,14 +339,20 @@
       "kws": [
         "roof repair cost",
         "roof repair cost calculator",
-        "roof leak"
+        "roof leak",
+        "roof repair estimate",
+        "roof repair estimates",
+        "how much does it cost to repair a roof"
       ],
       "kw_volumes": {
         "roof repair cost": 5400,
         "roof repair cost calculator": 880,
-        "roof leak": 8100
+        "roof leak": 8100,
+        "roof repair estimate": 720,
+        "roof repair estimates": 720,
+        "how much does it cost to repair a roof": 880
       },
-      "vol": 14380,
+      "vol": 16700,
       "tool": "roof",
       "pillar": "roof-replacement-cost",
       "note": "Embed mini repair calculator; needs repair price source",
@@ -1008,6 +1014,52 @@
       "url": null,
       "added": "2026-12-04 (competitor gap)",
       "order": 45
+    },
+    {
+      "id": "R-8",
+      "slug": "mobile-home-roof-replacement-cost",
+      "working_title": "Mobile Home Roof Replacement Cost: Single and Double Wide",
+      "main": "mobile home roof replacement cost",
+      "kws": [
+        "mobile home roof replacement cost",
+        "double wide mobile home roof replacement cost"
+      ],
+      "kw_volumes": {
+        "mobile home roof replacement cost": 1000,
+        "double wide mobile home roof replacement cost": 260
+      },
+      "vol": 1260,
+      "tool": "roof",
+      "pillar": "roof-replacement-cost",
+      "note": "Competitor gap: Angi https://www.angi.com/articles/how-much-does-roof-replacement-cost.htm ranks #51 for the double wide term (Semrush KD 6, Semrush volume 1,300). Volumes: KWS Everywhere US, 11 Dec 2026. None of the 3 competitor pages prices mobile homes; find a dated source (HomeGuide, Angi, Fixr, manufacturer) for metal roof-over, rubber/TPO coating and full replacement on single and double wide homes. If none, write around what is sourced and say so.",
+      "status": "todo",
+      "published": null,
+      "url": null,
+      "added": "2026-12-11 (competitor gap)",
+      "order": 46
+    },
+    {
+      "id": "R-9",
+      "slug": "roof-shingles-cost",
+      "working_title": "Roof Shingles Cost: Price per Bundle, per Square and Installed",
+      "main": "roof shingles cost",
+      "kws": [
+        "roof shingles cost",
+        "how much do new shingles cost"
+      ],
+      "kw_volumes": {
+        "roof shingles cost": 1900,
+        "how much do new shingles cost": 170
+      },
+      "vol": 2070,
+      "tool": "roof",
+      "pillar": "roof-replacement-cost",
+      "note": "Competitor gap: Angi https://www.angi.com/articles/how-much-does-roof-replacement-cost.htm ranks #91 for roof shingles cost; Bob Vila #9 for how much do new shingles cost (Semrush KD 40-42). Volumes: KWS Everywhere US, 11 Dec 2026. Needs a dated per-bundle and per-square material price (manufacturer or retailer pages, HomeGuide); installed prices are in engine.js roof rates. Link pillar and roof calculator.",
+      "status": "todo",
+      "published": null,
+      "url": null,
+      "added": "2026-12-11 (competitor gap)",
+      "order": 47
     }
   ]
 }
