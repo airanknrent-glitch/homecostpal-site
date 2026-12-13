@@ -195,21 +195,35 @@
         "water damage to hardwood floors",
         "fix hardwood floor water damage",
         "hardwood floor water damage repair cost",
-        "water damage subfloor repair cost"
+        "water damage subfloor repair cost",
+        "wood floor water damage",
+        "hardwood floor repair water damage",
+        "wood floor water damage repair",
+        "how to fix water damaged hardwood floors",
+        "hardwood floor water stain",
+        "water damaged floor repair",
+        "water damaged engineered hardwood floors"
       ],
       "kw_volumes": {
         "water damage to hardwood floors": 1600,
         "fix hardwood floor water damage": 880,
         "hardwood floor water damage repair cost": 70,
-        "water damage subfloor repair cost": 90
+        "water damage subfloor repair cost": 170,
+        "wood floor water damage": 1600,
+        "hardwood floor repair water damage": 880,
+        "wood floor water damage repair": 880,
+        "how to fix water damaged hardwood floors": 480,
+        "hardwood floor water stain": 590,
+        "water damaged floor repair": 320,
+        "water damaged engineered hardwood floors": 90
       },
-      "vol": 2640,
+      "vol": 7560,
       "tool": "water",
       "pillar": "water-damage-restoration-cost",
-      "note": "Hardwood replacement $7-$25/sq ft is in the water tool; find a dated source for refinishing/repair. Extra kws added 2026-12-04 from competitor gap (Semrush US volumes).",
-      "status": "todo",
-      "published": null,
-      "url": null,
+      "note": "Hardwood replacement $7-$25/sq ft is in the water tool; find a dated source for refinishing/repair. Extra kws added 2026-12-04 from competitor gap (Semrush US volumes). Keywords and volumes refreshed 2026-12-13 with KWS Everywhere (US, Google).",
+      "status": "done",
+      "published": "2026-12-13",
+      "url": "https://homecostpal.com/hardwood-floor-water-damage/",
       "added": "2026-11-30 (water damage expansion, KWS Everywhere US volumes)",
       "order": 8
     },
@@ -219,19 +233,33 @@
       "working_title": "Tankless Water Heater Maintenance: Flushing and Yearly Cost",
       "main": "tankless water heater maintenance",
       "kws": [
-        "tankless water heater maintenance"
+        "tankless water heater maintenance",
+        "flush tankless water heater",
+        "descale tankless water heater",
+        "tankless water heater flush cost",
+        "tankless water heater maintenance cost",
+        "flush tankless water heater with vinegar",
+        "tankless water heater flush service",
+        "tankless water heater service"
       ],
       "kw_volumes": {
-        "tankless water heater maintenance": 14800
+        "tankless water heater maintenance": 12100,
+        "flush tankless water heater": 5400,
+        "descale tankless water heater": 5400,
+        "tankless water heater flush cost": 480,
+        "tankless water heater maintenance cost": 390,
+        "flush tankless water heater with vinegar": 390,
+        "tankless water heater flush service": 720,
+        "tankless water heater service": 1900
       },
-      "vol": 14800,
+      "vol": 26780,
       "tool": "tankless",
       "pillar": "water-heater-replacement-cost",
-      "note": "",
-      "status": "todo",
-      "published": null,
+      "note": "Keywords and volumes refreshed 2026-12-13 with KWS Everywhere (US, Google).",
+      "status": "done",
+      "published": "2026-12-13",
       "order": 9,
-      "url": null
+      "url": "https://homecostpal.com/tankless-water-heater-maintenance/"
     },
     {
       "id": "W-8",
@@ -243,22 +271,40 @@
         "wall water damage",
         "water damage in walls",
         "drywall water damage repair cost",
-        "water damage wall repair cost"
+        "water damage wall repair cost",
+        "water damage drywall repair",
+        "water damaged sheetrock repair",
+        "water leak inside wall",
+        "water stained wall",
+        "replacing drywall after water damage",
+        "wet drywall repair",
+        "water leak in wall repair cost",
+        "water damage bathroom wall",
+        "water damage on plaster walls"
       ],
       "kw_volumes": {
         "drywall repair after water damage": 1000,
         "wall water damage": 720,
-        "water damage in walls": 210,
+        "water damage in walls": 720,
         "drywall water damage repair cost": 140,
-        "water damage wall repair cost": 170
+        "water damage wall repair cost": 20,
+        "water damage drywall repair": 1000,
+        "water damaged sheetrock repair": 1000,
+        "water leak inside wall": 880,
+        "water stained wall": 1300,
+        "replacing drywall after water damage": 210,
+        "wet drywall repair": 140,
+        "water leak in wall repair cost": 90,
+        "water damage bathroom wall": 140,
+        "water damage on plaster walls": 110
       },
-      "vol": 2240,
+      "vol": 7470,
       "tool": "water",
       "pillar": "water-damage-restoration-cost",
-      "note": "Drywall $1.50-$3.50/sq ft is in the water tool; add dated drywall repair source. Extra kws added 2026-12-04 from competitor gap (Semrush US volumes).",
-      "status": "todo",
-      "published": null,
-      "url": null,
+      "note": "Drywall $1.50-$3.50/sq ft is in the water tool; add dated drywall repair source. Extra kws added 2026-12-04 from competitor gap (Semrush US volumes). Keywords and volumes refreshed 2026-12-13 with KWS Everywhere (US, Google).",
+      "status": "done",
+      "published": "2026-12-13",
+      "url": "https://homecostpal.com/drywall-water-damage-repair/",
       "added": "2026-11-30 (water damage expansion, KWS Everywhere US volumes)",
       "order": 10
     },
@@ -282,7 +328,8 @@
       "status": "todo",
       "published": null,
       "order": 11,
-      "url": null
+      "url": null,
+      "vol_checked": "2026-12-13 KWS Everywhere (US, Google)"
     },
     {
       "id": "W-5",
@@ -307,7 +354,8 @@
       "published": null,
       "url": null,
       "added": "2026-11-30 (water damage expansion, KWS Everywhere US volumes)",
-      "order": 12
+      "order": 12,
+      "vol_checked": "2026-12-13 KWS Everywhere (US, Google)"
     },
     {
       "id": "P-3",
@@ -320,16 +368,17 @@
       ],
       "kw_volumes": {
         "cost of fixing burst pipe": 480,
-        "burst pipe water damage": 210
+        "burst pipe water damage": 260
       },
-      "vol": 690,
+      "vol": 740,
       "tool": "water",
       "pillar": "water-damage-restoration-cost",
       "note": "Link to water damage tool",
       "status": "todo",
       "published": null,
       "order": 13,
-      "url": null
+      "url": null,
+      "vol_checked": "2026-12-13 KWS Everywhere (US, Google)"
     },
     {
       "id": "R-3",
@@ -345,21 +394,22 @@
         "how much does it cost to repair a roof"
       ],
       "kw_volumes": {
-        "roof repair cost": 5400,
-        "roof repair cost calculator": 880,
+        "roof repair cost": 4400,
+        "roof repair cost calculator": 720,
         "roof leak": 8100,
         "roof repair estimate": 720,
         "roof repair estimates": 720,
         "how much does it cost to repair a roof": 880
       },
-      "vol": 16700,
+      "vol": 15540,
       "tool": "roof",
       "pillar": "roof-replacement-cost",
       "note": "Embed mini repair calculator; needs repair price source",
       "status": "todo",
       "published": null,
       "order": 14,
-      "url": null
+      "url": null,
+      "vol_checked": "2026-12-13 KWS Everywhere (US, Google)"
     },
     {
       "id": "T-2",
@@ -383,7 +433,8 @@
       "status": "todo",
       "published": null,
       "order": 15,
-      "url": null
+      "url": null,
+      "vol_checked": "2026-12-13 KWS Everywhere (US, Google)"
     },
     {
       "id": "K-2",
@@ -405,7 +456,8 @@
       "status": "todo",
       "published": null,
       "order": 16,
-      "url": null
+      "url": null,
+      "vol_checked": "2026-12-13 KWS Everywhere (US, Google)"
     },
     {
       "id": "R-7",
@@ -425,7 +477,8 @@
       "status": "todo",
       "published": null,
       "order": 17,
-      "url": null
+      "url": null,
+      "vol_checked": "2026-12-13 KWS Everywhere (US, Google)"
     },
     {
       "id": "H-4",
@@ -445,7 +498,8 @@
       "status": "todo",
       "published": null,
       "order": 18,
-      "url": null
+      "url": null,
+      "vol_checked": "2026-12-13 KWS Everywhere (US, Google)"
     },
     {
       "id": "B-3",
@@ -458,16 +512,17 @@
       ],
       "kw_volumes": {
         "walk in shower cost": 6600,
-        "shower remodel cost calculator": 720
+        "shower remodel cost calculator": 590
       },
-      "vol": 7320,
+      "vol": 7190,
       "tool": "bathroom",
       "pillar": "bathroom-remodel-cost",
       "note": "Embed mini shower calculator",
       "status": "todo",
       "published": null,
       "order": 19,
-      "url": null
+      "url": null,
+      "vol_checked": "2026-12-13 KWS Everywhere (US, Google)"
     },
     {
       "id": "F-4",
@@ -479,17 +534,18 @@
         "wood fence cost"
       ],
       "kw_volumes": {
-        "wood fence installation cost": 4400,
+        "wood fence installation cost": 3600,
         "wood fence cost": 2400
       },
-      "vol": 6800,
+      "vol": 6000,
       "tool": "fence",
       "pillar": "fence-installation-cost",
       "note": "",
       "status": "todo",
       "published": null,
       "order": 20,
-      "url": null
+      "url": null,
+      "vol_checked": "2026-12-13 KWS Everywhere (US, Google)"
     },
     {
       "id": "B-4",
@@ -500,16 +556,17 @@
         "bathroom addition cost"
       ],
       "kw_volumes": {
-        "bathroom addition cost": 6600
+        "bathroom addition cost": 5400
       },
-      "vol": 6600,
+      "vol": 5400,
       "tool": "bathroom",
       "pillar": "bathroom-remodel-cost",
       "note": "Needs dated addition price source",
       "status": "todo",
       "published": null,
       "order": 21,
-      "url": null
+      "url": null,
+      "vol_checked": "2026-12-13 KWS Everywhere (US, Google)"
     },
     {
       "id": "H-5",
@@ -529,7 +586,8 @@
       "status": "todo",
       "published": null,
       "order": 22,
-      "url": null
+      "url": null,
+      "vol_checked": "2026-12-13 KWS Everywhere (US, Google)"
     },
     {
       "id": "K-4",
@@ -541,17 +599,18 @@
         "small kitchen remodel cost"
       ],
       "kw_volumes": {
-        "renovate small kitchen": 3600,
+        "renovate small kitchen": 2900,
         "small kitchen remodel cost": 1300
       },
-      "vol": 4900,
+      "vol": 4200,
       "tool": "kitchen",
       "pillar": "kitchen-remodel-cost",
       "note": "",
       "status": "todo",
       "published": null,
       "order": 23,
-      "url": null
+      "url": null,
+      "vol_checked": "2026-12-13 KWS Everywhere (US, Google)"
     },
     {
       "id": "K-3",
@@ -571,7 +630,8 @@
       "status": "todo",
       "published": null,
       "order": 24,
-      "url": null
+      "url": null,
+      "vol_checked": "2026-12-13 KWS Everywhere (US, Google)"
     },
     {
       "id": "R-4",
@@ -582,16 +642,17 @@
         "roofer cost"
       ],
       "kw_volumes": {
-        "roofer cost": 4400
+        "roofer cost": 3600
       },
-      "vol": 4400,
+      "vol": 3600,
       "tool": "roof",
       "pillar": "roof-replacement-cost",
       "note": "",
       "status": "todo",
       "published": null,
       "order": 25,
-      "url": null
+      "url": null,
+      "vol_checked": "2026-12-13 KWS Everywhere (US, Google)"
     },
     {
       "id": "R-5",
@@ -611,7 +672,8 @@
       "status": "todo",
       "published": null,
       "order": 26,
-      "url": null
+      "url": null,
+      "vol_checked": "2026-12-13 KWS Everywhere (US, Google)"
     },
     {
       "id": "T-3",
@@ -631,7 +693,8 @@
       "status": "todo",
       "published": null,
       "order": 27,
-      "url": null
+      "url": null,
+      "vol_checked": "2026-12-13 KWS Everywhere (US, Google)"
     },
     {
       "id": "M-2",
@@ -651,7 +714,8 @@
       "status": "todo",
       "published": null,
       "order": 28,
-      "url": null
+      "url": null,
+      "vol_checked": "2026-12-13 KWS Everywhere (US, Google)"
     },
     {
       "id": "B-5",
@@ -671,7 +735,8 @@
       "status": "todo",
       "published": null,
       "order": 29,
-      "url": null
+      "url": null,
+      "vol_checked": "2026-12-13 KWS Everywhere (US, Google)"
     },
     {
       "id": "F-5",
@@ -691,7 +756,8 @@
       "status": "todo",
       "published": null,
       "order": 30,
-      "url": null
+      "url": null,
+      "vol_checked": "2026-12-13 KWS Everywhere (US, Google)"
     },
     {
       "id": "H-2",
@@ -711,7 +777,8 @@
       "status": "todo",
       "published": null,
       "order": 31,
-      "url": null
+      "url": null,
+      "vol_checked": "2026-12-13 KWS Everywhere (US, Google)"
     },
     {
       "id": "H-3",
@@ -731,7 +798,8 @@
       "status": "todo",
       "published": null,
       "order": 32,
-      "url": null
+      "url": null,
+      "vol_checked": "2026-12-13 KWS Everywhere (US, Google)"
     },
     {
       "id": "T-4",
@@ -751,7 +819,8 @@
       "status": "todo",
       "published": null,
       "order": 33,
-      "url": null
+      "url": null,
+      "vol_checked": "2026-12-13 KWS Everywhere (US, Google)"
     },
     {
       "id": "F-7",
@@ -771,7 +840,8 @@
       "status": "todo",
       "published": null,
       "order": 34,
-      "url": null
+      "url": null,
+      "vol_checked": "2026-12-13 KWS Everywhere (US, Google)"
     },
     {
       "id": "P-1",
@@ -791,7 +861,8 @@
       "status": "todo",
       "published": null,
       "order": 35,
-      "url": null
+      "url": null,
+      "vol_checked": "2026-12-13 KWS Everywhere (US, Google)"
     },
     {
       "id": "K-5",
@@ -813,7 +884,8 @@
       "status": "todo",
       "published": null,
       "order": 36,
-      "url": null
+      "url": null,
+      "vol_checked": "2026-12-13 KWS Everywhere (US, Google)"
     },
     {
       "id": "K-6",
@@ -835,7 +907,8 @@
       "status": "todo",
       "published": null,
       "order": 37,
-      "url": null
+      "url": null,
+      "vol_checked": "2026-12-13 KWS Everywhere (US, Google)"
     },
     {
       "id": "F-6",
@@ -855,7 +928,8 @@
       "status": "todo",
       "published": null,
       "order": 38,
-      "url": null
+      "url": null,
+      "vol_checked": "2026-12-13 KWS Everywhere (US, Google)"
     },
     {
       "id": "M-4",
@@ -871,19 +945,20 @@
       ],
       "kw_volumes": {
         "attic mold remediation cost": 1000,
-        "basement mold remediation cost": 880,
-        "cost to remediate mold in basement": 880,
-        "basement mold removal cost": 720,
-        "attic mold removal cost": 720
+        "basement mold remediation cost": 1000,
+        "cost to remediate mold in basement": 1000,
+        "basement mold removal cost": 1000,
+        "attic mold removal cost": 1000
       },
-      "vol": 4200,
+      "vol": 5000,
       "tool": "mold",
       "pillar": "mold-remediation-cost",
       "note": "One post, two sections Extra kws added 2026-12-04 from competitor gap (Semrush US volumes).",
       "status": "todo",
       "published": null,
       "order": 39,
-      "url": null
+      "url": null,
+      "vol_checked": "2026-12-13 KWS Everywhere (US, Google)"
     },
     {
       "id": "M-3",
@@ -894,16 +969,17 @@
         "black mold removal cost"
       ],
       "kw_volumes": {
-        "black mold removal cost": 1300
+        "black mold removal cost": 1000
       },
-      "vol": 1300,
+      "vol": 1000,
       "tool": "mold",
       "pillar": "mold-remediation-cost",
       "note": "",
       "status": "todo",
       "published": null,
       "order": 40,
-      "url": null
+      "url": null,
+      "vol_checked": "2026-12-13 KWS Everywhere (US, Google)"
     },
     {
       "id": "P-2",
@@ -927,7 +1003,8 @@
       "status": "todo",
       "published": null,
       "order": 41,
-      "url": null
+      "url": null,
+      "vol_checked": "2026-12-13 KWS Everywhere (US, Google)"
     },
     {
       "id": "P-4",
@@ -938,9 +1015,9 @@
         "slab leak repair cost"
       ],
       "kw_volumes": {
-        "slab leak repair cost": 1000
+        "slab leak repair cost": 1300
       },
-      "vol": 1000,
+      "vol": 1300,
       "tool": "plumbing",
       "pillar": "water-heater-replacement-cost",
       "note": "Needs dated slab leak source (HomeGuide/HomeAdvisor/Angi); link water damage pillar too.",
@@ -948,7 +1025,8 @@
       "published": null,
       "url": null,
       "added": "2026-11-30 (water damage expansion, KWS Everywhere US volumes)",
-      "order": 42
+      "order": 42,
+      "vol_checked": "2026-12-13 KWS Everywhere (US, Google)"
     },
     {
       "id": "W-9",
@@ -959,9 +1037,9 @@
         "water in crawl space repair cost"
       ],
       "kw_volumes": {
-        "water in crawl space repair cost": 2900
+        "water in crawl space repair cost": 20
       },
-      "vol": 2900,
+      "vol": 20,
       "tool": "water",
       "pillar": "water-damage-restoration-cost",
       "note": "Competitor gap: Angi https://www.angi.com/articles/how-much-does-it-cost-repair-water-damage.htm ranks only #58, KD 8 (Semrush). Volumes: Semrush US (KWS Everywhere plan expired 4 Dec 2026). HomeGuide mold page lists vapor barrier $2-$4/sq ft and crawl space encapsulation $3-$7/sq ft; find a dated crawl space water removal/drying source (HomeGuide/Angi/This Old House). Link mold pillar too.",
@@ -969,7 +1047,8 @@
       "published": null,
       "url": null,
       "added": "2026-12-04 (competitor gap)",
-      "order": 43
+      "order": 43,
+      "vol_checked": "2026-12-13 KWS Everywhere (US, Google)"
     },
     {
       "id": "M-5",
@@ -982,9 +1061,9 @@
       ],
       "kw_volumes": {
         "hvac mold removal cost": 480,
-        "mold remediation hvac cost": 260
+        "mold remediation hvac cost": 480
       },
-      "vol": 740,
+      "vol": 960,
       "tool": "mold",
       "pillar": "mold-remediation-cost",
       "note": "Competitor gap: HomeGuide https://homeguide.com/costs/mold-removal-cost ranks #18-25 (Semrush). Volumes: Semrush US (KWS Everywhere plan expired). HomeGuide: HVAC system/ducts $2,000-$10,000, duct cleaning $200-$1,000 plus $70-$150 sanitizing (no date shown, checked 4 Dec 2026); add a second dated source.",
@@ -992,7 +1071,8 @@
       "published": null,
       "url": null,
       "added": "2026-12-04 (competitor gap)",
-      "order": 44
+      "order": 44,
+      "vol_checked": "2026-12-13 KWS Everywhere (US, Google)"
     },
     {
       "id": "M-6",
@@ -1003,9 +1083,9 @@
         "roof mold treatment cost"
       ],
       "kw_volumes": {
-        "roof mold treatment cost": 1000
+        "roof mold treatment cost": 0
       },
-      "vol": 1000,
+      "vol": 0,
       "tool": "roof",
       "pillar": "roof-replacement-cost",
       "note": "Competitor gap: HomeGuide https://homeguide.com/costs/mold-removal-cost ranks #22, KD 14 (Semrush). Volumes: Semrush US (KWS Everywhere plan expired). Needs a dated roof cleaning / moss and algae treatment source (HomeGuide, Angi, Fixr); link mold pillar and roof calculator.",
@@ -1013,7 +1093,8 @@
       "published": null,
       "url": null,
       "added": "2026-12-04 (competitor gap)",
-      "order": 45
+      "order": 45,
+      "vol_checked": "2026-12-13 KWS Everywhere (US, Google)"
     },
     {
       "id": "R-8",
@@ -1036,7 +1117,8 @@
       "published": null,
       "url": null,
       "added": "2026-12-11 (competitor gap)",
-      "order": 46
+      "order": 46,
+      "vol_checked": "2026-12-13 KWS Everywhere (US, Google)"
     },
     {
       "id": "R-9",
@@ -1059,7 +1141,8 @@
       "published": null,
       "url": null,
       "added": "2026-12-11 (competitor gap)",
-      "order": 47
+      "order": 47,
+      "vol_checked": "2026-12-13 KWS Everywhere (US, Google)"
     }
   ]
 }

@@ -489,6 +489,69 @@
    "variant": "guide",
    "date": "2026-12-21",
    "slot": "23:00"
+  },
+  {
+   "id": "drywall-water-damage-repair-cost",
+   "slug": "drywall-water-damage-repair",
+   "variant": "cost",
+   "date": "2026-12-22",
+   "slot": "15:00"
+  },
+  {
+   "id": "hardwood-floor-water-damage-cost",
+   "slug": "hardwood-floor-water-damage",
+   "variant": "cost",
+   "date": "2026-12-22",
+   "slot": "19:00"
+  },
+  {
+   "id": "tankless-water-heater-maintenance-cost",
+   "slug": "tankless-water-heater-maintenance",
+   "variant": "cost",
+   "date": "2026-12-22",
+   "slot": "23:00"
+  },
+  {
+   "id": "drywall-water-damage-repair-calc",
+   "slug": "drywall-water-damage-repair",
+   "variant": "calc",
+   "date": "2026-12-23",
+   "slot": "15:00"
+  },
+  {
+   "id": "hardwood-floor-water-damage-calc",
+   "slug": "hardwood-floor-water-damage",
+   "variant": "calc",
+   "date": "2026-12-23",
+   "slot": "19:00"
+  },
+  {
+   "id": "tankless-water-heater-maintenance-calc",
+   "slug": "tankless-water-heater-maintenance",
+   "variant": "calc",
+   "date": "2026-12-23",
+   "slot": "23:00"
+  },
+  {
+   "id": "drywall-water-damage-repair-guide",
+   "slug": "drywall-water-damage-repair",
+   "variant": "guide",
+   "date": "2026-12-24",
+   "slot": "15:00"
+  },
+  {
+   "id": "hardwood-floor-water-damage-guide",
+   "slug": "hardwood-floor-water-damage",
+   "variant": "guide",
+   "date": "2026-12-24",
+   "slot": "19:00"
+  },
+  {
+   "id": "tankless-water-heater-maintenance-guide",
+   "slug": "tankless-water-heater-maintenance",
+   "variant": "guide",
+   "date": "2026-12-24",
+   "slot": "23:00"
   }
  ]
 }
