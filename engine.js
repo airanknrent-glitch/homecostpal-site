@@ -47,6 +47,8 @@
     ha_water: { t: "HomeAdvisor: water damage restoration cost", u: "https://homeadvisor.com/cost/disaster-recovery/repair-water-damage", d: "title says 2025" },
     hg_water: { t: "HomeGuide: water damage restoration cost", u: "https://homeguide.com/costs/water-damage-restoration-cost", d: "no date shown" },
     angi_water: { t: "Angi: water damage restoration cost", u: "https://match.angi.com/cost/disaster-recovery/repair-water-damage", d: "1,393 member projects" },
+    irc_roof: { t: "2021 International Residential Code, chapter 9: roof assemblies (as printed in the 2021 Seattle Residential Code, sections R905.2.2 to R905.10.2)", u: "https://seattle.gov/documents/Departments/SDCI/Codes/SeattleResidentialCode/2021SRCChapter9.pdf", d: "2021 edition; checked 13 Dec 2026" },
+    osha_slope: { t: "OSHA 29 CFR 1926.500: definitions of low-slope roof and steep roof", u: "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.500", d: "no date shown; checked 13 Dec 2026" },
     bea: { t: "U.S. Bureau of Economic Analysis: Regional Price Parities 2024", u: "https://apps.bea.gov/regional/zip/MARPP.zip", d: "released 19 Feb 2026" },
     bls: { t: "U.S. Bureau of Labor Statistics: OEWS wages, May 2025", u: "https://www.bls.gov/oes/tables.htm", d: "released 15 May 2026" }
   };
@@ -190,6 +192,44 @@
       ["Does a warranty mean the roof lasts that long?", "No. A roof warranty mostly covers manufacturing defects, not normal wear, so its length is not a promise of how long the roof will last. Real service life depends on the material, the climate, attic ventilation and upkeep, so use the typical lifespan for your material, not the warranty length, to plan when to replace the roof."]
     ],
     sources: ["nachi", "roofobs"] },
+
+  /* ---------------- ROOF PITCH (information tool, geometry only, no prices) ---------------- */
+  { id: "pitch", slug: "roof-pitch-calculator", name: "Roof Pitch", cat: "Exterior", zipKey: null, info: true,
+    h1: "Roof Pitch Calculator", kw: "roof pitch calculator",
+    blurb: "Find your roof pitch, angle and slope from rise and run or from degrees, plus the roof area multiplier, rafter length and roof size.",
+    inputs: [
+      sel("mode", "What do you know?", "rr", [["rr", "Rise and run I measured"], ["p12", "Pitch (inches of rise per 12)"], ["deg", "Roof angle in degrees"]], { main: true }),
+      num("rise", "Rise (inches)", 6, 0, 288, 0.125, { main: true, showIf: { mode: "rr" }, hint: "Straight up from a level line to the roof." }),
+      num("run", "Run (inches)", 12, 1, 144, 0.125, { main: true, showIf: { mode: "rr" }, hint: "Along the level. 12 inches is standard." }),
+      num("p", "Pitch (rise per 12 inches of run)", 6, 0, 24, 0.25, { main: true, showIf: { mode: "p12" } }),
+      num("deg", "Roof angle (degrees)", 26.6, 0, 63.4, 0.1, { main: true, showIf: { mode: "deg" } }),
+      num("foot", "Footprint under the roof, with overhangs (sq ft)", 0, 0, 20000, 10, { hint: "Optional. Enter it to get roof area and squares." }),
+      num("rrun", "Rafter run, wall to ridge center (ft)", 0, 0, 40, 0.5, { hint: "Optional. Half the width for a simple gable." }),
+      num("ovh", "Eave overhang, measured level (inches)", 12, 0, 36, 1, { hint: "Used for rafter length only." })
+    ],
+    /* Minimum slopes, 2021 International Residential Code sections R905.2.2, R905.3.2, R905.4.2, R905.6.2, R905.7.2, R905.8.2, R905.10.2 */
+    mins: [["Standing seam metal panels", 0.25], ["Lapped metal panels with lap sealant", 0.5], ["Asphalt shingles", 2], ["Clay or concrete tile", 2.5], ["Metal roof shingles", 3], ["Lapped metal panels without sealant", 3], ["Wood shingles", 3], ["Wood shakes", 3], ["Slate", 4]],
+    pitchCalc: function (v) {
+      var s = v.mode === "p12" ? v.p / 12 : v.mode === "deg" ? Math.tan(v.deg * Math.PI / 180) : v.rise / v.run;
+      var capped = s > 2; s = Math.min(s, 2);
+      var p = Math.round(s * 1200) / 100, deg = Math.atan(s) * 180 / Math.PI, mult = Math.sqrt(1 + s * s);
+      var cls = p === 0 ? "flat" : p <= 4 ? "low" : "steep";
+      return { p: p, deg: deg, pct: s * 100, mult: mult, cls: cls, capped: capped, near: Math.round(p),
+        rafter: v.rrun > 0 ? (v.rrun + v.ovh / 12) * mult : 0, rise: v.rrun > 0 ? v.rrun * s : 0,
+        area: v.foot * mult, ok: this.mins.filter(function (m) { return p >= m[1]; }), no: this.mins.filter(function (m) { return p < m[1]; }) };
+    },
+    assumeH: "How the math works",
+    method: "Pitch, angle, slope and multiplier are standard right-triangle geometry. Minimum slopes are from the 2021 International Residential Code; low and steep slope follow OSHA's definitions. Your local building code and the roofing maker's instructions can be stricter.",
+    assume: ["Pitch = rise / run x 12, written as x/12 (inches of rise per 12 inches of run).", "Angle in degrees = arctangent(rise / run). Degrees to pitch = 12 x tangent(angle).", "Slope percent = rise / run x 100. A 6/12 pitch is a 50% slope.", "Roof area multiplier = square root of (pitch squared + 144) / 12. Roof area = footprint x multiplier, the same formula the roof replacement cost calculator uses.", "Rafter length is the line length from the ridge center to the rafter tail: (run + overhang) x multiplier. Subtract half the ridge board thickness and add cut allowances on site.", "Pitches above 24/12 (63.4 degrees) are capped at 24/12."],
+    faq: [
+      ["How do you calculate roof pitch?", "Measure the rise, the vertical distance the roof climbs, over a level run, usually 12 inches. Divide the rise by the run and multiply by 12 to get the pitch in x/12 form. For example, a roof that rises 9 inches over 18 inches of run has a pitch of 6/12. This calculator also converts that pitch to degrees and a slope percent."],
+      ["What is a 4/12 roof pitch in degrees?", "A 4/12 roof pitch is about 18.4 degrees, a 33.3% slope. The roof rises 4 inches for every 12 inches of horizontal run, and its area multiplier is about 1.054, so the roof surface is about 5.4% larger than the footprint under it. OSHA treats 4/12 as the top of the low-slope range."],
+      ["What is the most common roof pitch?", "No official U.S. source counts roof pitches, so no one can say for certain which is most common. Pitch depends on the roofing material, rain and snow, and the style of the house. Measure your own roof with the steps on this page, or read the pitch on the building plans, rather than assume a typical value before you order materials."],
+      ["What is the minimum roof pitch for asphalt shingles?", "Under the 2021 International Residential Code, asphalt shingles can be used only on slopes of 2/12 or steeper, and slopes from 2/12 up to 4/12 need two layers of underlayment. Standing seam metal panels can go as low as 1/4 in 12. Your local code and the shingle maker's instructions can be stricter."],
+      ["What is a roof pitch multiplier?", "A roof pitch multiplier, also called a pitch factor, converts the flat footprint under a roof into the sloped roof area. It equals the square root of pitch squared plus 144, divided by 12. A 6/12 roof has a multiplier of about 1.118, so a 1,500 sq ft footprint carries about 1,677 sq ft of roof, or 16.8 roofing squares."],
+      ["What roof pitch is considered steep?", "OSHA defines a steep roof as one with a slope greater than 4 in 12, and a low-slope roof as 4 in 12 or less. Those definitions set fall protection rules for roof work. Roofers may charge more for very steep roofs, so check how pitch is priced in each quote."]
+    ],
+    sources: ["irc_roof", "osha_slope"] },
 
   /* ---------------- TREE ---------------- */
   { id: "tree", slug: "tree-removal-cost-calculator", name: "Tree Removal", cat: "Outdoor", zipKey: "tree",

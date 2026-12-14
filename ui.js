@@ -15,6 +15,7 @@
     bathroom: '<path d="M3 12h18v2a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5z"/><path d="M6 12V6a2 2 0 0 1 4 0"/><path d="M7 19l-1 2M17 19l1 2"/>',
     roof: '<path d="M3 11l9-7 9 7"/><path d="M5 9.5V20h14V9.5"/><path d="M10 20v-5h4v5"/>',
     rooflife: '<path d="M3 11l9-7 9 7"/><circle cx="12" cy="14" r="4"/><path d="M12 12v2l1.5 1"/>',
+    pitch: '<path d="M3 19L13 7v12z"/><path d="M13 19h8"/><path d="M6.5 19a3.5 3.5 0 0 0-.9-2.4"/>',
     tree: '<path d="M12 3l5 7h-3l4 5H6l4-5H7z"/><path d="M12 15v6"/>',
     fence: '<path d="M5 21V7l2-3 2 3v14M15 21V7l2-3 2 3v14"/><path d="M3 10h18M3 16h18"/>',
     plumbing: '<path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.5-2.5z"/>',
@@ -91,7 +92,7 @@
   }
 
   function result(t, v, est, z) {
-    if (t.info) return lifeResult(t, v);
+    if (t.info) return t.pitchCalc ? pitchResult(t, v) : lifeResult(t, v);
     var call = callBtn(t);
     return '<div class="answer"><span class="eyebrow">Your estimate</span><div class="big" id="likely">' + $(est.likely) + '</div><div class="range">Usual range ' + $(est.lo) + " to " + $(est.hi) + "</div>" + zipChip(z) +
       '<p class="sentence">For a ' + esc(t.summary(v)) + ". This is an estimate, not a quote.</p>" +
@@ -107,6 +108,18 @@
     return '<div class="answer"><span class="eyebrow">Years left, estimated</span><div class="big">' + (r.remHi === 0 ? "0" : r.remLo + " to " + r.remHi) + ' years</div><div class="range">Typical life ' + Lf[0] + " to " + Lf[1] + " years · InterNACHI figure: " + Lf[2] + (v.mat === "tile" ? "+" : "") + ' years</div><span class="pill ' + msg[1] + '">' + msg[0] + "</span>" +
       '<div class="life"><div class="lifebar"><i style="width:' + pct + '%"></i><b style="left:' + (Lf[0] / Lf[1] * 100) + '%"></b></div><div class="lifelab"><span>New</span><span>' + Lf[0] + " yr</span><span>" + Lf[1] + ' yr</span></div></div>' +
       '<p class="sentence">' + msg[2] + (r.signs ? " You ticked " + r.signs + " warning sign" + (r.signs > 1 ? "s" : "") + "." : "") + '</p><div class="ctarow"><a class="btn" href="' + L("roof-replacement-cost-calculator") + '">Price a new roof for my ZIP</a></div></div>';
+  }
+
+  function pitchResult(t, v) {
+    var r = t.pitchCalc(v), f = function (n, d) { return (+n.toFixed(d)).toLocaleString("en-US"); };
+    var cls = { flat: ["Flat", "warn", "A 0/12 roof is flat. Pitched-roof materials need some slope."], low: ["Low slope", "ok", "OSHA calls 4/12 and flatter a low-slope roof."], steep: ["Steep slope", "ok", "OSHA calls anything steeper than 4/12 a steep roof."] }[r.cls];
+    var rows = [["Angle", f(r.deg, 1) + " degrees"], ["Slope", f(r.pct, 1) + "%"], ["Roof area multiplier", r.mult.toFixed(3)], ["Nearest whole pitch", r.near + "/12"]];
+    if (r.area > 0) rows.push(["Roof area", f(r.area, 0) + " sq ft (" + f(r.area / 100, 1) + " roofing squares)"]);
+    if (r.rafter > 0) rows.push(["Rafter length, ridge center to tail", f(r.rafter, 2) + " ft (" + f(r.rafter * 12, 1) + " in)"], ["Total rise over the rafter run", f(r.rise, 2) + " ft"]);
+    var ok = r.ok.length ? "<p class=\"note\"><b>Allowed at this pitch (2021 IRC minimums):</b> " + r.ok.map(function (m) { return esc(m[0].toLowerCase()); }).join(", ") + "." + (r.p >= 2 && r.p < 4 ? " Asphalt shingles need two layers of underlayment below 4/12" + (r.p >= 2.5 ? ", and so does tile" : "") + "." : "") + "</p>" : "<p class=\"note\">No pitched-roof material in the code list works at this slope. Flat roofs use membranes such as EPDM.</p>";
+    return '<div class="answer"><span class="eyebrow">Your roof pitch</span><div class="big">' + f(r.p, 2) + '/12</div><div class="range">' + f(r.deg, 1) + " degrees · " + f(r.pct, 1) + "% slope · multiplier " + r.mult.toFixed(3) + '</div><span class="pill ' + cls[1] + '">' + cls[0] + "</span>" +
+      '<div class="tw"><table><caption class="sr">Roof pitch results</caption><tbody>' + rows.map(function (x) { return "<tr><td>" + esc(x[0]) + '</td><td class="num"><b>' + esc(x[1]) + "</b></td></tr>"; }).join("") + "</tbody></table></div>" + ok +
+      '<p class="sentence">' + cls[2] + (r.capped ? " Pitches above 24/12 are shown as 24/12." : "") + '</p><div class="ctarow"><a class="btn" href="' + L("roof-replacement-cost-calculator") + '">Price this roof for my ZIP</a></div></div>';
   }
 
   function sourcesList(t) { return t.sources.concat(t.info ? [] : ["bea", "bls"]).map(function (k) { var s = E.SOURCES[k]; return '<li><a href="' + s.u + '" rel="noopener nofollow" target="_blank">' + esc(s.t) + '</a> <span class="hint">(' + esc(s.d) + ")</span></li>"; }).join(""); }
@@ -154,7 +167,7 @@
 
   /* Labeled frame header so a calculator reads as a tool, not page text. */
   function toolHead(t) {
-    return '<div class="toolhead"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2.5" width="16" height="19" rx="2.5"/><rect x="7.5" y="6" width="9" height="3.5" rx="1"/><path d="M8 13.5h.01M12 13.5h.01M16 13.5h.01M8 17.5h.01M12 17.5h.01M16 17.5h.01"/></svg><span class="tht">' + esc(t.h1) + '</span><span class="ths">Free · Priced for your ZIP code</span></div>';
+    return '<div class="toolhead"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2.5" width="16" height="19" rx="2.5"/><rect x="7.5" y="6" width="9" height="3.5" rx="1"/><path d="M8 13.5h.01M12 13.5h.01M16 13.5h.01M8 17.5h.01M12 17.5h.01M16 17.5h.01"/></svg><span class="tht">' + esc(t.h1) + '</span><span class="ths">' + (t.info ? "Free · No sign-up" : "Free · Priced for your ZIP code") + '</span></div>';
   }
 
   /* opts.post: render as a blog post body (no breadcrumb or H1; the theme prints them). */
@@ -167,14 +180,14 @@
     return head +
       '<div class="tool">' + toolHead(t) + '<form class="card inputs" data-tool="' + t.id + '" onsubmit="return false"><h2 class="h4 step"><span>1</span>Your project</h2>' + form(t, v, errs) + "</form>" +
       '<section class="card out" aria-live="polite" id="out">' + result(t, v, est, z) + "</section></div>" +
-      (opts.post ? "" : '<div class="byline"><span>Updated 29 Nov 2026</span><span>By HomeCostPal Research</span><span>Data: BEA 2024, BLS May 2025</span><span><a href="' + L("methodology") + '">How we estimate</a></span>' + (t.info ? "" : '<span><a href="' + L("embed-calculators") + '?tool=' + t.id + '">Add this calculator to your site</a></span>') + "</div>") +
+      (opts.post ? "" : '<div class="byline"><span>Updated 29 Nov 2026</span><span>By HomeCostPal Research</span>' + (t.info ? "" : "<span>Data: BEA 2024, BLS May 2025</span>") + '<span><a href="' + L("methodology") + '">How we estimate</a></span>' + (t.info ? "" : '<span><a href="' + L("embed-calculators") + '?tool=' + t.id + '">Add this calculator to your site</a></span>') + "</div>") +
       (t.info ? "" : '<section class="card" id="breakdown"><h2 class="h3">Line-by-line breakdown</h2><div id="detail">' + detail(t, v, est) + "</div></section>") +
       (t.info ? "" : nextSteps(t)) +
       optTable(t, v) +
       (t.info ? "" : howTo(t)) +
-      '<div class="cols">' + ((t.assume || []).length ? '<section id="drivers"><h2 class="h3">What drives the cost</h2><ul class="list">' + t.assume.map(function (a) { return "<li>" + esc(a) + "</li>"; }).join("") + "</ul></section>" : "") + faqHtml(t.faq) + "</div>" +
+      '<div class="cols">' + ((t.assume || []).length ? '<section id="drivers"><h2 class="h3">' + esc(t.assumeH || "What drives the cost") + '</h2><ul class="list">' + t.assume.map(function (a) { return "<li>" + esc(a) + "</li>"; }).join("") + "</ul></section>" : "") + faqHtml(t.faq) + "</div>" +
       (t.info ? "" : guideLinks(t.id)) +
-      '<section class="card method" id="sources"><h2 class="h3">Sources and how this estimate is made</h2><p>' + (t.info ? "Lifespans are published service-life ranges for each material." : "Each line uses the low and high ends of published price ranges times your quantities. Work lines are adjusted to your ZIP code with BLS May 2025 trade wages and BEA 2024 price levels; permits and your own figures are not adjusted. The estimate shown is the geometric mean of the low and high totals, because cost ranges lean toward the high end.") + ' <a href="' + L("methodology") + '">Full methodology</a>.</p><ul class="list src">' + sourcesList(t) + '</ul><p class="hint">Prices are facts reported by these sources; no wording is copied. Sources checked 13 Nov 2026.</p></section>' +
+      '<section class="card method" id="sources"><h2 class="h3">Sources and how this estimate is made</h2><p>' + (t.info ? esc(t.method || "Lifespans are published service-life ranges for each material.") : "Each line uses the low and high ends of published price ranges times your quantities. Work lines are adjusted to your ZIP code with BLS May 2025 trade wages and BEA 2024 price levels; permits and your own figures are not adjusted. The estimate shown is the geometric mean of the low and high totals, because cost ranges lean toward the high end.") + ' <a href="' + L("methodology") + '">Full methodology</a>.</p><ul class="list src">' + sourcesList(t) + '</ul><p class="hint">Prices are facts reported by these sources; no wording is copied. Sources checked 13 Nov 2026.</p></section>' +
       '<section><h2 class="h3">Planning more? Price these next</h2><div class="grid mini">' + related.map(function (x) { return card(x); }).join("") + "</div></section>";
   }
 
