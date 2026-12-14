@@ -157,6 +157,20 @@ Shared rules for all SEO runs (A to D):
 6. Save the numbers to `plan/gsc/<YYYY-MM-DD>-weekly.json` (no personal data), commit and push.
 7. Report in Roman Urdu: the 4 headline numbers with week-over-week change, top 5 queries, top 5 striking-distance queries
    with their page, indexing status, URLs requested, and 2-3 next actions. Change nothing on the site in this run.
+8. Added by the owner, 13 Dec 2026 (every weekly run, also saved in the weekly JSON):
+   - Baseline for comparison (owner's 13 Dec analysis, 0 clicks in both): 30 Nov-4 Dec = 1,924 impressions, 632 queries;
+     7-11 Dec = 935 impressions, 372 queries. Compare each new week with the previous week and with this baseline.
+   - Daily impressions for the last 14 days.
+   - Impressions by position bucket: 1-10, 11-20, 21-50, 51+ (from the Queries table with position shown).
+   - Position of these pages, against their 7-11 Dec position: /chain-link-fence-cost/ (74.4), /fence-cost-calculator/ (70.1),
+     /roof-replacement-cost-calculator/ (63.4), /water-damage-restoration-cost/ (65.6),
+     /tankless-water-heater-cost-calculator/ (62.7).
+   - Tracked queries (impressions, clicks, position, ranking page): fence calculator, fence cost calculator, chain link fence
+     cost, chain link fence installation cost, new roof calculator, tree removal cost calculator, online tankless water heater
+     quote, online water damage restoration quote, water damage restoration cost, ceiling repair cost.
+   - Google Search Status Dashboard (https://status.search.google.com/): say whether the December 2026 core update has
+     started, and its start date (or that it is not listed yet).
+   - Export the week's Queries to Google Sheets (Performance > Export > Google Sheets) and give the owner the link to the sheet.
 
 ### C. Monthly page improvement: push the best keywords toward position 1 (needs the owner's computer on)
 1. In Search Console Performance, last 28 days, Queries + Pages: list queries with the most impressions, and queries
