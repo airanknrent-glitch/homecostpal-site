@@ -552,6 +552,27 @@
    "variant": "guide",
    "date": "2026-12-24",
    "slot": "23:00"
+  },
+  {
+   "id": "vinyl-fence-cost-cost",
+   "slug": "vinyl-fence-cost",
+   "variant": "cost",
+   "date": "2026-12-25",
+   "slot": "15:00"
+  },
+  {
+   "id": "vinyl-fence-cost-calc",
+   "slug": "vinyl-fence-cost",
+   "variant": "calc",
+   "date": "2026-12-25",
+   "slot": "19:00"
+  },
+  {
+   "id": "vinyl-fence-cost-guide",
+   "slug": "vinyl-fence-cost",
+   "variant": "guide",
+   "date": "2026-12-25",
+   "slot": "23:00"
   }
  ]
 }

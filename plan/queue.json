@@ -325,10 +325,10 @@
       "tool": "fence",
       "pillar": "fence-installation-cost",
       "note": "",
-      "status": "todo",
-      "published": null,
+      "status": "done",
+      "published": "2026-12-14",
       "order": 11,
-      "url": null,
+      "url": "https://homecostpal.com/vinyl-fence-cost/",
       "vol_checked": "2026-12-13 KWS Everywhere (US, Google)"
     },
     {
@@ -354,7 +354,7 @@
       "published": null,
       "url": null,
       "added": "2026-11-30 (water damage expansion, KWS Everywhere US volumes)",
-      "order": 12,
+      "order": 15,
       "vol_checked": "2026-12-13 KWS Everywhere (US, Google)"
     },
     {
@@ -376,7 +376,7 @@
       "note": "Link to water damage tool",
       "status": "todo",
       "published": null,
-      "order": 13,
+      "order": 16,
       "url": null,
       "vol_checked": "2026-12-13 KWS Everywhere (US, Google)"
     },
@@ -432,7 +432,7 @@
       "note": "One post for both: same intent",
       "status": "todo",
       "published": null,
-      "order": 15,
+      "order": 17,
       "url": null,
       "vol_checked": "2026-12-13 KWS Everywhere (US, Google)"
     },
@@ -455,7 +455,7 @@
       "note": "Needs dated refacing price source",
       "status": "todo",
       "published": null,
-      "order": 16,
+      "order": 18,
       "url": null,
       "vol_checked": "2026-12-13 KWS Everywhere (US, Google)"
     },
@@ -476,7 +476,7 @@
       "note": "Info; link to lifespan guide",
       "status": "todo",
       "published": null,
-      "order": 17,
+      "order": 19,
       "url": null,
       "vol_checked": "2026-12-13 KWS Everywhere (US, Google)"
     },
@@ -497,7 +497,7 @@
       "note": "Product price intent: unit-only prices, sourced",
       "status": "todo",
       "published": null,
-      "order": 18,
+      "order": 20,
       "url": null,
       "vol_checked": "2026-12-13 KWS Everywhere (US, Google)"
     },
@@ -520,7 +520,7 @@
       "note": "Embed mini shower calculator",
       "status": "todo",
       "published": null,
-      "order": 19,
+      "order": 21,
       "url": null,
       "vol_checked": "2026-12-13 KWS Everywhere (US, Google)"
     },
@@ -543,7 +543,7 @@
       "note": "",
       "status": "todo",
       "published": null,
-      "order": 20,
+      "order": 12,
       "url": null,
       "vol_checked": "2026-12-13 KWS Everywhere (US, Google)"
     },
@@ -564,7 +564,7 @@
       "note": "Needs dated addition price source",
       "status": "todo",
       "published": null,
-      "order": 21,
+      "order": 22,
       "url": null,
       "vol_checked": "2026-12-13 KWS Everywhere (US, Google)"
     },
@@ -585,7 +585,7 @@
       "note": "How-to; electrical safety",
       "status": "todo",
       "published": null,
-      "order": 22,
+      "order": 23,
       "url": null,
       "vol_checked": "2026-12-13 KWS Everywhere (US, Google)"
     },
@@ -608,7 +608,7 @@
       "note": "",
       "status": "todo",
       "published": null,
-      "order": 23,
+      "order": 24,
       "url": null,
       "vol_checked": "2026-12-13 KWS Everywhere (US, Google)"
     },
@@ -629,7 +629,7 @@
       "note": "Use tool's low-end lines; no invented tiers",
       "status": "todo",
       "published": null,
-      "order": 24,
+      "order": 25,
       "url": null,
       "vol_checked": "2026-12-13 KWS Everywhere (US, Google)"
     },
@@ -650,7 +650,7 @@
       "note": "",
       "status": "todo",
       "published": null,
-      "order": 25,
+      "order": 26,
       "url": null,
       "vol_checked": "2026-12-13 KWS Everywhere (US, Google)"
     },
@@ -671,7 +671,7 @@
       "note": "How-to intent; safety first",
       "status": "todo",
       "published": null,
-      "order": 26,
+      "order": 27,
       "url": null,
       "vol_checked": "2026-12-13 KWS Everywhere (US, Google)"
     },
@@ -692,7 +692,7 @@
       "note": "",
       "status": "todo",
       "published": null,
-      "order": 27,
+      "order": 28,
       "url": null,
       "vol_checked": "2026-12-13 KWS Everywhere (US, Google)"
     },
@@ -713,7 +713,7 @@
       "note": "",
       "status": "todo",
       "published": null,
-      "order": 28,
+      "order": 29,
       "url": null,
       "vol_checked": "2026-12-13 KWS Everywhere (US, Google)"
     },
@@ -734,7 +734,7 @@
       "note": "",
       "status": "todo",
       "published": null,
-      "order": 29,
+      "order": 30,
       "url": null,
       "vol_checked": "2026-12-13 KWS Everywhere (US, Google)"
     },
@@ -755,7 +755,7 @@
       "note": "",
       "status": "todo",
       "published": null,
-      "order": 30,
+      "order": 13,
       "url": null,
       "vol_checked": "2026-12-13 KWS Everywhere (US, Google)"
     },
