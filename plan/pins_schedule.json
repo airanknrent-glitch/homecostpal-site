@@ -573,6 +573,27 @@
    "variant": "guide",
    "date": "2026-12-25",
    "slot": "23:00"
+  },
+  {
+   "id": "wood-fence-cost-cost",
+   "slug": "wood-fence-cost",
+   "variant": "cost",
+   "date": "2026-12-26",
+   "slot": "15:00"
+  },
+  {
+   "id": "wood-fence-cost-calc",
+   "slug": "wood-fence-cost",
+   "variant": "calc",
+   "date": "2026-12-26",
+   "slot": "19:00"
+  },
+  {
+   "id": "wood-fence-cost-guide",
+   "slug": "wood-fence-cost",
+   "variant": "guide",
+   "date": "2026-12-26",
+   "slot": "23:00"
   }
  ]
 }

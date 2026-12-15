@@ -58,3 +58,6 @@ One entry per scheduled SEO run (audit, weekly report, monthly improvement). New
 - Links in: roof calculator EXTRA, roof pillar, llms.txt (inc/seo.php). Not in embeds, pins or the hub calculator count (info tool).
 - Keywords: roof pitch calculator 14,800 (KWS Everywhere) / 12,100, KD 23 (Semrush). Page 1,572 words, title 58, description 148. BUILD OK, node test.js OK.
 - NOT DEPLOYED (committed from a thread with no Hostinger access). Next deploy must upload content.json, nav.json, embeds.json, hcp.js, pins.json and php/mu-plugins/hcp-core/inc/seo.php, verify /roof-pitch-calculator/ (200, 1 H1, canonical, schema, sitemap, llms.txt), and ping roof-pitch-calculator, roof-replacement-cost-calculator, roof-replacement-cost.
+
+## 2026-12-15 | Catch-up deploy with F-4
+- The roof pitch calculator (R-N2, commit 817c416) was deployed together with the F-4 post (content.json, nav.json, embeds.json, hcp.js, pins.json, inc/seo.php). Verified live: /roof-pitch-calculator/ 200, 1 H1, self canonical, WebApplication + WebPage + FAQPage + BreadcrumbList schema, in the page sitemap and llms.txt, linked from the roof calculator; live_check OK on wood-fence-cost and roof-replacement-cost. IndexNow 200 (8 URLs).
