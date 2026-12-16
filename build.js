@@ -12,6 +12,9 @@ fs.mkdirSync(path.join(MU, "assets"), { recursive: true });
 
 const SITE = "{{SITE}}"; // replaced with home_url() in PHP
 const UPDATED = "2026-11-29";
+/* Date of the last real content revision of a page or post (new facts, sections or FAQs; not template changes or a single link).
+   Feeds dateModified in the schema. Add or change a slug here in the same run that revises its content. */
+const REVISED = require("./plan/revised_dates.json");
 const BRAND = "HomeCostPal";
 const CONTACT = "contact@homecostpal.com";
 const esc = UI.esc;
@@ -23,7 +26,7 @@ const org = { "@type": "Organization", "@id": SITE + "/#org", name: BRAND, url: 
 const website = { "@type": "WebSite", "@id": SITE + "/#website", url: SITE + "/", name: BRAND, publisher: { "@id": SITE + "/#org" }, inLanguage: "en-US" };
 function crumbs(items) { return { "@type": "BreadcrumbList", itemListElement: items.map((it, i) => ({ "@type": "ListItem", position: i + 1, name: it[0], item: SITE + it[1] })) }; }
 function faqLd(faq) { return { "@type": "FAQPage", mainEntity: faq.map(q => ({ "@type": "Question", name: q[0], acceptedAnswer: { "@type": "Answer", text: q[1] } })) }; }
-function webpage(url, name, desc) { return { "@type": "WebPage", "@id": SITE + url + "#webpage", url: SITE + url, name, description: desc, isPartOf: { "@id": SITE + "/#website" }, dateModified: UPDATED, inLanguage: "en-US" }; }
+function webpage(url, name, desc) { return { "@type": "WebPage", "@id": SITE + url + "#webpage", url: SITE + url, name, description: desc, isPartOf: { "@id": SITE + "/#website" }, dateModified: REVISED[url.replace(/\//g, "")] || UPDATED, inLanguage: "en-US" }; }
 
 const items = [];
 function add(o) {
@@ -112,7 +115,7 @@ E.TOOLS.forEach(t => {
   add({ key: "tool-" + t.id, type: "page", slug: t.slug, title: t.h1, full: 1, tool: t.id, content: html,
     seo: { title, desc: descF(defaults[t.id]) },
     schema: [
-      { "@type": "WebApplication", "@id": SITE + "/" + t.slug + "/#app", name: t.h1, url: SITE + "/" + t.slug + "/", applicationCategory: "UtilitiesApplication", operatingSystem: "Any", isAccessibleForFree: true, offers: { "@type": "Offer", price: "0", priceCurrency: "USD" }, description: t.blurb, publisher: { "@id": SITE + "/#org" }, dateModified: UPDATED },
+      { "@type": "WebApplication", "@id": SITE + "/" + t.slug + "/#app", name: t.h1, url: SITE + "/" + t.slug + "/", applicationCategory: "UtilitiesApplication", operatingSystem: "Any", isAccessibleForFree: true, offers: { "@type": "Offer", price: "0", priceCurrency: "USD" }, description: t.blurb, publisher: { "@id": SITE + "/#org" }, dateModified: REVISED[t.slug] || UPDATED },
       webpage("/" + t.slug + "/", t.h1, descF(defaults[t.id])),
       faqLd(t.faq),
       crumbs([["Home", "/"], ["Calculators", "/calculators/"], [t.name, "/" + t.slug + "/"]])] });
@@ -136,7 +139,7 @@ E.TOOLS.forEach(t => {
   const seo = { title: "Roof Pitch Calculator: Pitch to Degrees, Multiplier, Chart", desc: "Free roof pitch calculator: turn rise and run or degrees into x/12 pitch, slope percent, roof area multiplier and rafter length, with a pitch chart." };
   add({ key: "tool-pitch", type: "page", slug: t.slug, title: t.h1, full: 1, tool: "pitch", content: html, seo,
     schema: [
-      { "@type": "WebApplication", "@id": SITE + "/" + t.slug + "/#app", name: t.h1, url: SITE + "/" + t.slug + "/", applicationCategory: "UtilitiesApplication", operatingSystem: "Any", isAccessibleForFree: true, offers: { "@type": "Offer", price: "0", priceCurrency: "USD" }, description: t.blurb, publisher: { "@id": SITE + "/#org" }, dateModified: UPDATED },
+      { "@type": "WebApplication", "@id": SITE + "/" + t.slug + "/#app", name: t.h1, url: SITE + "/" + t.slug + "/", applicationCategory: "UtilitiesApplication", operatingSystem: "Any", isAccessibleForFree: true, offers: { "@type": "Offer", price: "0", priceCurrency: "USD" }, description: t.blurb, publisher: { "@id": SITE + "/#org" }, dateModified: REVISED[t.slug] || UPDATED },
       webpage("/" + t.slug + "/", t.h1, seo.desc), faqLd(t.faq),
       crumbs([["Home", "/"], ["Calculators", "/calculators/"], [t.name, "/" + t.slug + "/"]])] });
 }
@@ -174,7 +177,7 @@ function article(slug, title, cat, excerpt, content, faq, seo, tool, date) {
   const d = date || UPDATED;
   add({ key: "post-" + slug, type: "post", slug, title, cat, excerpt, tool, content, date: d + " 00:00:00",
     seo, schema: [
-      { "@type": "Article", "@id": SITE + "/" + slug + "/#article", headline: title, description: seo.desc, datePublished: d, dateModified: d, author: { "@type": "Organization", name: "HomeCostPal Research", url: SITE + "/about/" }, publisher: { "@id": SITE + "/#org" }, mainEntityOfPage: SITE + "/" + slug + "/", inLanguage: "en-US" },
+      { "@type": "Article", "@id": SITE + "/" + slug + "/#article", headline: title, description: seo.desc, datePublished: d, dateModified: REVISED[slug] || d, author: { "@type": "Organization", name: "HomeCostPal Research", url: SITE + "/about/" }, publisher: { "@id": SITE + "/#org" }, mainEntityOfPage: SITE + "/" + slug + "/", inLanguage: "en-US" },
       faqLd(faq), crumbs([["Home", "/"], ["Guides", "/guides/"], [title, "/" + slug + "/"]])] });
 }
 {

@@ -38,7 +38,7 @@
     inch_fence: { t: "Inch Calculator: cost to install a fence", u: "https://www.inchcalculator.com/cost-to-install-fence/", d: "updated Jul 2023" },
     hcp_plumb: { t: "Housecall Pro: how to price plumbing jobs", u: "https://www.housecallpro.com/resources/how-to-price-plumbing-jobs/", d: "updated Nov 2026" },
     jobber_plumb: { t: "Jobber: how to price a plumbing job", u: "https://www.getjobber.com/academy/plumbing/how-to-price-a-plumbing-job/", d: "no date shown" },
-    hg_wh: { t: "HomeGuide: water heater installation cost", u: "https://homeguide.com/costs/water-heater-installation-cost", d: "no date shown" },
+    hg_wh: { t: "HomeGuide: water heater installation cost", u: "https://homeguide.com/costs/water-heater-installation-cost", d: "dated 2 Jan 2026; checked 16 Dec 2026" },
     hg_tl: { t: "HomeGuide: tankless water heater cost", u: "https://www.homeguide.com/costs/tankless-water-heater-installation-cost", d: "no date shown" },
     ha_tl: { t: "HomeAdvisor: tankless water heater cost", u: "https://www.homeadvisor.com/cost/plumbing/install-a-tankless-water-heater", d: "3,386 member projects" },
     ha_mold: { t: "HomeAdvisor: mold removal cost", u: "https://homeadvisor.com/cost/environmental-safety/remove-mold-and-toxic-materials", d: "updated Apr 2024" },
@@ -47,6 +47,7 @@
     ha_water: { t: "HomeAdvisor: water damage restoration cost", u: "https://homeadvisor.com/cost/disaster-recovery/repair-water-damage", d: "title says 2025" },
     hg_water: { t: "HomeGuide: water damage restoration cost", u: "https://homeguide.com/costs/water-damage-restoration-cost", d: "no date shown" },
     angi_water: { t: "Angi: water damage restoration cost", u: "https://match.angi.com/cost/disaster-recovery/repair-water-damage", d: "1,393 member projects" },
+    epa_mold: { t: "U.S. EPA: a brief guide to mold, moisture and your home", u: "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home", d: "last updated 18 Feb 2026" },
     irc_roof: { t: "2021 International Residential Code, chapter 9: roof assemblies (as printed in the 2021 Seattle Residential Code, sections R905.2.2 to R905.10.2)", u: "https://seattle.gov/documents/Departments/SDCI/Codes/SeattleResidentialCode/2021SRCChapter9.pdf", d: "2021 edition; checked 13 Dec 2026" },
     osha_slope: { t: "OSHA 29 CFR 1926.500: definitions of low-slope roof and steep roof", u: "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.500", d: "no date shown; checked 13 Dec 2026" },
     bea: { t: "U.S. Bureau of Economic Analysis: Regional Price Parities 2024", u: "https://apps.bea.gov/regional/zip/MARPP.zip", d: "released 19 Feb 2026" },
@@ -97,10 +98,10 @@
     check: "Published national figures: HomeAdvisor average $26,978, typical $14,591 to $41,543. Cost vs Value 2025 midrange minor remodel $28,458.",
     assume: ["Cabinet length is 0.15 linear ft per sq ft of kitchen (from Inch Calculator's 200 sq ft, 30 linear ft example).", "Labor is one third of construction lines, so it is 25% of the build, as HomeAdvisor suggests budgeting. Appliances get no labor line because delivery and hookup are usually in the price.", "Flooring ranges are installed prices: laminate $3 to $14, hardwood $6 to $25, tile $10 to $50 per sq ft (HomeGuide and HomeAdvisor).", "Backsplash, paint and rewiring are not priced."],
     faq: [
-      ["How much does a kitchen remodel cost in 2026?", "HomeAdvisor reports a national average of $26,978, with most projects between $14,591 and $41,543. Your total depends on size, cabinets, countertops and your local labor rates, which this calculator applies by ZIP code."],
-      ["What costs the most in a kitchen remodel?", "Cabinets usually take the largest share, followed by countertops, appliances and labor. Custom cabinets cost $500 to $1,200 per linear foot versus $100 to $300 for stock."],
-      ["Is quartz or granite cheaper?", "Both overlap. Quartz runs about $15 to $70 per sq ft and granite $10 to $140 depending on slab grade."],
-      ["Do I need a permit?", "Most cities require one when you move plumbing, wiring or walls. Fees in our sources run $460 to $2,770."]
+      ["How much does a kitchen remodel cost in 2026?", "HomeAdvisor reports a national average of $26,978, with most projects between $14,591 and $41,543. The Cost vs Value 2025 report puts a midrange minor kitchen remodel at $28,458. Your total depends on size, cabinets, countertops and your local labor rates, which this calculator applies by ZIP code."],
+      ["What costs the most in a kitchen remodel?", "Cabinets usually take the largest share, followed by countertops, appliances and labor. Stock cabinets cost $100 to $300 per linear foot and custom cabinets $500 to $1,200. A 150 sq ft kitchen needs about 22.5 linear feet, so that is roughly $2,250 to $6,750 for stock cabinets against $11,250 to $27,000 for custom, before installation labor."],
+      ["Is quartz or granite cheaper?", "The two overlap. Quartz runs about $15 to $70 per sq ft and granite $10 to $140, depending on slab grade. For 40 sq ft of countertop, that is $600 to $2,800 in quartz or $400 to $5,600 in granite, before installation labor. Basic granite can be the cheaper choice, while premium granite slabs cost more than quartz."],
+      ["Do I need a permit to remodel a kitchen?", "Most cities require a permit when you move plumbing, wiring or walls. Permit fees in our sources run $460 to $2,770, and this calculator can add them as a separate line. Cosmetic work, such as painting or swapping cabinet doors, often needs no permit, but rules differ by city, so ask your local building department before work starts."]
     ],
     sources: ["ha_kitchen", "inch_kitchen", "hg_floor", "ha_floor", "hg_splash", "cvv"] },
 
@@ -124,10 +125,10 @@
     check: function (v) { var t = { half: "$2,500 to $5,000", full: "$6,000 to $15,000", primary: "$10,000 to $30,000 (luxury up to $50,000)" }[v.type]; return "HomeGuide typical cost for this bathroom type: " + t + ". HomeGuide national average $8,900. Cost vs Value 2025 midrange bath remodel (larger scope): $26,138."; },
     assume: ["HomeGuide's $120 to $275 per sq ft covers a full professional remodel: demolition, new fixtures, tile, vanity and labor.", "HomeGuide's own size table matches this rate, e.g. 5 x 8 ft (40 sq ft) $4,900 to $10,900.", "Plumbing relocation has no published high end; $3,000 is our assumption."],
     faq: [
-      ["How much does a bathroom remodel cost?", "HomeGuide puts the national average at $8,900, with most between $5,600 and $15,100. Professionals charge about $120 to $275 per sq ft."],
-      ["How much is a small bathroom remodel?", "A 5 x 8 ft bathroom usually runs $4,900 to $10,900 by HomeGuide's size table, before local price differences."],
-      ["Why do some sites say $25,000 or more?", "Cost vs Value prices a larger, fully upgraded bathroom ($26,138 midrange). Scope and size explain most of the gap."],
-      ["Does moving plumbing add a lot?", "Yes. Relocating a toilet, tub or shower starts around $1,500 and can double that."]
+      ["How much does a bathroom remodel cost?", "HomeGuide puts the national average at $8,900, with most bathroom remodels between $5,600 and $15,100. Professionals charge about $120 to $275 per sq ft for a full remodel, including demolition, fixtures, tile, vanity and labor. By type, HomeGuide lists $2,500 to $5,000 for a half bath and $6,000 to $15,000 for a full bath."],
+      ["How much does a small bathroom remodel cost?", "A 5 x 8 ft bathroom, which is 40 sq ft, usually runs $4,900 to $10,900 by HomeGuide's size table, before local price differences. A half bath with only a toilet and sink costs less, about $2,500 to $5,000. Keeping the toilet, sink and shower where they are avoids the cost of moving plumbing."],
+      ["Why do some sites say a bathroom remodel costs $25,000 or more?", "They price a bigger job. The Cost vs Value 2025 report puts a midrange bathroom remodel at $26,138, but that is a larger scope with more upgrades than the average project in HomeGuide's data. HomeGuide lists $10,000 to $30,000 for a primary bathroom. Scope and size explain most of the gap, so compare what each figure includes."],
+      ["How much does it cost to move bathroom plumbing?", "Relocating a toilet, tub or shower starts at about $1,500 (HomeGuide). HomeGuide gives no high end, so this calculator assumes up to $3,000 and labels it as our assumption. Moving a fixture means opening the floor or walls to reroute pipes, so keeping the existing layout is one of the simplest ways to hold down the price."]
     ],
     sources: ["hg_bath", "inch_bath", "cvv"] },
 
@@ -259,10 +260,10 @@
     check: "National averages disagree: Fixr $435, Angi about $750, HomeGuide $1,150. Typical ranges: Fixr $400 to $1,100, HomeGuide $300 to $2,000.",
     assume: ["Height bands combine Fixr (Jan 2025), HomeGuide and Angi: lowest low to highest high.", "Near power lines, each tree is priced at least $1,500 to $10,000 (Angi via Housecall Pro).", "Emergency work is 2 to 3 times the normal removal price (Housecall Pro's estimate).", "Trunk diameter, species and access change real prices but are not modeled."],
     faq: [
-      ["How much does tree removal cost?", "Most single trees cost $300 to $2,000 (HomeGuide). Height is the biggest factor; a tree near power lines can cost $1,500 to $10,000."],
-      ["Is stump grinding included?", "Usually not. Grinding the first stump runs $120 to $400 and each extra stump $30 to $60 (HomeGuide)."],
-      ["Does homeowners insurance pay for tree removal?", "Often only when a covered event drops a tree on a structure. Check your policy."],
-      ["Do I need a permit to cut down a tree?", "Some cities require one for large or protected trees. Fees in our sources run $60 to $450."]
+      ["How much does tree removal cost?", "Most single trees cost $300 to $2,000 to remove (HomeGuide). Height is the biggest factor: this calculator uses $150 to $500 for a tree under 30 ft and $1,000 to $2,700 for one over 80 ft. A tree near power lines can cost $1,500 to $10,000. Stump grinding, haul-away and emergency calls are added on top."],
+      ["Is stump grinding included in tree removal?", "Usually not. Grinding the first stump runs $120 to $400 and each extra stump $30 to $60 (HomeGuide). Haul-away of the wood and branches can be a separate charge too, about $75 to $300 in this calculator. Ask each tree service to state in writing whether the stump, cleanup and debris removal are in the price."],
+      ["Does homeowners insurance pay for tree removal?", "Often only when a covered event, such as a windstorm, drops a tree on your house, garage or another insured structure. A tree that falls in the yard without hitting anything, or one you remove because it is dead or leaning, is usually your own cost. Policies differ, so check your limits and deductible before you book the work."],
+      ["Do I need a permit to cut down a tree?", "Some cities require a permit for large or protected trees, even on private property, and others require none. Permit fees in our sources run $60 to $450. Check with your city or county, and with your homeowners association if you have one, before work starts. You can add the permit as a separate line in this calculator."]
     ],
     sources: ["fixr_tree", "hg_tree", "hcp_tree"] },
 
@@ -350,10 +351,10 @@
     check: "HomeGuide: standard tank replacement $600 to $3,100, tankless $1,400 to $5,600. HomeAdvisor tankless typical $1,393 to $3,814 (3,386 projects).",
     assume: ["Installed prices by type are HomeGuide's (unit plus labor).", "Gas tankless units need new venting when they replace a tank: $100 to $600 (HomeGuide).", "Haul-away of the old unit is usually included in installer quotes; confirm with yours."],
     faq: [
-      ["How much does it cost to replace a water heater?", "HomeGuide reports $600 to $3,100 for a standard tank and $1,400 to $5,600 for tankless, installed."],
-      ["40 or 50 gallons?", "40 gallons suits 1 to 2 people with low use ($600 to $3,000 installed); 50 gallons suits larger families ($700 to $3,100)."],
-      ["Is tankless worth it?", "Tankless costs more to install and yearly energy savings can be small, so payback varies. See the tankless calculator for the comparison."],
-      ["How long does a water heater last?", "Tank heaters commonly last about 8 to 12 years; tankless units longer. Ask your installer about the model's warranty."]
+      ["How much does it cost to replace a water heater?", "HomeGuide reports $600 to $3,100 to replace a standard tank water heater and $1,400 to $5,600 for a tankless one, installed. A hybrid heat pump model runs $2,000 to $4,600. A permit adds about $50 to $200, and a gas tankless unit that replaces a tank also needs new venting, at $100 to $600."],
+      ["Should I get a 40 or 50 gallon water heater?", "A 40-gallon tank suits 1 to 2 people with low hot water use and costs $600 to $3,000 installed. A 50-gallon tank suits larger families and costs $700 to $3,100 (HomeGuide). The installed price differs by only about $100, so choose by how much hot water your household uses at its busiest hour, not by price."],
+      ["Is a tankless water heater worth it?", "It depends on your fuel and how long you will stay. Tankless costs more to install, $1,400 to $5,600 against $600 to $3,100 for a standard tank. HomeGuide's yearly gas cost is $220 to $480 for tankless and $250 to $420 for a tank, so gas savings can be small. See the tankless calculator for the payback comparison."],
+      ["How long does a water heater last?", "HomeGuide puts tank water heaters at 8 to 12 years on average and tankless units at 15 to 20 years with proper maintenance. Age alone does not tell you when a unit will fail, so also watch for rusty water, leaks around the tank or water that no longer gets hot enough. Ask your installer about the warranty on the exact model you are buying."]
     ],
     sources: ["hg_wh", "hg_tl", "ha_tl"] },
 
@@ -436,12 +437,12 @@
     check: "Angi typical $1,344 to $6,059 (1,393 projects). HomeGuide by class: class 1 $150 to $500, class 2 $1,500 to $5,000, class 3 $5,000 to $15,000, class 4 $15,000 to $100,000.",
     assume: ["Per sq ft by category spans HomeAdvisor (cat 1 $3 to $4, cat 2 $4 to $6.50, cat 3 $7 to $7.50) and HomeGuide (cat 1 $4 to $6, cat 2 $6 to $9, cat 3 $9 to $12).", "Drywall area is assumed equal to the affected floor area; adjust if only part of the walls is wet.", "Repair rates per sq ft are HomeGuide's; ceiling and mold flat ranges are HomeAdvisor's."],
     faq: [
-      ["How much does water damage restoration cost?", "Angi reports most jobs at $1,344 to $6,059. Clean-water cleanup costs about $3 to $6 per sq ft; sewage cleanup $7 to $12."],
-      ["What is the difference between category and class?", "Category is how dirty the water is (1 clean, 2 gray, 3 black). Class is how much has soaked in (1 small area to 4 deep saturation)."],
-      ["Does homeowners insurance cover water damage?", "Usually for sudden events like a burst pipe, not for slow leaks or floods; flood needs separate flood insurance."],
-      ["How fast should I act?", "Within 24 to 48 hours, before mold starts. Shut off the water and call a restoration company."]
+      ["How much does water damage restoration cost?", "Angi reports most jobs at $1,344 to $6,059, from 1,393 member projects. Clean-water extraction and drying costs about $3 to $6 per sq ft, gray water $4 to $9 and black water, such as sewage, $7 to $12. Repairs like drywall at $1.50 to $3.50 per sq ft or a ceiling at $450 to $1,600 are added on top."],
+      ["What is the difference between water damage category and class?", "Category is how dirty the water is: category 1 is clean, category 2 is gray water from a washer or dishwasher, and category 3 is black water from sewage or flooding. Class is how much water has soaked in, from class 1, a small area, to class 4, deep saturation. Both raise the price, and this calculator prices by category."],
+      ["Does homeowners insurance cover water damage?", "Usually yes for sudden events, such as a burst pipe, and usually no for slow leaks, poor upkeep or flooding. Flood damage needs a separate flood insurance policy. Take photos before cleanup, keep receipts for emergency drying and call your insurer early, because the policy wording and your deductible decide what is paid."],
+      ["How fast should water damage be cleaned up?", "Within 24 to 48 hours, because the U.S. EPA advises drying wet areas and items in that window to prevent mold growth. Shut off the water if you can do it safely, keep away from outlets and wet wiring, move belongings out of the water and call a restoration company to start extraction and drying."]
     ],
-    sources: ["ha_water", "hg_water", "angi_water"] }
+    sources: ["ha_water", "hg_water", "angi_water", "epa_mold"] }
   ];
 
   function roofArea(v) { return v.mode === "foot" ? v.area * Math.sqrt(+v.pitch * +v.pitch + 144) / 12 : v.area; }

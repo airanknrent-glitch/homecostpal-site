@@ -183,6 +183,8 @@ add_action('init', function () {
     echo hcp_llms_body();
     exit;
 }, 1);
+// After a content sync, skip the 6-hour wait so new guides are in llms.txt right away (rewritten at the end of the same request).
+add_action('hcp_after_sync', function () { delete_transient('hcp_llms_checked'); });
 add_action('shutdown', function () {
     if (wp_doing_ajax() || (defined('REST_REQUEST') && REST_REQUEST) || is_admin()) { return; }
     $f = ABSPATH . 'llms.txt';
