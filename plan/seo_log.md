@@ -61,3 +61,8 @@ One entry per scheduled SEO run (audit, weekly report, monthly improvement). New
 
 ## 2026-12-15 | Catch-up deploy with F-4
 - The roof pitch calculator (R-N2, commit 817c416) was deployed together with the F-4 post (content.json, nav.json, embeds.json, hcp.js, pins.json, inc/seo.php). Verified live: /roof-pitch-calculator/ 200, 1 H1, self canonical, WebApplication + WebPage + FAQPage + BreadcrumbList schema, in the page sitemap and llms.txt, linked from the roof calculator; live_check OK on wood-fence-cost and roof-replacement-cost. IndexNow 200 (8 URLs).
+
+## 2026-12-16 | Home page link to the roof pitch calculator (owner asked)
+- Before: the home page "Choose a calculator" grid listed only priced tools, so /roof-pitch-calculator/ (live since 15 Dec) had no link from the home page.
+- Changed (ui.js only): `toolGroups()` takes an optional list of info tools; the home page passes ["pitch"], so a "Roof Pitch" card (same card style, under Roof, linking /roof-pitch-calculator/) now sits in the home grid and the home search finds it. The /calculators/ hub, its "ten calculators" count and ItemList schema, all titles and meta are unchanged. BUILD OK, node test.js OK.
+- NOT DEPLOYED (committed from a thread with no Hostinger access). The next deploy (guide-post run) uploads content.json, which carries the new home page; then check / links to /roof-pitch-calculator/ and ping it.
