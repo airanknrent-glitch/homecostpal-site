@@ -594,6 +594,27 @@
    "variant": "guide",
    "date": "2026-12-26",
    "slot": "23:00"
+  },
+  {
+   "id": "privacy-fence-cost-cost",
+   "slug": "privacy-fence-cost",
+   "variant": "cost",
+   "date": "2026-12-27",
+   "slot": "15:00"
+  },
+  {
+   "id": "privacy-fence-cost-calc",
+   "slug": "privacy-fence-cost",
+   "variant": "calc",
+   "date": "2026-12-27",
+   "slot": "19:00"
+  },
+  {
+   "id": "privacy-fence-cost-guide",
+   "slug": "privacy-fence-cost",
+   "variant": "guide",
+   "date": "2026-12-27",
+   "slot": "23:00"
   }
  ]
 }
