@@ -10,6 +10,8 @@ Owner: Abdul Samad (Multan, Pakistan). Reports to the owner are written in **Rom
 `bash scripts/build.sh` writes `dist/` (content.json with every page and post, plus hcp.js). Uploading
 `dist/mu-plugins/hcp-core/content/content.json` (and nav.json, hcp.js) to the server makes the HomeCostPal Core plugin
 create or update the posts on the next page visit, ping IndexNow, and refresh the sitemap. Nothing is edited in wp-admin.
+Each item carries a `hash`: the sync skips items whose hash did not change, so a page's "Updated" date,
+schema dateModified and sitemap lastmod move only when that page's content really changes (17 Dec 2026).
 
 ## Scheduled run: publish the next guide post
 Do every step. Never skip a check. If any step fails and you cannot fix it properly, do not publish a half-done post:

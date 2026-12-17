@@ -36,7 +36,22 @@ function hcp_sync($data) {
     foreach ($data['items'] as $item) {
         $id = hcp_find_item_post($item);
         if ($id && get_post_meta($id, 'hcp_lock', true)) { $ids[$item['key']] = $id; continue; }
+        // Skip items whose content did not change since the last sync (build.js gives each item a hash), so their
+        // "Updated" date, sitemap lastmod and schema dateModified stay put. A post whose stored date differs from
+        // content.json (it was held back as future-dated) is still updated once.
+        $hash = isset($item['hash']) ? (string) $item['hash'] : '';
+        $old_hash = $id ? (string) get_post_meta($id, '_hcp_hash', true) : '';
+        if ($id && $hash !== '' && $old_hash === $hash && get_post_status($id) === 'publish'
+            && !($item['type'] === 'post' && !empty($item['date']) && get_post_field('post_date', $id) !== $item['date'])) {
+            $ids[$item['key']] = $id; continue;
+        }
         $content = $item['content'] === '' ? '' : "<!-- wp:html -->\n" . $item['content'] . "\n<!-- /wp:html -->";
+        // First sync with hashes: if the visible text is the same as what is stored, the page did not really change,
+        // so its modified date is set back to its last real revision (item 'modified') instead of today.
+        $restore = $id && $hash !== '' && $old_hash === ''
+            && get_post_field('post_content', $id) === $content
+            && get_post_field('post_title', $id) === $item['title']
+            && get_post_field('post_excerpt', $id) === (isset($item['excerpt']) ? $item['excerpt'] : '');
         $post = array(
             'post_type' => $item['type'],
             'post_status' => 'publish',
@@ -60,6 +75,8 @@ function hcp_sync($data) {
         if ($id) { $post['ID'] = $id; }
         $id = wp_insert_post(wp_slash($post), true);
         if (is_wp_error($id)) { continue; }
+        if ($restore && !empty($item['modified'])) { hcp_set_modified($id, $item['modified']); }
+        if ($hash !== '') { update_post_meta($id, '_hcp_hash', $hash); }
         update_post_meta($id, '_hcp_key', $item['key']);
         update_post_meta($id, '_hcp_title', wp_slash($item['seo']['title']));
         update_post_meta($id, '_hcp_desc', wp_slash($item['seo']['desc']));
@@ -102,4 +119,16 @@ function hcp_sync($data) {
     if ($uncat && (int) $uncat->count === 0) {
         wp_update_term($uncat->term_id, 'category', array('name' => 'General', 'slug' => 'general'));
     }
+}
+
+/* Set a post's modified date to a YYYY-MM-DD day (site time, 00:00), never before its publish date and never in the future. */
+function hcp_set_modified($id, $day) {
+    global $wpdb;
+    $m = substr((string) $day, 0, 10) . ' 00:00:00';
+    $pub = get_post_field('post_date', $id);
+    if ($pub && strcmp($m, $pub) < 0) { $m = $pub; }
+    $now = current_time('mysql');
+    if (strcmp($m, $now) > 0) { $m = $now; }
+    $wpdb->update($wpdb->posts, array('post_modified' => $m, 'post_modified_gmt' => get_gmt_from_date($m)), array('ID' => $id));
+    clean_post_cache($id);
 }

@@ -178,7 +178,7 @@ def pin_guide(item, color):
     return img
 
 
-def pin_calc(item, color, rng, tool_name):
+def pin_calc(item, color, rng, tool_name, unit=""):
     calc = is_calc_page(item)
     img = Image.new("RGB", (1000, 1500), color); d = ImageDraw.Draw(img)
     d.text((60, 80), "FREE CALCULATOR", font=font("Bold", 30), fill="#d9efe6")
@@ -198,6 +198,8 @@ def pin_calc(item, color, rng, tool_name):
         d.text((110, fy + 10), "Example estimate" if calc else "Typical cost (U.S.)", font=font("SemiBold", 32), fill="#55615b")
         fb, bl = fit(d, rng.replace(" to ", " - "), "ExtraBold", 780, 1, 96, 54)
         d.text((110, fy + 56), bl[0], font=fb, fill="#14211c")
+        if unit:  # e.g. "per linear foot", so a per-foot range is not read as the price of the whole job
+            d.text((110, fy + 56 + fb.size + 24), unit, font=font("SemiBold", 32), fill="#55615b")
     footer(img, d, color)
     return img
 
@@ -224,6 +226,17 @@ def pins_for(item):
         extra = " Free cost calculator with prices for your ZIP code, line by line, at HomeCostPal."
         res.append((v, t, (desc + extra)[:480]))
     return res, rng, unit_after(item["content"], rng) if rng else "", calc_name
+
+
+# 17 Dec 2026: calculator pins now print the unit ("per linear foot") under the price. Pins scheduled from this date on
+# get a new image file name, so the corrected image is rendered and uploaded; pins already released keep their file.
+UNIT_FIX_FROM = "2026-12-18"
+
+
+def img_name(p, c):
+    if c["variant"] == "calc" and c["unit"] and p["date"] >= UNIT_FIX_FROM:
+        return p["id"] + "-u"
+    return p["id"]
 
 
 def live(url):
@@ -278,7 +291,7 @@ def main():
         if not c:
             continue  # page removed or renamed: pin stays out of the feed
         board, board_name, color = BOARDS[c["tool"]]
-        img_url = "%s/wp-content/uploads/hcp-pins/%s.jpg" % (SITE, p["id"])
+        img_url = "%s/wp-content/uploads/hcp-pins/%s.jpg" % (SITE, img_name(p, c))
         need = force or (not offline and not live(img_url))
         if need:
             it = c["item"]
@@ -287,8 +300,8 @@ def main():
             elif c["variant"] == "guide":
                 im = pin_guide(it, color)
             else:
-                im = pin_calc(it, color, c["rng"], c["calc"])
-            im.save(os.path.join(IMG_DIR, p["id"] + ".jpg"), "JPEG", quality=86, optimize=True, progressive=True)
+                im = pin_calc(it, color, c["rng"], c["calc"], c["unit"])
+            im.save(os.path.join(IMG_DIR, img_name(p, c) + ".jpg"), "JPEG", quality=86, optimize=True, progressive=True)
             rendered += 1
         link = "%s/%s/?utm_source=pinterest&utm_medium=social&utm_campaign=%s&utm_content=%s" % (SITE, c["slug"], board, p["variant"])
         out.append({"id": p["id"], "board": board, "board_name": board_name, "title": c["title"], "desc": c["desc"],

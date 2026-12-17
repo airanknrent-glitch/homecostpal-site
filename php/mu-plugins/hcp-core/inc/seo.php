@@ -110,6 +110,14 @@ function hcp_print_schema() {
         $raw = get_post_meta(get_queried_object_id(), '_hcp_schema', true);
         $arr = $raw ? json_decode($raw, true) : null;
         if (is_array($arr)) { $graph = $arr; }
+        // dateModified follows the post's modified date, the same date as the visible "Updated" line and
+        // article:modified_time (the sync only changes it when the page content really changed).
+        $mod = get_the_modified_date('Y-m-d', get_queried_object_id());
+        if ($mod) {
+            foreach ($graph as $k => $node) {
+                if (is_array($node) && isset($node['dateModified'])) { $graph[$k]['dateModified'] = $mod; }
+            }
+        }
     }
     $types = wp_list_pluck($graph, '@type');
     if (!in_array('Organization', $types, true)) {
