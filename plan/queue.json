@@ -443,16 +443,18 @@
       "main": "cabinet refacing cost",
       "kws": [
         "cabinet refacing cost",
-        "refacing kitchen cabinets price"
+        "refacing kitchen cabinets price",
+        "cabinet refacing cost calculator"
       ],
       "kw_volumes": {
         "cabinet refacing cost": 5400,
-        "refacing kitchen cabinets price": 2900
+        "refacing kitchen cabinets price": 2900,
+        "cabinet refacing cost calculator": 170
       },
-      "vol": 8300,
+      "vol": 8470,
       "tool": "kitchen",
       "pillar": "kitchen-remodel-cost",
-      "note": "Needs dated refacing price source",
+      "note": "Needs dated refacing price source Kws added 2026-12-18 from the kitchen competitor gap.",
       "status": "todo",
       "published": null,
       "order": 18,
@@ -596,16 +598,20 @@
       "main": "renovate small kitchen",
       "kws": [
         "renovate small kitchen",
-        "small kitchen remodel cost"
+        "small kitchen remodel cost",
+        "cost to redo small kitchen",
+        "small kitchen renovation cost"
       ],
       "kw_volumes": {
         "renovate small kitchen": 2900,
-        "small kitchen remodel cost": 1300
+        "small kitchen remodel cost": 1300,
+        "cost to redo small kitchen": 1300,
+        "small kitchen renovation cost": 1300
       },
-      "vol": 4200,
+      "vol": 6800,
       "tool": "kitchen",
       "pillar": "kitchen-remodel-cost",
-      "note": "",
+      "note": "Kws added 2026-12-18 from the kitchen competitor gap.",
       "status": "todo",
       "published": null,
       "order": 24,
@@ -618,15 +624,19 @@
       "working_title": "Budget Kitchen Remodel: What You Can Get at Each Price Level",
       "main": "budget kitchen remodel",
       "kws": [
-        "budget kitchen remodel"
+        "budget kitchen remodel",
+        "kitchen renovation budget",
+        "low cost kitchen renovation"
       ],
       "kw_volumes": {
-        "budget kitchen remodel": 4400
+        "budget kitchen remodel": 4400,
+        "kitchen renovation budget": 4400,
+        "low cost kitchen renovation": 4400
       },
-      "vol": 4400,
+      "vol": 13200,
       "tool": "kitchen",
       "pillar": "kitchen-remodel-cost",
-      "note": "Use tool's low-end lines; no invented tiers",
+      "note": "Use tool's low-end lines; no invented tiers Kws added 2026-12-18 from the kitchen competitor gap.",
       "status": "todo",
       "published": null,
       "order": 25,
@@ -871,16 +881,22 @@
       "main": "kitchen cabinet replacement cost",
       "kws": [
         "kitchen cabinet replacement cost",
-        "kitchen cabinet cost calculator"
+        "kitchen cabinet cost calculator",
+        "cost of kitchen cabinets",
+        "cost to replace kitchen cabinets",
+        "cost of kitchen cabinets per linear foot"
       ],
       "kw_volumes": {
         "kitchen cabinet replacement cost": 1900,
-        "kitchen cabinet cost calculator": 480
+        "kitchen cabinet cost calculator": 480,
+        "cost of kitchen cabinets": 3600,
+        "cost to replace kitchen cabinets": 1900,
+        "cost of kitchen cabinets per linear foot": 390
       },
-      "vol": 2380,
+      "vol": 8270,
       "tool": "kitchen",
       "pillar": "kitchen-remodel-cost",
-      "note": "Embed mini cabinet calculator",
+      "note": "Embed mini cabinet calculator Kws added 2026-12-18 from the kitchen competitor gap.",
       "status": "todo",
       "published": null,
       "order": 36,
@@ -894,16 +910,18 @@
       "main": "countertop replacement cost",
       "kws": [
         "countertop replacement cost",
-        "countertop cost calculator"
+        "countertop cost calculator",
+        "cost to replace countertops"
       ],
       "kw_volumes": {
         "countertop replacement cost": 1900,
-        "countertop cost calculator": 390
+        "countertop cost calculator": 390,
+        "cost to replace countertops": 1300
       },
-      "vol": 2290,
+      "vol": 3590,
       "tool": "kitchen",
       "pillar": "kitchen-remodel-cost",
-      "note": "Embed mini countertop calculator; needs per-sq-ft source by material",
+      "note": "Embed mini countertop calculator; needs per-sq-ft source by material Kws added 2026-12-18 from the kitchen competitor gap.",
       "status": "todo",
       "published": null,
       "order": 37,
@@ -1143,6 +1161,130 @@
       "added": "2026-12-11 (competitor gap)",
       "order": 47,
       "vol_checked": "2026-12-13 KWS Everywhere (US, Google)"
+    },
+    {
+      "id": "K-7",
+      "slug": "how-long-does-a-kitchen-remodel-take",
+      "working_title": "How Long Does a Kitchen Remodel Take? Timeline by Project Size",
+      "main": "how long does a kitchen remodel take",
+      "kws": [
+        "how long does a kitchen remodel take",
+        "kitchen remodel timeline"
+      ],
+      "kw_volumes": {
+        "how long does a kitchen remodel take": 1300,
+        "kitchen remodel timeline": 140
+      },
+      "vol": 1440,
+      "tool": "kitchen",
+      "pillar": "kitchen-remodel-cost",
+      "note": "Competitor gap: subtopic of https://homeguide.com/costs/kitchen-remodel-cost (KWS Everywhere page ideas and the page's own sections). HomeGuide (31 Dec 2025): 6 to 9 weeks, 3 to 5 months for large jobs. Needs a dated source for week-by-week stages and cabinet lead times.",
+      "status": "todo",
+      "published": null,
+      "url": null,
+      "added": "2026-12-18 (competitor gap)",
+      "order": 48,
+      "vol_checked": "2026-12-18 KWS Everywhere (US, Google)"
+    },
+    {
+      "id": "K-8",
+      "slug": "cost-to-paint-kitchen-cabinets",
+      "working_title": "Cost to Paint Kitchen Cabinets vs Refinish or Reface",
+      "main": "cost to paint kitchen cabinets",
+      "kws": [
+        "cost to paint kitchen cabinets",
+        "cabinet painting cost",
+        "cost to refinish kitchen cabinets"
+      ],
+      "kw_volumes": {
+        "cost to paint kitchen cabinets": 1900,
+        "cabinet painting cost": 880,
+        "cost to refinish kitchen cabinets": 480
+      },
+      "vol": 3260,
+      "tool": "kitchen",
+      "pillar": "kitchen-remodel-cost",
+      "note": "Competitor gap: subtopic of https://homeguide.com/costs/kitchen-remodel-cost (KWS Everywhere page ideas and the page's own sections). HomeGuide $900 to $3,800, Fixr $750 to $3,400; refinishing HomeAdvisor $1,900 to $4,500. Needs a per-door source. Do not overlap K-2 (refacing).",
+      "status": "todo",
+      "published": null,
+      "url": null,
+      "added": "2026-12-18 (competitor gap)",
+      "order": 49,
+      "vol_checked": "2026-12-18 KWS Everywhere (US, Google)"
+    },
+    {
+      "id": "K-9",
+      "slug": "kitchen-island-cost",
+      "working_title": "Kitchen Island Cost: Stock, Custom and With a Sink",
+      "main": "kitchen island cost",
+      "kws": [
+        "kitchen island cost",
+        "kitchen island installation cost"
+      ],
+      "kw_volumes": {
+        "kitchen island cost": 720,
+        "kitchen island installation cost": 590
+      },
+      "vol": 1310,
+      "tool": "kitchen",
+      "pillar": "kitchen-remodel-cost",
+      "note": "Competitor gap: subtopic of https://homeguide.com/costs/kitchen-remodel-cost (KWS Everywhere page ideas and the page's own sections). HomeGuide $3,000 to $5,000 installed, Fixr $4,000 to $8,000. Needs a dated source for custom islands and for sink or cooktop hookups.",
+      "status": "todo",
+      "published": null,
+      "url": null,
+      "added": "2026-12-18 (competitor gap)",
+      "order": 50,
+      "vol_checked": "2026-12-18 KWS Everywhere (US, Google)"
+    },
+    {
+      "id": "K-10",
+      "slug": "10x10-kitchen-remodel-cost",
+      "working_title": "10x10 and 12x12 Kitchen Remodel Cost",
+      "main": "12x12 kitchen remodel cost",
+      "kws": [
+        "12x12 kitchen remodel cost",
+        "10x10 kitchen remodel cost",
+        "10x10 kitchen cabinets cost"
+      ],
+      "kw_volumes": {
+        "12x12 kitchen remodel cost": 590,
+        "10x10 kitchen remodel cost": 170,
+        "10x10 kitchen cabinets cost": 90
+      },
+      "vol": 850,
+      "tool": "kitchen",
+      "pillar": "kitchen-remodel-cost",
+      "note": "Competitor gap: subtopic of https://homeguide.com/costs/kitchen-remodel-cost (KWS Everywhere page ideas and the page's own sections). HomeGuide size table (31 Dec 2025) and Fixr ($15,000 for 10x10, $21,600 for 12x12); use B.scen at 100 and 144 sq ft.",
+      "status": "todo",
+      "published": null,
+      "url": null,
+      "added": "2026-12-18 (competitor gap)",
+      "order": 51,
+      "vol_checked": "2026-12-18 KWS Everywhere (US, Google)"
+    },
+    {
+      "id": "K-11",
+      "slug": "backsplash-installation-cost",
+      "working_title": "Backsplash Installation Cost by Tile Type",
+      "main": "backsplash installation cost",
+      "kws": [
+        "backsplash installation cost",
+        "kitchen backsplash cost"
+      ],
+      "kw_volumes": {
+        "backsplash installation cost": 1300,
+        "kitchen backsplash cost": 260
+      },
+      "vol": 1560,
+      "tool": "kitchen",
+      "pillar": "kitchen-remodel-cost",
+      "note": "Competitor gap: subtopic of https://homeguide.com/costs/kitchen-remodel-cost (KWS Everywhere page ideas and the page's own sections). Rates by tile type are in engine.js (HomeGuide, hg_splash); HomeGuide and Bob Vila total $500 to $1,700.",
+      "status": "todo",
+      "published": null,
+      "url": null,
+      "added": "2026-12-18 (competitor gap)",
+      "order": 52,
+      "vol_checked": "2026-12-18 KWS Everywhere (US, Google)"
     }
   ]
 }

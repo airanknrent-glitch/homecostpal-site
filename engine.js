@@ -15,7 +15,7 @@
   var chk = function (id, label, def, extra) { var o = { id: id, label: label, type: "chk", def: def }; for (var k in extra || {}) o[k] = extra[k]; return o; };
 
   var S = {
-    ha_kitchen: { t: "HomeAdvisor: kitchen remodel cost", u: "https://www.homeadvisor.com/cost/kitchens/remodel-a-kitchen/", d: "title says 2025, no date shown" },
+    ha_kitchen: { t: "HomeAdvisor: kitchen remodel cost", u: "https://www.homeadvisor.com/cost/kitchens/remodel-a-kitchen/", d: "updated 17 Jun 2026; checked 18 Dec 2026" },
     inch_kitchen: { t: "Inch Calculator: kitchen remodel cost guide", u: "https://www.inchcalculator.com/kitchen-remodel-cost-guide/", d: "updated Sep 2023" },
     servpro_mold: { t: "SERVPRO: how much does mold remediation cost", u: "https://www.servpro.com/resources/mold-remediation/cost", d: "posted 10 Mar 2026; checked 29 Nov 2026" },
     hg_splash: { t: "HomeGuide: backsplash installation cost", u: "https://homeguide.com/costs/backsplash-installation-cost", d: "no date shown; fetched 14 Nov 2026" },
@@ -95,10 +95,10 @@
       if (v.permit) out.push(P("Permits", [460, 2770]));
       return out.filter(function (l) { return l.hi > 0; });
     },
-    check: "Published national figures: HomeAdvisor average $26,978, typical $14,591 to $41,543. Cost vs Value 2025 midrange minor remodel $28,458.",
-    assume: ["Cabinet length is 0.15 linear ft per sq ft of kitchen (from Inch Calculator's 200 sq ft, 30 linear ft example).", "Labor is one third of construction lines, so it is 25% of the build, as HomeAdvisor suggests budgeting. Appliances get no labor line because delivery and hookup are usually in the price.", "Flooring ranges are installed prices: laminate $3 to $14, hardwood $6 to $25, tile $10 to $50 per sq ft (HomeGuide and HomeAdvisor).", "Backsplash, paint and rewiring are not priced."],
+    check: "Published national figures: HomeAdvisor average $26,949, typical $14,584 to $41,564. Cost vs Value 2025 midrange minor remodel $28,458.",
+    assume: ["Cabinet length is 0.15 linear ft per sq ft of kitchen (from Inch Calculator's 200 sq ft, 30 linear ft example).", "Labor is one third of construction lines, so it is 25% of the build, as HomeAdvisor suggests budgeting. Appliances get no labor line because delivery and hookup are usually in the price.", "Flooring ranges are installed prices: laminate $3 to $14, hardwood $6 to $25, tile $10 to $50 per sq ft (HomeGuide and HomeAdvisor).", "Paint and rewiring are not priced."],
     faq: [
-      ["How much does a kitchen remodel cost in 2026?", "HomeAdvisor reports a national average of $26,978, with most projects between $14,591 and $41,543. The Cost vs Value 2025 report puts a midrange minor kitchen remodel at $28,458. Your total depends on size, cabinets, countertops and your local labor rates, which this calculator applies by ZIP code."],
+      ["How much does a kitchen remodel cost in 2026?", "HomeAdvisor reports a national average of $26,949, with most projects between $14,584 and $41,564. The Cost vs Value 2025 report puts a midrange minor kitchen remodel at $28,458. Your total depends on size, cabinets, countertops and your local labor rates, which this calculator applies by ZIP code."],
       ["What costs the most in a kitchen remodel?", "Cabinets usually take the largest share, followed by countertops, appliances and labor. Stock cabinets cost $100 to $300 per linear foot and custom cabinets $500 to $1,200. A 150 sq ft kitchen needs about 22.5 linear feet, so that is roughly $2,250 to $6,750 for stock cabinets against $11,250 to $27,000 for custom, before installation labor."],
       ["Is quartz or granite cheaper?", "The two overlap. Quartz runs about $15 to $70 per sq ft and granite $10 to $140, depending on slab grade. For 40 sq ft of countertop, that is $600 to $2,800 in quartz or $400 to $5,600 in granite, before installation labor. Basic granite can be the cheaper choice, while premium granite slabs cost more than quartz."],
       ["Do I need a permit to remodel a kitchen?", "Most cities require a permit when you move plumbing, wiring or walls. Permit fees in our sources run $460 to $2,770, and this calculator can add them as a separate line. Cosmetic work, such as painting or swapping cabinet doors, often needs no permit, but rules differ by city, so ask your local building department before work starts."]
