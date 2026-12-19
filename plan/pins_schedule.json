@@ -615,6 +615,20 @@
    "variant": "guide",
    "date": "2026-12-27",
    "slot": "23:00"
+  },
+  {
+   "id": "roof-repair-cost-cost",
+   "slug": "roof-repair-cost",
+   "variant": "cost",
+   "date": "2026-12-28",
+   "slot": "15:00"
+  },
+  {
+   "id": "roof-repair-cost-guide",
+   "slug": "roof-repair-cost",
+   "variant": "guide",
+   "date": "2026-12-28",
+   "slot": "19:00"
   }
  ]
 }

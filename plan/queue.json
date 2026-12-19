@@ -405,10 +405,10 @@
       "tool": "roof",
       "pillar": "roof-replacement-cost",
       "note": "Embed mini repair calculator; needs repair price source",
-      "status": "todo",
-      "published": null,
+      "status": "done",
+      "published": "2026-12-19",
       "order": 14,
-      "url": null,
+      "url": "https://homecostpal.com/roof-repair-cost/",
       "vol_checked": "2026-12-13 KWS Everywhere (US, Google)"
     },
     {

@@ -120,6 +120,9 @@ def footer(img, d, color):
     d.text((154, 1452), "Free calculators by ZIP code  |  homecostpal.com", font=font("Medium", 24), fill="#55615b")
 
 
+# Guides whose embedded calculator prices something else (roof repair embeds the replacement calculator): no calculator pin.
+NO_CALC_PIN = {"roof-repair-cost"}
+
 def is_calc_page(item):
     return item["type"] == "page" and item["slug"].endswith(("calculator", "estimator"))
 
@@ -220,10 +223,12 @@ def pins_for(item):
     if not is_calc:
         out.append(("guide", item["title"][:100]))
     calc_name = tool_name or topic.replace(" Cost", "").strip() + " Cost"
-    out.append(("calc", ("Free %s Calculator: Estimate by ZIP Code" % calc_name)[:100]))
+    no_calc = item["slug"] in NO_CALC_PIN
+    if not no_calc:
+        out.append(("calc", ("Free %s Calculator: Estimate by ZIP Code" % calc_name)[:100]))
     res = []
     for v, t in out:
-        extra = " Free cost calculator with prices for your ZIP code, line by line, at HomeCostPal."
+        extra = " Prices from dated sources at HomeCostPal." if no_calc else " Free cost calculator with prices for your ZIP code, line by line, at HomeCostPal."
         res.append((v, t, (desc + extra)[:480]))
     return res, rng, unit_after(item["content"], rng) if rng else "", calc_name
 
